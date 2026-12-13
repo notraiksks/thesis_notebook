@@ -1,0 +1,42 @@
+# The Stage 2 test answer key (a label for every test patch) stays on the project laptop and is never pushed.
+records/results/stage2_test/predictions_*.csv
+# Python and Jupyter leftovers
+__pycache__/
+.ipynb_checkpoints/
+# The old notebook set (an earlier setup) stays local.
+old_workflow/
+# The project's internal rule files stay local.
+records/configs/preregistration_*.json
+# Files that only the old notebook set uses (written by the builder).
+lib/make_stage2_batch2.py
+records/configs/final_detector.json
+records/configs/final_stage2.json
+records/results/det_test/result.json
+records/results/det_val_cpu/1a74128a7c_whole.preds.json
+records/results/det_val_cpu/d2bd330e83_whole.preds.json
+records/results/det_val_cpu/e835929ef5_whole.preds.json
+records/results/detector_runs/1a74128a7c/results.csv
+records/results/detector_runs/d2bd330e83/results.csv
+records/results/detector_runs/e835929ef5/results.csv
+records/results/final_setup_probs.npz
+records/results/runs/1a74128a7c.json
+records/results/runs/d2bd330e83.json
+records/results/runs/e835929ef5.json
+records/results/stage2_runs/00e56e4d5e/history.csv
+records/results/stage2_runs/00e56e4d5e/run.json
+records/results/stage2_runs/13de0a676f/history.csv
+records/results/stage2_runs/13de0a676f/run.json
+records/results/stage2_runs/266638b880/history.csv
+records/results/stage2_runs/266638b880/run.json
+records/results/stage2_runs/4b35ec5398/history.csv
+records/results/stage2_runs/4b35ec5398/run.json
+records/results/stage2_runs/4fb1e84a99/history.csv
+records/results/stage2_runs/4fb1e84a99/run.json
+records/results/stage2_runs/8192cbfa2c/history.csv
+records/results/stage2_runs/8192cbfa2c/run.json
+records/results/stage2_test/predictions_ensemble.csv
+records/results/stage2_test/predictions_seed0.csv
+records/results/stage2_test/predictions_seed1.csv
+records/results/stage2_test/predictions_seed2.csv
+records/results/stage2_test/result.json
+records/results/stage2_test/run_info.json

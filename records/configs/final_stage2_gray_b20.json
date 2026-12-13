@@ -1,0 +1,99 @@
+{
+ "_status": "FINAL Stage 2 (G7, Rai, 2026-11-11, V2-0354): background-gray Gray retrained on b20 labels with SAM outline cleaning (outline D), Colab T4. Same models and threshold as the approved test config 48a7588fbd (only the weight paths moved from reproduction/ to runs/stage2/).",
+ "detector": {
+  "config": "ops/configs/final_detector_e3x_combined.json",
+  "sha256": "a2b8b365bfc255490f624368c599a2490a9a1002e04feff03f0f88e0b5653ead"
+ },
+ "crop": {
+  "pad": 0.1,
+  "min_long_side_px": 100,
+  "classifier_input": "letterbox 224, ImageNet normalisation (ops/tools/stage2_gray/train_stage2.py)"
+ },
+ "cascade": "mean p(OTHERS) over 3 filter seeds x 8 D8 views >= filter_threshold -> OTHERS; else argmax of mean health softmax (3 gray seeds x 8 views) over LC/PB/DC/DCA",
+ "filter_input": "RGB crop",
+ "health_input": "background_gray: SAM 2.1 box-prompt mask, pixels outside the mask converted to grayscale",
+ "filter_threshold_rule": "95% of CORAL kept on the reviewed validation key (1,245 patches), fixed before any test scoring",
+ "sam": {
+  "weights": "models/pretrained/sam2.1_b.pt",
+  "sha256": "f1a9cf2dd69d84bb463b5ad98246d03e2d47a130a9295db0ec967e6cd95e2e47",
+  "prompt": "crop-local detector/reference box; same box-prompt mask treatment as training",
+  "fallback": "mask area /box area <0.05 ->original RGB",
+  "outline": {
+   "drop_pieces_below": 0.02,
+   "fill_holes_below": 0.01,
+   "dilate_fraction": 0.02,
+   "centre_point": false
+  }
+ },
+ "filter_threshold_p_others": 0.6625891923904419,
+ "seeds": [
+  {
+   "seed": 0,
+   "filter_run": "ed0581e850",
+   "filter_weights": "runs/stage2/ed0581e850/best.pt",
+   "filter_weights_sha256": "efe307160973aac65bd0638ff36b3800a4db56769cc34f7e82c695d4814a6b86",
+   "health_run": "38bd59ff8c",
+   "health_weights": "runs/stage2/38bd59ff8c/best.pt",
+   "health_weights_sha256": "7f88cb79165ef6748009c4e331249dc4161b062ab31cfeb332f1cb0c9b986bcc"
+  },
+  {
+   "seed": 1,
+   "filter_run": "e19aa5d68b",
+   "filter_weights": "runs/stage2/e19aa5d68b/best.pt",
+   "filter_weights_sha256": "b1a0638122015811c5952ac18560174fbe45e49b76ef222a3d2109b475696dc6",
+   "health_run": "f4972808ae",
+   "health_weights": "runs/stage2/f4972808ae/best.pt",
+   "health_weights_sha256": "2fb092030e52cf4c1d062b9f03bc03fd820b162bc37e7f4bbe3c06240dc0fbbe"
+  },
+  {
+   "seed": 2,
+   "filter_run": "4cb476b7f9",
+   "filter_weights": "runs/stage2/4cb476b7f9/best.pt",
+   "filter_weights_sha256": "70732849412c75968805b839c05e097bc4380eab7c3768be7ebb989b32566b54",
+   "health_run": "1c793f1886",
+   "health_weights": "runs/stage2/1c793f1886/best.pt",
+   "health_weights_sha256": "a535ba3bb66ab1c59f825747b4d5828ce4307d7c9996cf9b682699bb2d127c89"
+  }
+ ],
+ "val_macro_f1_optimistic": 0.7837,
+ "n_val": 1245,
+ "frozen": "2026-11-11",
+ "entry": "V2-0354",
+ "tested_config": {
+  "path": "reproduction/untrained_models/13_stage2_final_setup/final_stage2_gray_new.json",
+  "sha256": "48a7588fbd628aafbf76cd4142ef61ba72431cd087cae61744a8a294d5463c40"
+ },
+ "training_labels": {
+  "path": "data/stage2-crops/b20/labels_consensus.csv",
+  "sha256": "f766b512b5943d57215a12cf59ccc957a73bd087d4c2909c74be62a5c4ae755a"
+ },
+ "validation": {
+  "key": "data/stage2-crops/validation_review20261107/labels.csv",
+  "stored_patches_macro_f1": 0.7837,
+  "n": 1245,
+  "end_to_end_matched_macro_f1": 0.8005,
+  "end_to_end_ci95": [
+   0.7698,
+   0.8286
+  ],
+  "end_to_end_n_matched": 908,
+  "entries": [
+   "V2-0350",
+   "V2-0351"
+  ]
+ },
+ "test": {
+  "macro_f1": 0.8244,
+  "ci95": [
+   0.8001,
+   0.8471
+  ],
+  "n": 1025,
+  "photos": 188,
+  "part_a": 0.8175,
+  "part_b": 0.828,
+  "results": "ops/results/stage2_test_b20/result.json",
+  "approval": "APPROVE V2 TEST 48a7588fbd",
+  "entry": "V2-0353"
+ }
+}

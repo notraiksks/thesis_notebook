@@ -1,0 +1,70 @@
+{
+ "run_id": "4cb476b7f9",
+ "task": "filter",
+ "recipe": {
+  "arch": "resnet50",
+  "weights": "IMAGENET1K_V2",
+  "imgsz": 224,
+  "optimizer": "AdamW",
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "batch": 32,
+  "epochs": 40,
+  "patience": 8,
+  "class_weights": "inverse_frequency",
+  "aug": "flip+rot90+affine(0.05,0.9-1.1)+bc0.1"
+ },
+ "labels": "data/a20/rgb/labels.csv",
+ "labels_sha256": "11b5406a0b5afdebd6a13f85556b63fdce31c00f27b4b10e237cf615eb66d0b9",
+ "seed": 2,
+ "crops_csv_sha256": null,
+ "start_weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+ "variant": "base",
+ "classes": [
+  "CORAL",
+  "OTHERS"
+ ],
+ "n_train": 7599,
+ "n_val": 1245,
+ "train_counts": [
+  6703,
+  896
+ ],
+ "val_counts": [
+  1051,
+  194
+ ],
+ "epochs_run": 23,
+ "best_epoch": 15,
+ "val_metric": "balanced_acc",
+ "val_selected_max": 0.8319,
+ "val_last": 0.7519,
+ "val": {
+  "macro_f1": 0.7704096447409041,
+  "balanced_acc": 0.831929826282284,
+  "acc": 0.8546184738955823,
+  "recall": [
+   0.8649,
+   0.799
+  ],
+  "confusion": [
+   [
+    909,
+    142
+   ],
+   [
+    39,
+    155
+   ]
+  ]
+ },
+ "val_note": "val_selected_max is the maximum over epochs on the same val data used for early stopping: optimistic, not a generalisation estimate",
+ "device": "cuda:0",
+ "gpu": "Tesla T4",
+ "torchvision": "0.29.1+cu130",
+ "seconds": 2073.8,
+ "torch": "2.14.1+cu130",
+ "smoke": false,
+ "finished_at": "2026-11-10T21:33:36",
+ "best_weights": "runs/stage2/4cb476b7f9/best.pt"
+}
