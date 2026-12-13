@@ -1,0 +1,26 @@
+{
+  "log_entry": "V2-0294",
+  "scope": "Local test-source copy/export only; no training, inference or scoring",
+  "approval": "APPROVE V2 TEST ec3a352fb8",
+  "rows": 1027,
+  "parts": {
+    "A": 391,
+    "B": 636
+  },
+  "eligible_min100": 1025,
+  "checks_passed": 3,
+  "source_and_export_hashes_verified": true,
+  "a20_zip_and_notebook_unchanged": true,
+  "export": "ops/work/stage2_test_leakage_audit/stage2-crops/test",
+  "label_policy": "PartA original expert consensus; PartB reviewed A16 current key. Original labels/status retained in columns. No class counts printed.",
+  "training_inference_scoring_upload": false,
+  "primary_columns": {
+    "boxes.csv": 11,
+    "labels_source.csv": 14
+  },
+  "exact_a20_header_order_and_row_projection_verified": true,
+  "extended_metadata": "audit_metadata/",
+  "photo_month_index_crop_ids_verified": true,
+  "part_a_copied_filenames_renamed": 391,
+  "manifest_ids_and_source_mapping_verified": true
+}

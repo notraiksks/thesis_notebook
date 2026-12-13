@@ -1,0 +1,91 @@
+{
+ "made_at": "2026-11-05T09:14:03",
+ "mode": "test",
+ "label": "the 30 A8 test photos, re-used: E3x combined was chosen after these photos had been scored (V2-0221)",
+ "config": "ops/configs/final_detector_e3x_combined.json",
+ "config_sha256": "a2b8b365bfc255490f624368c599a2490a9a1002e04feff03f0f88e0b5653ead",
+ "predictions_from": "ops/results/det_test_a8",
+ "threshold": 0.51432,
+ "rpf_equals_record": true,
+ "all": {
+  "split": "det_test_a8",
+  "mode": "whole",
+  "protocol": false,
+  "conf": 0.51432,
+  "threshold_rule": "given (from det_val)",
+  "recall": 0.7388,
+  "precision": 0.6839,
+  "f1": 0.7103,
+  "ap50": 0.7325,
+  "n_images": 30,
+  "n_gt": 616.5,
+  "ci95": {
+   "recall": [
+    0.6641,
+    0.8105
+   ],
+   "precision": [
+    0.62,
+    0.7369
+   ],
+   "f1": [
+    0.647,
+    0.7673
+   ]
+  }
+ },
+ "det_test (20, frozen scoring)": {
+  "split": "det_test_a8",
+  "mode": "whole",
+  "protocol": false,
+  "conf": 0.51432,
+  "threshold_rule": "given (from det_val)",
+  "recall": 0.7128,
+  "precision": 0.6591,
+  "f1": 0.6849,
+  "ap50": 0.6992,
+  "n_images": 20,
+  "n_gt": 386.5,
+  "ci95": {
+   "recall": [
+    0.6271,
+    0.8018
+   ],
+   "precision": [
+    0.566,
+    0.7318
+   ],
+   "f1": [
+    0.6043,
+    0.7528
+   ]
+  }
+ },
+ "For_Boxing test (10, Matthew)": {
+  "split": "det_test_a8",
+  "mode": "whole",
+  "protocol": false,
+  "conf": 0.51432,
+  "threshold_rule": "given (from det_val)",
+  "recall": 0.7826,
+  "precision": 0.7258,
+  "f1": 0.7531,
+  "ap50": 0.7873,
+  "n_images": 10,
+  "n_gt": 230.0,
+  "ci95": {
+   "recall": [
+    0.6258,
+    0.8945
+   ],
+   "precision": [
+    0.6234,
+    0.7857
+   ],
+   "f1": [
+    0.6304,
+    0.8352
+   ]
+  }
+ }
+}

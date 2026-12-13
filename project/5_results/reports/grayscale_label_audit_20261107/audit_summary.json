@@ -1,0 +1,41 @@
+{
+  "validation_patches": 1258,
+  "rgb_correct": 867,
+  "gray_correct": 873,
+  "both_correct": 784,
+  "both_wrong": 302,
+  "rgb_only_correct": 83,
+  "gray_only_correct": 89,
+  "predictions_unchanged": 1051,
+  "historical_repeat": {
+    "total": 357,
+    "usable": 355,
+    "same_label": 263,
+    "agreement": 0.7408450704225352,
+    "note": "Earlier blind same-biologist repeat; neither label is proven correct."
+  },
+  "current_overlap": {
+    "repeat_agrees": {
+      "n": 268,
+      "rgb_errors": 72,
+      "gray_errors": 68,
+      "both_wrong": 52,
+      "rgb_error_rate": 0.26865671641791045,
+      "gray_error_rate": 0.2537313432835821
+    },
+    "repeat_disagrees": {
+      "n": 85,
+      "rgb_errors": 36,
+      "gray_errors": 44,
+      "both_wrong": 31,
+      "rgb_error_rate": 0.4235294117647059,
+      "gray_error_rate": 0.5176470588235295
+    }
+  },
+  "filter": {
+    "true_coral_rejected": 54,
+    "total_true_coral": 1090,
+    "others_passed": 81,
+    "total_others": 168
+  }
+}

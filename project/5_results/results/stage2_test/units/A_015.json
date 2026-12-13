@@ -1,0 +1,443 @@
+{
+ "kind": "A",
+ "key": "DB016_GOPR3312.JPG",
+ "n_ref": 10,
+ "n_det": 18,
+ "n_matched": 4,
+ "rows": {
+  "0": [
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "PB",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 182.0
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "DC",
+    "pred": "PB",
+    "part": "A",
+    "long_side": 641.0
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "PB",
+    "pred": "PB",
+    "part": "A",
+    "long_side": 1547.0
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "LC",
+    "pred": "OTHERS",
+    "part": "A",
+    "long_side": 691.0
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ],
+  "1": [
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "PB",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 182.0
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "DC",
+    "pred": "PB",
+    "part": "A",
+    "long_side": 641.0
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "PB",
+    "pred": "PB",
+    "part": "A",
+    "long_side": 1547.0
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "LC",
+    "pred": "PB",
+    "part": "A",
+    "long_side": 691.0
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ],
+  "2": [
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "PB",
+    "pred": "OTHERS",
+    "part": "A",
+    "long_side": 182.0
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "DC",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 641.0
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "PB",
+    "pred": "PB",
+    "part": "A",
+    "long_side": 1547.0
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "LC",
+    "pred": "PB",
+    "part": "A",
+    "long_side": 691.0
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB016_GOPR3312.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ]
+ },
+ "probs": {
+  "0": [
+   [
+    0.8237237930297852,
+    0.0024102465249598026,
+    0.053144026547670364,
+    0.9430469274520874,
+    0.0013987969141453505
+   ],
+   null,
+   [
+    0.0029740086756646633,
+    0.003984788432717323,
+    0.7061038017272949,
+    0.2889692783355713,
+    0.0009420527494512498
+   ],
+   null,
+   [
+    0.0033301403746008873,
+    0.032595861703157425,
+    0.9530137181282043,
+    0.007189243100583553,
+    0.007201137486845255
+   ],
+   [
+    0.9963275790214539,
+    0.9735960960388184,
+    0.0249231718480587,
+    2.375664007558953e-05,
+    0.0014569621998816729
+   ],
+   null,
+   null,
+   null,
+   null
+  ],
+  "1": [
+   [
+    0.8761433959007263,
+    0.0061941505409777164,
+    0.07460212707519531,
+    0.9086110591888428,
+    0.010592603124678135
+   ],
+   null,
+   [
+    0.0050848666578531265,
+    0.001839873380959034,
+    0.9623603224754333,
+    0.035640645772218704,
+    0.00015927734784781933
+   ],
+   null,
+   [
+    0.0009155684965662658,
+    0.04512595385313034,
+    0.9417327642440796,
+    0.0004474302986636758,
+    0.012693844735622406
+   ],
+   [
+    0.36372992396354675,
+    0.21384061872959137,
+    0.7649286389350891,
+    0.019599638879299164,
+    0.0016311294166371226
+   ],
+   null,
+   null,
+   null,
+   null
+  ],
+  "2": [
+   [
+    0.99598228931427,
+    0.008969766087830067,
+    0.12885735929012299,
+    0.8603137731552124,
+    0.0018591381376609206
+   ],
+   null,
+   [
+    0.5527876019477844,
+    0.0015604684595018625,
+    0.40538227558135986,
+    0.5927501320838928,
+    0.00030709136626683176
+   ],
+   null,
+   [
+    0.0013055432355031371,
+    0.005509537179023027,
+    0.9916666150093079,
+    0.002193673048168421,
+    0.0006302667898125947
+   ],
+   [
+    0.9013256430625916,
+    0.14397881925106049,
+    0.8273032903671265,
+    0.02659953571856022,
+    0.0021183525677770376
+   ],
+   null,
+   null,
+   null,
+   null
+  ]
+ },
+ "ens_rows": [
+  {
+   "image": "DB016_GOPR3312.JPG",
+   "label": "PB",
+   "pred": "OTHERS",
+   "part": "A",
+   "long_side": 182.0
+  },
+  {
+   "image": "DB016_GOPR3312.JPG",
+   "label": "PB",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB016_GOPR3312.JPG",
+   "label": "DC",
+   "pred": "PB",
+   "part": "A",
+   "long_side": 641.0
+  },
+  {
+   "image": "DB016_GOPR3312.JPG",
+   "label": "DC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB016_GOPR3312.JPG",
+   "label": "PB",
+   "pred": "PB",
+   "part": "A",
+   "long_side": 1547.0
+  },
+  {
+   "image": "DB016_GOPR3312.JPG",
+   "label": "LC",
+   "pred": "PB",
+   "part": "A",
+   "long_side": 691.0
+  },
+  {
+   "image": "DB016_GOPR3312.JPG",
+   "label": "LC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB016_GOPR3312.JPG",
+   "label": "DCA",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB016_GOPR3312.JPG",
+   "label": "PB",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB016_GOPR3312.JPG",
+   "label": "DCA",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  }
+ ],
+ "ens_probs": [
+  [
+   0.7983713746070862,
+   0.01150339562445879,
+   0.091618113219738,
+   0.8860532641410828,
+   0.010825184173882008
+  ],
+  null,
+  [
+   0.07304861396551132,
+   0.001823317725211382,
+   0.5906553268432617,
+   0.40726539492607117,
+   0.0002560166467446834
+  ],
+  null,
+  [
+   0.00822890643030405,
+   0.014919904060661793,
+   0.9768009185791016,
+   0.00569799542427063,
+   0.002581145381554961
+  ],
+  [
+   0.676260769367218,
+   0.4797707498073578,
+   0.4905880391597748,
+   0.027435267344117165,
+   0.002205965342000127
+  ],
+  null,
+  null,
+  null,
+  null
+ ]
+}

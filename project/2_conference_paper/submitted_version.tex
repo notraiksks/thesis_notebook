@@ -1,0 +1,296 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{stfloats}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usepackage[hidelinks]{hyperref}
+
+\begin{document}
+
+\title{Coral Bleaching Detection and Localization in Reef Systems Using YOLOv8 Object Detection and ResNet50 Convolutional Neural Network}
+
+\author{\IEEEauthorblockN{Raiken Lee D. Ladrera}
+\IEEEauthorblockA{\textit{Dept. of Computer, Information} \\
+\textit{Sciences, and Mathematics} \\
+\textit{University of San Carlos}\\
+Cebu City, Philippines \\
+ladrera.raiken@gmail.com}
+\and
+\IEEEauthorblockN{Hestia Meizi L. Tibon}
+\IEEEauthorblockA{\textit{Dept. of Computer, Information} \\
+\textit{Sciences, and Mathematics} \\
+\textit{University of San Carlos}\\
+Cebu City, Philippines \\
+hestiabird@gmail.com}
+\and
+\IEEEauthorblockN{Christian V. Maderazo}
+\IEEEauthorblockA{\textit{Dept. of Computer, Information} \\
+\textit{Sciences, and Mathematics} \\
+\textit{University of San Carlos}\\
+Cebu City, Philippines \\
+cvmaderazo@usc.edu.ph}
+}
+
+\maketitle
+
+\begin{abstract}
+Coral bleaching threatens reef ecosystems, and reef managers need to know where the affected colonies are and how severely they are affected. Photo-quadrat surveys record reefs in fine detail, but their analysis still depends on slow manual annotation. This study developed a two-stage deep learning pipeline that localizes hard coral colonies in underwater photo-quadrat images from Puerto Galera and Calapan, Philippines, and classifies the health of each colony. Three YOLOv8m detectors, trained on public quadrat images with survey-tinted copies and on 150 boxed survey images, were combined into one detector that keeps only the boxes all three agree on. A cascade of two ResNet50 models then removed detections that were not a gradable hard coral colony and classified each remaining colony as Living Coral, Partially Bleached, Dead Coral, or Dead Coral with Algae, after the Segment Anything Model 2.1 outlined the colony and its background was converted to grayscale. On 30 held-out test images, the combined detector found 73.9\% of the colonies with a precision of 68.4\%. On 1,025 held-out test patches from 188 images, the cascade reached an accuracy of 80.1\% and a macro-F1 of 82.4\%. The results were counted per survey station and presented in CoralDAC, a web application with a station heatmap that also analyzes uploaded images.
+\end{abstract}
+
+\begin{IEEEkeywords}
+coral bleaching, coral health classification, object detection, YOLOv8, ResNet50, Segment Anything Model, photo-quadrat images, reef monitoring
+\end{IEEEkeywords}
+
+\section{Introduction}
+Coral reefs support at least 25\% of marine species, yet the world's reefs lost about 14\% of their coral between 2009 and 2018, and bleaching was the largest disturbance in that period \cite{souter2021}. Mass bleaching has also recurred, and the 2015 to 2016 event was the third global-scale episode since the 1980s \cite{hughes2017}. Philippine reefs are in poor condition, with an average hard coral cover of 22.8\% across 206 monitored stations \cite{licuanan2019}, so they need regular monitoring at the level of individual sites.
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners=2pt, align=center, font=\footnotesize, minimum height=9mm, text width=20mm, inner sep=2pt},
+  arr/.style={-{Latex[length=2mm]}, thick},
+  node distance=4.5mm]
+\node[box] (img) {Quadrat image};
+\node[box, right=of img] (det) {Three YOLOv8m detectors};
+\node[box, right=of det] (comb) {Combined detector};
+\node[box, right=of comb] (crop) {Colony patch};
+\node[box, right=of crop] (filt) {ResNet50 filter};
+\node[box, right=of filt] (oth) {OTHERS (not counted)};
+\node[box, below=7mm of filt] (sam) {SAM 2.1 outline and grayscale background};
+\node[box, left=of sam] (hc) {ResNet50 health classifier};
+\node[box, left=of hc] (cls) {LC, PB, DC, or DCA};
+\node[box, left=of cls] (cnt) {Counts per image and station};
+\node[box, left=of cnt] (app) {CoralDAC map and heatmap};
+\draw[arr] (img) -- (det);
+\draw[arr] (det) -- (comb);
+\draw[arr] (comb) -- (crop);
+\draw[arr] (crop) -- (filt);
+\draw[arr] (filt) -- (oth);
+\draw[arr] (filt) -- node[right, font=\scriptsize]{CORAL} (sam);
+\draw[arr] (sam) -- (hc);
+\draw[arr] (hc) -- (cls);
+\draw[arr] (cls) -- (cnt);
+\draw[arr] (cnt) -- (app);
+\end{tikzpicture}
+\caption{Overview of the two-stage pipeline.}
+\label{fig:pipeline}
+\end{figure*}
+
+Field surveys such as belt and line intercept transects take considerable time and effort and cover small areas, while photo-quadrats make up only 1.84\% of recorded bleaching observations \cite{riverasosa2025}. Photo-quadrats keep a permanent record of the reef, but their analysis is slow. Experts needed about one minute per image to label only 10 random points \cite{beijbom2015}, and grading every colony in a quadrat takes longer still. Automated point annotation now matches human analysts at the level of whole sites \cite{gonzalezrivero2020}, but it estimates the cover of benthic categories and does not locate individual colonies or grade the health of each one.
+
+Deep learning studies on coral images usually solve only one of these tasks. Ouassine et al.\ \cite{ouassine2024} detected coral colonies as a single class, while most health classifiers sort whole images into healthy or bleached coral \cite{wang2024,anwarul2025}. Studies that graded health with YOLO either used one detector for both the location and the health of each coral \cite{patel2024} or classified whole images \cite{vyshnav2024}, and none of them tested its model on survey images from another source.
+
+This study addressed this gap for the reefs of Puerto Galera and Calapan in the Philippines, whose survey images the Blue Alliance shared on CoralNet \cite{bluealliance2024}. The contributions of this paper are the following.
+\begin{itemize}
+\item A two-stage pipeline in which a combined YOLOv8m detector localizes hard coral colonies and a ResNet50 cascade filters out non-gradable detections and grades each colony into four health classes.
+\item A training-side color adaptation that gives each public training picture a copy with the water tint of the survey images, so that the survey images are analyzed in their original colors.
+\item A background treatment in which the Segment Anything Model 2.1 (SAM 2.1) \cite{ravi2024} outlines each colony and its background is converted to grayscale, so that the health classifier judges the colony rather than the color of the water or nearby algae.
+\item An evaluation of both stages on held-out survey images, and CoralDAC, a web application that maps the classified colonies by survey station.
+\end{itemize}
+
+\section{Related Work}
+YOLO detectors predict boxes and classes in one pass through the network \cite{redmon2016}, and YOLOv8 is the Ultralytics version of this family \cite{jocher2023}. Ouassine et al.\ \cite{ouassine2024} trained a single-class YOLOv5 coral detector on 400 reef images and reported a precision of 59.9\% and a recall of 48.6\%. For coral health, Patel et al.\ \cite{patel2024} trained YOLOv8 to detect healthy and bleached coral, and Vyshnav et al.\ \cite{vyshnav2024} used a YOLOv8m classification model to sort whole images as healthy, partially bleached, or completely bleached, with an accuracy of 77.6\%. ImageNet-pretrained ResNets \cite{he2016} reached high accuracy on coral texture datasets \cite{gomezrios2019}, and later studies separated healthy from bleached coral with modified ResNet and multi-local networks \cite{anwarul2025,wang2024}.
+
+Two problems affect such models in practice. First, models lose accuracy on images from new locations \cite{schneider2020}, and underwater color depends on the wavelength of light and the distance to the object \cite{akkaynak2018}, so public images differ in color from a given survey. Second, classifiers can rely on the background instead of the object \cite{ribeiro2016}, and ImageNet models reach a non-trivial accuracy from the background alone \cite{xiao2020}. In coral images, color is a visible sign of health \cite{siebeck2006}, while the water and the algae around a colony also carry strong colors.
+
+Detect-then-classify pipelines are well established in camera trap studies, where a general detector finds the animals and a separate classifier identifies each detection \cite{beery2019,norouzzadeh2021}. Classifying cropped detections instead of whole images improved the macro-F1 score by about 25\% in a large comparison \cite{gadot2024}. Ensembles of independently trained networks give more accurate and better-calibrated predictions \cite{lakshminarayanan2017}, and averaging over rotated and flipped copies helps for images without a natural ``up'' direction \cite{moshkov2020}.
+
+
+\section{Materials and Methods}
+Fig.~\ref{fig:pipeline} shows the pipeline. Throughout the study, the data were divided by whole images or by whole quadrats, so that no image contributed to both the training and the evaluation of a model. Table~\ref{tab:data} summarizes the partitions.
+
+\subsection{Datasets}
+The detector was trained mainly on two public Roboflow Universe datasets, Coral Quadrat 2 and Coral Quadrat MD \cite{lifeform2026a,lifeform2026b}, in which colonies are boxed by growth form. The two exports held 469 pictures. Class labels were matched by name, polygon outlines were converted to boxes, boxes covering more than 85\% of both sides of a picture were dropped, and the seven growth forms were merged into one class, coral. Duplicate pictures, including flipped and rotated copies, were grouped, and each group was assigned as a whole to the training, validation, or test split in an 80/10/10 ratio. This left 279 pictures with 3,602 boxes.
+
+The CoralNet collection of the Blue Alliance \cite{bluealliance2024} supplied 1,796 photo-quadrat images from four sites in Puerto Galera and Calapan, photographed at six stations in July and August 2024. Each image was cropped to a centered square that removes the blurriest edges and most of the measuring tape, and the images were analyzed in their original colors. The researchers drew 4,482 colony boxes on 210 of these images, divided into 150 training, 30 validation, and 30 test images. Each image was assigned to one researcher, except for 10 test images that both researchers boxed independently, and marine biologists of the University of San Carlos reviewed the dataset.
+
+\begin{table}[t]
+\caption{Data Partitions Used in the Study}
+\label{tab:data}
+\centering
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Data & Training & Validation & Test \\
+\midrule
+Roboflow pictures & 223 & 28 & 28 \\
+Boxed CoralNet images & 150 & 30 & 30 \\
+Classification patches & 7,599 & 1,245 & 1,025 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Coral Colony Detector}
+The CoralNet images carry a strong blue-green water tint, while the Roboflow pictures are nearly neutral in color but often hazier. Instead of altering the survey images, every Roboflow training picture received one extra copy whose two color channels in the LAB color space were shifted to match the mean and spread of a randomly drawn CoralNet image. Brightness and shapes were left unchanged, so the boxes stayed valid. The final training set held the 223 Roboflow training pictures, their 223 tinted copies, and the 150 boxed CoralNet images, which were listed three times so that the detector saw the target imagery more often.
+
+YOLOv8m, pretrained on COCO, was trained at an input size of 1,280 pixels with AdamW (learning rate 0.001, weight decay 0.0005), a batch of 8 images with gradients accumulated to 64, up to 100 epochs with early stopping after 20 epochs without improvement, and the default Ultralytics augmentation with vertical flips. The model was trained with three random seeds (0, 1, and 2), and the best epoch of each run on the Roboflow validation split was kept.
+
+The three detectors were then combined into one. Their boxes are grouped when they overlap with an Intersection over Union (IoU) of at least 0.5, and a group is kept only if all three detectors found it. The combined box is the confidence-weighted average of the three boxes, in the spirit of weighted boxes fusion \cite{solovyev2021}, and its score is the highest of the three confidences. The confidence threshold of 51.4\% was chosen on the 30 CoralNet validation images as the one that gave the highest recall while keeping the precision at 67\% or above.
+
+\subsection{Colony Patches and Labels}
+The detector was run on the CoralNet images, and each detected box was enlarged by 10\% on each side, clipped to the image, and saved as a patch at the image's own resolution. The researchers labeled each patch as Living Coral (LC), Partially Bleached (PB), Dead Coral (DC), Dead Coral with Algae (DCA), or OTHERS, the last being a detection that is not a single gradable hard coral colony. The health classes follow standard survey categories \cite{hill2004,english1997}. The patches were split by quadrat, with 20\% of the quadrats of each station assigned to validation, and patches whose longer side measures less than 100 pixels or that were marked as unsure were left out. This gave 8,844 patches from 1,447 images for training and validation. A further 1,025 test patches came from 188 other images and were labeled without any model output being seen.
+
+\subsection{Health Classification Cascade}
+Two ResNet50 models pretrained on ImageNet were trained, each with its final layer replaced. The filter separates CORAL patches (LC, PB, DC, and DCA) from OTHERS and sees each patch in its original colors. The health classifier assigns each CORAL patch to one of the four health classes. It was trained on 6,703 CORAL patches and validated on 1,051.
+
+For the health classifier, SAM 2.1 (base version) outlined the colony using the detector box as the prompt. The pixels inside the outline kept their color, and every pixel outside it was converted to grayscale, so the shape and texture of the surroundings remain visible and only their color is removed (Fig.~\ref{fig:gray}). If the outline covered less than 5\% of the box, the patch stayed in color. The same treatment was applied to the training, validation, and test patches and is applied when the pipeline runs.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_grayscale_patches.jpg}
+\caption{Validation patches of the four health classes in their original colors (top) and with the grayscale background seen by the health classifier (bottom).}
+\label{fig:gray}
+\end{figure}
+
+Each patch was resized so that its longer side measures 224 pixels and padded to a square. Both models were trained with a cross-entropy loss weighted by inverse class frequency, AdamW (learning rate 0.0001, weight decay 0.0001), a batch of 32, flips, 90-degree rotations, small shifts and scaling, and brightness and contrast changes of up to 10\%. Hue and saturation were never changed, since health is judged largely from color. Training ran for up to 40 epochs with early stopping after 8 epochs without improvement, with the best epoch chosen by balanced accuracy for the filter and macro-F1 for the health classifier, and each model was trained with three seeds.
+
+In the final setup, every patch is turned into eight versions (four rotations and their mirrored copies), and the class probabilities are averaged over the three seeds and the eight versions. A patch is labeled OTHERS if its averaged OTHERS probability reaches the filter threshold, and it otherwise receives the health class with the highest averaged probability. The threshold of 66.3\% was set on the 1,245 validation patches as the smallest value that still keeps at least 95\% of the coral patches as coral.
+
+\subsection{Evaluation}
+A detection was a true positive when its IoU with a reference box was at least 0.5, with each prediction matched to at most one reference box \cite{everingham2015}. On the images boxed by both researchers, the boxes of each researcher counted for half. The detector was evaluated with recall, precision, F1-score, and mAP50, and its main measure was recall, since a colony that the detector misses can never receive a health label. The cascade was evaluated with macro-F1 over the four health classes \cite{sokolova2009} and with accuracy over all five classes. A coral patch that the filter labeled OTHERS counts as an error. Confidence intervals of 95\% were computed by resampling the images 2,000 times. To check that the two stages work together, the complete pipeline was also run on the 268 CoralNet validation images that hold labeled patches, and every detector box that overlapped a labeled patch with an IoU of at least 0.5 was cut like the training patches and classified.
+
+\section{Results}
+\subsection{Detector}
+The three detector runs stopped early after 45 to 51 epochs, with a mean mAP50 of 68.9\% on the Roboflow validation split. Table~\ref{tab:det} shows the results on the CoralNet images. On the validation images, combining the three detectors raised the recall from between 63.7\% and 66.6\% to 74.3\% at about the same precision. On the 30 test images, the combined detector found 73.9\% of the colonies (95\% CI [66.4\%, 81.1\%]) with a precision of 68.4\%, an F1-score of 71.0\%, and an mAP50 of 73.3\%. The test results were close to the validation results, so the detector generalized to new survey images. Both recall and precision were higher than those of the single-class coral detector of Ouassine et al.\ \cite{ouassine2024}, although the two studies used different images.
+
+\begin{table}[t]
+\caption{Detector Results on the CoralNet Images (\%)}
+\label{tab:det}
+\centering
+\footnotesize
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Detector & Images & Recall & Precision & F1 & mAP50 \\
+\midrule
+Seed 0 & Validation & 66.6 & 63.1 & 64.8 & 67.4 \\
+Seed 1 & Validation & 64.0 & 71.1 & 67.4 & 69.3 \\
+Seed 2 & Validation & 63.7 & 67.3 & 65.4 & 66.6 \\
+Combined & Validation & 74.3 & 67.1 & 70.5 & 71.0 \\
+Combined & Test & 73.9 & 68.4 & 71.0 & 73.3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_detection_examples.jpg}
+\caption{The combined detector on two CoralNet validation images.}
+\label{fig:detex}
+\end{figure}
+
+Fig.~\ref{fig:detex} shows the combined detector on two validation images, one where it found most of the boxed colonies and one where it missed more colonies and drew boxes that matched no reference box. A box around real coral that the researcher outlined differently, for example as two colonies instead of one, also counts as unmatched.
+
+\subsection{Health Classification}
+On the validation patches, the three filters reached a balanced accuracy between 81.6\% and 83.2\%, and the three health classifiers a macro-F1 between 81.2\% and 82.1\%. The final setup reached a macro-F1 of 78.4\% on the complete cascade, higher than that of any single seed (76.1\% to 77.2\%).
+
+On the 1,025 test patches, the cascade reached an accuracy of 80.1\% and a macro-F1 of 82.4\% (95\% CI [80.0\%, 84.7\%]). This accuracy was higher than the 77.6\% that Vyshnav et al.\ \cite{vyshnav2024} reported for three health classes, while the cascade separated four health classes and the OTHERS class. Table~\ref{tab:cls} and Fig.~\ref{fig:cm} show that Dead Coral and Living Coral were recognized best, while Partially Bleached had the lowest F1-score. Most errors between health classes occurred between neighboring states, such as Partially Bleached patches labeled as Living Coral (14.4\%), since the line between a healthy and a slightly pale colony is not always sharp. The filter discarded only 4.2\% of the coral patches. The OTHERS class was the weakest part of the cascade, since the filter caught 52.2\% of the OTHERS patches and the cascade labeled most of the rest as Living Coral or Dead Coral with Algae.
+
+\begin{table}[t]
+\caption{Classification Results on the 1,025 Test Patches (\%)}
+\label{tab:cls}
+\centering
+\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Class & Patches & Precision & Recall & F1 \\
+\midrule
+Living Coral (LC) & 465 & 86.4 & 83.0 & 84.6 \\
+Partially Bleached (PB) & 181 & 72.7 & 79.6 & 76.0 \\
+Dead Coral (DC) & 142 & 91.4 & 82.4 & 86.7 \\
+Dead Coral with Algae (DCA) & 124 & 74.2 & 92.7 & 82.4 \\
+OTHERS & 113 & 60.8 & 52.2 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\columnwidth]{fig_confusion.png}
+\caption{Confusion matrix of the cascade on the 1,025 test patches.}
+\label{fig:cm}
+\end{figure}
+
+\subsection{Complete Pipeline}
+On the 268 validation images, the complete pipeline found 908 of the 1,199 labeled patches (75.7\%), including the OTHERS patches, and classified them with a macro-F1 of 80.1\% (95\% CI [77.0\%, 82.9\%]). This is almost the same as the 80.2\% of the cascade on the stored patches of the same colonies, so the boxes of the detector did not reduce the quality of the classification. When the colonies that were not found are counted as errors, the pipeline gave the correct health label to 63.4\% of the labeled colonies on average across the four health classes, and Dead Coral with Algae was the class found least often. The pipeline took a median of 2.1 seconds per image on an NVIDIA L4 GPU. Fig.~\ref{fig:pipe} shows its output on a validation image.
+
+\begin{figure}[!b]
+\centering
+\includegraphics[width=0.66\columnwidth]{fig_pipeline_example.jpg}
+\caption{The complete pipeline on a CoralNet validation image.}
+\label{fig:pipe}
+\end{figure}
+
+\begin{figure*}[t]
+\centering
+\begin{tabular}{@{}c@{\hspace{3mm}}c@{}}
+\includegraphics[height=4.05cm]{fig_coraldac_map.png} &
+\includegraphics[height=4.05cm]{fig_coraldac_image.png} \\[1mm]
+\footnotesize (a) Station map with the heatmap & \footnotesize (b) Image page with the detected colonies \\
+\end{tabular}
+\caption{Main screens of CoralDAC.}
+\label{fig:app}
+\end{figure*}
+
+\section{Discussion}
+The two stages do not limit the pipeline equally. Once a colony is found, the cascade labels its health correctly in most cases, and the boxes of the detector did not lower the quality of the classification, since the complete pipeline reached almost the same macro-F1 as the cascade on the stored patches of the same colonies. The detector is the weaker stage. It found about three quarters of the colonies and only 67.1\% of the dead colonies covered by algae. A colony that the detector misses never receives a health label, so the pipeline is most likely to undercount Dead Coral with Algae.
+
+Most classification errors fell between neighboring health states, and the filter caught only about half of the patches that were not a gradable hard coral colony, so the cascade gave most of the rest a health class. Compared with earlier studies, the detector reached a higher precision and recall than the single-class detector of Ouassine et al.\ \cite{ouassine2024}, and the cascade reached a higher accuracy than the three-class model of Vyshnav et al.\ \cite{vyshnav2024}. These studies used other images and data splits, so the comparison places the results among earlier work but does not show that one method is better than the other.
+
+The findings have limits. The detector test rests on 30 images from one survey program, so its confidence interval is wide. The complete pipeline was measured on validation images whose patches also set the filter threshold and chose the best epochs, so that result is somewhat optimistic. The images cover four sites and two survey months in 2024, so the results may not carry over to other reefs, cameras, or seasons, and the pipeline counts colonies by their boxes without measuring their area.
+
+\section{Deployment and Testing of CoralDAC}
+The pipeline was integrated into CoralDAC, a web application that presents coral health on an interactive map of the six survey stations (Fig.~\ref{fig:app}a). The CoralNet images carry one coordinate per station, so the colonies of each image were counted per health class and summed per station. The heatmap shows one quantity at a time, by default the share of detected colonies that are partially bleached, dead, or dead with algae, either per quadrat or as a station total. A station page lists its images with their counts, and an image page shows the photograph with each detected colony boxed in the color of its health class, together with the patch and health class of each colony (Fig.~\ref{fig:app}b). Signed-in users can upload JPEG and PNG images, give their location through the GPS data of the photograph, a chosen station, or coordinates, and have them analyzed by the same pipeline on a GPU model server.
+
+The deployed application was tested against the pipeline output. It held all 1,796 survey images and the 41,798 detections that the pipeline made in them, of which 36,284 were classified as coral colonies, and the station totals equaled the sum of the image counts at each of the six stations. For a validation image, the application showed the same 13 colonies with the same boxes and health classes as a direct run of the pipeline. Uploading an image, assigning it to a station, and deleting it worked as intended, and the application refused an image that was already part of the survey, so survey images cannot be counted twice. Every page displayed correctly in the light and dark themes and on a screen 390 pixels wide.
+
+\section{Conclusion}
+This study developed a two-stage pipeline that localizes hard coral colonies in underwater photo-quadrat images and grades the health of each colony. The combined YOLOv8m detector found 73.9\% of the colonies on held-out survey images, and the ResNet50 cascade with a SAM 2.1 grayscale background reached an accuracy of 80.1\% and a macro-F1 of 82.4\% on held-out patches. The detector is the weaker of the two stages, and the station counts of CoralDAC matched the pipeline output. The pipeline is best used as an assistive tool whose output experts check. Future work should add boxed images from the target reefs, especially of algae-covered dead colonies, use the SAM 2.1 outlines to report coral cover by health class, and record a GPS position for each quadrat so that the map can show patterns within a station.
+
+\section*{Acknowledgment}
+The authors thank the marine biologists of the Biology Department of the University of San Carlos and the USC Biological Museum for reviewing the dataset, and the Blue Alliance for sharing the survey images on CoralNet.
+
+% balances the two columns of the last page; move the number if the text above changes
+\IEEEtriggeratref{21}
+\begin{thebibliography}{00}
+\bibitem{souter2021} D. Souter, S. Planes, J. Wicquart, M. Logan, D. Obura, and F. Staub, Eds., \textit{Status of Coral Reefs of the World: 2020 Report}. Global Coral Reef Monitoring Network and International Coral Reef Initiative, 2021, doi: 10.59387/WOTJ9184.
+\bibitem{hughes2017} T. P. Hughes \textit{et al.}, ``Global warming and recurrent mass bleaching of corals,'' \textit{Nature}, vol. 543, no. 7645, pp. 373--377, 2017.
+\bibitem{licuanan2019} W. Y. Licuanan, R. Robles, and M. Reyes, ``Status and recent trends in coral reefs of the Philippines,'' \textit{Mar. Pollut. Bull.}, vol. 142, pp. 544--550, 2019.
+\bibitem{riverasosa2025} A. Rivera-Sosa \textit{et al.}, ``Six decades of global coral bleaching monitoring: A review of methods and call for enhanced standardization and coordination,'' \textit{Front. Mar. Sci.}, vol. 12, Art. no. 1547870, 2025.
+\bibitem{beijbom2015} O. Beijbom \textit{et al.}, ``Towards automated annotation of benthic survey images: Variability of human experts and operational modes of automation,'' \textit{PLoS ONE}, vol. 10, no. 7, Art. no. e0130312, 2015.
+\bibitem{gonzalezrivero2020} M. Gonz\'alez-Rivero \textit{et al.}, ``Monitoring of coral reefs using artificial intelligence: A feasible and cost-effective approach,'' \textit{Remote Sens.}, vol. 12, no. 3, Art. no. 489, 2020.
+\bibitem{ouassine2024} Y. Ouassine \textit{et al.}, ``Automatic coral detection with YOLO: A deep learning approach for efficient and accurate coral reef monitoring,'' in \textit{Artificial Intelligence. ECAI 2023 International Workshops}, CCIS. Cham, Switzerland: Springer, 2024, pp. 170--177.
+\bibitem{wang2024} S. Wang \textit{et al.}, ``ML-Net: A multi-local perception network for healthy and bleached coral image classification,'' \textit{J. Mar. Sci. Eng.}, vol. 12, no. 8, Art. no. 1266, 2024.
+\bibitem{anwarul2025} S. Anwarul and R. Tanwar, ``CoralClassify: Advancing coral health monitoring using deep learning,'' \textit{Procedia Comput. Sci.}, vol. 259, pp. 88--97, 2025.
+\bibitem{patel2024} J. Patel, E. Shah, R. Chauhan, and P. Makwana, ``Automated detection of coral bleaching using YOLOv8: A deep learning approach for reef health monitoring,'' 2024. [Online]. Available: \url{https://theacademic.in/wp-content/uploads/2025/01/83.pdf}
+\bibitem{vyshnav2024} K. Vyshnav, R. Sooryanarayanan, and T. V. Madhav, ``Analysis of underwater coral reef health using neural networks,'' in \textit{Proc. OCEANS 2024}, Singapore, 2024, pp. 1--6.
+\bibitem{bluealliance2024} Blue Alliance, ``OM bleaching monitoring (Puerto Galera \& Calapan),'' CoralNet, 2024. [Online]. Available: \url{https://coralnet.ucsd.edu/source/5363/}
+\bibitem{ravi2024} N. Ravi \textit{et al.}, ``SAM 2: Segment anything in images and videos,'' arXiv:2408.00714, 2024.
+\bibitem{redmon2016} J. Redmon, S. Divvala, R. Girshick, and A. Farhadi, ``You only look once: Unified, real-time object detection,'' in \textit{Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)}, 2016, pp. 779--788.
+\bibitem{jocher2023} G. Jocher, A. Chaurasia, and J. Qiu, ``Ultralytics YOLOv8,'' 2023. [Online]. Available: \url{https://github.com/ultralytics/ultralytics}
+\bibitem{he2016} K. He, X. Zhang, S. Ren, and J. Sun, ``Deep residual learning for image recognition,'' in \textit{Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)}, 2016, pp. 770--778.
+\bibitem{gomezrios2019} A. G\'omez-R\'ios \textit{et al.}, ``Towards highly accurate coral texture images classification using deep convolutional neural networks and data augmentation,'' \textit{Expert Syst. Appl.}, vol. 118, pp. 315--328, 2019.
+\bibitem{schneider2020} S. Schneider, S. Greenberg, G. W. Taylor, and S. C. Kremer, ``Three critical factors affecting automated image species recognition performance for camera traps,'' \textit{Ecol. Evol.}, vol. 10, no. 7, pp. 3503--3517, 2020.
+\bibitem{akkaynak2018} D. Akkaynak and T. Treibitz, ``A revised underwater image formation model,'' in \textit{Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)}, 2018, pp. 6723--6732.
+\bibitem{ribeiro2016} M. T. Ribeiro, S. Singh, and C. Guestrin, ```Why should I trust you?' Explaining the predictions of any classifier,'' in \textit{Proc. 22nd ACM SIGKDD Int. Conf. Knowl. Discov. Data Min.}, 2016, pp. 1135--1144.
+\bibitem{xiao2020} K. Xiao, L. Engstrom, A. Ilyas, and A. Madry, ``Noise or signal: The role of image backgrounds in object recognition,'' arXiv:2006.09994, 2020.
+\bibitem{siebeck2006} U. E. Siebeck, N. J. Marshall, A. Kl\"uter, and O. Hoegh-Guldberg, ``Monitoring coral bleaching using a colour reference card,'' \textit{Coral Reefs}, vol. 25, no. 3, pp. 453--460, 2006.
+\bibitem{beery2019} S. Beery, D. Morris, and S. Yang, ``Efficient pipeline for camera trap image review,'' arXiv:1907.06772, 2019.
+\bibitem{norouzzadeh2021} M. S. Norouzzadeh \textit{et al.}, ``A deep active learning system for species identification and counting in camera trap images,'' \textit{Methods Ecol. Evol.}, vol. 12, no. 1, pp. 150--161, 2021.
+\bibitem{gadot2024} T. Gadot \textit{et al.}, ``To crop or not to crop: Comparing whole-image and cropped classification on a large dataset of camera trap images,'' \textit{IET Comput. Vis.}, vol. 18, no. 8, pp. 1193--1208, 2024.
+\bibitem{lakshminarayanan2017} B. Lakshminarayanan, A. Pritzel, and C. Blundell, ``Simple and scalable predictive uncertainty estimation using deep ensembles,'' in \textit{Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol. 30, 2017, pp. 6402--6413.
+\bibitem{moshkov2020} N. Moshkov, B. Mathe, A. Kertesz-Farkas, R. Hollandi, and P. Horvath, ``Test-time augmentation for deep learning-based cell segmentation on microscopy images,'' \textit{Sci. Rep.}, vol. 10, Art. no. 5068, 2020.
+\bibitem{lifeform2026a} LifeFormAnnotation, ``Coral Quadrat 2 (version 9),'' Roboflow Universe, 2026. [Online]. Available: \url{https://universe.roboflow.com/lifeformannotation/coral-quadrat-2}
+\bibitem{lifeform2026b} LifeFormAnnotation, ``Coral Quadrat MD (version 7),'' Roboflow Universe, 2026. [Online]. Available: \url{https://universe.roboflow.com/lifeformannotation/coral-quadrat-md}
+\bibitem{solovyev2021} R. Solovyev, W. Wang, and T. Gabruseva, ``Weighted boxes fusion: Ensembling boxes from different object detection models,'' \textit{Image Vis. Comput.}, vol. 107, Art. no. 104117, 2021.
+\bibitem{hill2004} J. Hill and C. Wilkinson, \textit{Methods for Ecological Monitoring of Coral Reefs: A Resource for Managers}. Townsville, Australia: Australian Institute of Marine Science, 2004.
+\bibitem{english1997} S. English, C. Wilkinson, and V. Baker, Eds., \textit{Survey Manual for Tropical Marine Resources}, 2nd ed. Townsville, Australia: Australian Institute of Marine Science, 1997.
+\bibitem{everingham2015} M. Everingham \textit{et al.}, ``The Pascal Visual Object Classes challenge: A retrospective,'' \textit{Int. J. Comput. Vis.}, vol. 111, no. 1, pp. 98--136, 2015.
+\bibitem{sokolova2009} M. Sokolova and G. Lapalme, ``A systematic analysis of performance measures for classification tasks,'' \textit{Inf. Process. Manage.}, vol. 45, no. 4, pp. 427--437, 2009.
+\end{thebibliography}
+
+\end{document}

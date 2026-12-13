@@ -1,0 +1,246 @@
+{
+ "split": "det_test",
+ "rehearsal": false,
+ "finished_at": "2026-10-18T11:29:54",
+ "final_detector": "final_detector.json",
+ "config_hash": "5f0dbadf73",
+ "per_seed": [
+  {
+   "run_id": "1a74128a7c",
+   "seed": 0,
+   "score": {
+    "split": "det_test",
+    "mode": "whole",
+    "protocol": false,
+    "conf": 0.44701,
+    "threshold_rule": "given (from det_val)",
+    "recall": 0.5576,
+    "precision": 0.6471,
+    "f1": 0.599,
+    "ap50": 0.6156,
+    "n_images": 20,
+    "n_gt": 386.5,
+    "ci95": {
+     "recall": [
+      0.487,
+      0.6143
+     ],
+     "precision": [
+      0.5591,
+      0.7176
+     ],
+     "f1": [
+      0.5295,
+      0.6527
+     ]
+    }
+   },
+   "protocol": {
+    "split": "det_test",
+    "mode": "whole",
+    "protocol": true,
+    "conf": 0.44701,
+    "threshold_rule": "given (from det_val)",
+    "recall": 0.5576,
+    "precision": 0.6471,
+    "f1": 0.599,
+    "ap50": 0.6157,
+    "n_images": 20,
+    "n_gt": 386.5,
+    "ci95": {
+     "recall": [
+      0.487,
+      0.6143
+     ],
+     "precision": [
+      0.5591,
+      0.7176
+     ],
+     "f1": [
+      0.5295,
+      0.6527
+     ]
+    }
+   },
+   "quadrat_test_mAP50": 0.5695
+  },
+  {
+   "run_id": "e835929ef5",
+   "seed": 1,
+   "score": {
+    "split": "det_test",
+    "mode": "whole",
+    "protocol": false,
+    "conf": 0.41334,
+    "threshold_rule": "given (from det_val)",
+    "recall": 0.5498,
+    "precision": 0.625,
+    "f1": 0.585,
+    "ap50": 0.5957,
+    "n_images": 20,
+    "n_gt": 386.5,
+    "ci95": {
+     "recall": [
+      0.4643,
+      0.6199
+     ],
+     "precision": [
+      0.5268,
+      0.7012
+     ],
+     "f1": [
+      0.5024,
+      0.6469
+     ]
+    }
+   },
+   "protocol": {
+    "split": "det_test",
+    "mode": "whole",
+    "protocol": true,
+    "conf": 0.41334,
+    "threshold_rule": "given (from det_val)",
+    "recall": 0.5498,
+    "precision": 0.625,
+    "f1": 0.585,
+    "ap50": 0.5957,
+    "n_images": 20,
+    "n_gt": 386.5,
+    "ci95": {
+     "recall": [
+      0.4643,
+      0.6199
+     ],
+     "precision": [
+      0.5268,
+      0.7012
+     ],
+     "f1": [
+      0.5024,
+      0.6469
+     ]
+    }
+   },
+   "quadrat_test_mAP50": 0.5987
+  },
+  {
+   "run_id": "d2bd330e83",
+   "seed": 2,
+   "score": {
+    "split": "det_test",
+    "mode": "whole",
+    "protocol": false,
+    "conf": 0.3452,
+    "threshold_rule": "given (from det_val)",
+    "recall": 0.5679,
+    "precision": 0.6218,
+    "f1": 0.5936,
+    "ap50": 0.6029,
+    "n_images": 20,
+    "n_gt": 386.5,
+    "ci95": {
+     "recall": [
+      0.5063,
+      0.6185
+     ],
+     "precision": [
+      0.5466,
+      0.6796
+     ],
+     "f1": [
+      0.5352,
+      0.6388
+     ]
+    }
+   },
+   "protocol": {
+    "split": "det_test",
+    "mode": "whole",
+    "protocol": true,
+    "conf": 0.3452,
+    "threshold_rule": "given (from det_val)",
+    "recall": 0.5679,
+    "precision": 0.6218,
+    "f1": 0.5936,
+    "ap50": 0.6033,
+    "n_images": 20,
+    "n_gt": 386.5,
+    "ci95": {
+     "recall": [
+      0.5063,
+      0.6185
+     ],
+     "precision": [
+      0.5466,
+      0.6796
+     ],
+     "f1": [
+      0.5352,
+      0.6388
+     ]
+    }
+   },
+   "quadrat_test_mAP50": 0.604
+  }
+ ],
+ "mean": {
+  "recall": {
+   "mean": 0.5584,
+   "ci95": [
+    0.4903,
+    0.6137
+   ]
+  },
+  "precision": {
+   "mean": 0.6313,
+   "ci95": [
+    0.5505,
+    0.6924
+   ]
+  },
+  "f1": {
+   "mean": 0.5926,
+   "ci95": [
+    0.5258,
+    0.6421
+   ]
+  },
+  "n_images": 20,
+  "n_seeds": 3,
+  "resamples": 2000
+ },
+ "mean_protocol": {
+  "recall": {
+   "mean": 0.5584,
+   "ci95": [
+    0.4903,
+    0.6137
+   ]
+  },
+  "precision": {
+   "mean": 0.6313,
+   "ci95": [
+    0.5505,
+    0.6924
+   ]
+  },
+  "f1": {
+   "mean": 0.5926,
+   "ci95": [
+    0.5258,
+    0.6421
+   ]
+  },
+  "n_images": 20,
+  "n_seeds": 3,
+  "resamples": 2000
+ },
+ "inter_boxer_ceiling": {
+  "B_vs_A": 0.8256,
+  "A_vs_B": 0.8656,
+  "mean": 0.8456,
+  "n_images": 10
+ },
+ "success_target_recall": 0.6,
+ "target_met": false
+}

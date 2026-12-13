@@ -1,0 +1,60 @@
+{
+ "machine": "colab_t4",
+ "measured_at": "2026-11-11T05:11:32",
+ "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+ "cpus": 8,
+ "ram_gb": 54.8,
+ "torch": "2.14.1+cu130",
+ "resnet50_fp32_deterministic": {
+  "train_img_per_s_b32": 100.4,
+  "eval_img_per_s_b64": 349.5,
+  "peak_gpu_memory_gb": 3.16
+ },
+ "loader": {
+  "cpu_ms_per_train_image": 2.15,
+  "img_per_s_with_2_workers": 931.3,
+  "bottleneck": "GPU"
+ },
+ "sam21_base_s_per_patch": 0.286,
+ "workload_from_frozen_runs": [
+  [
+   16,
+   7599,
+   1245
+  ],
+  [
+   18,
+   6578,
+   1051
+  ],
+  [
+   11,
+   7599,
+   1245
+  ],
+  [
+   16,
+   6578,
+   1051
+  ],
+  [
+   13,
+   7599,
+   1245
+  ],
+  [
+   15,
+   6578,
+   1051
+  ]
+ ],
+ "estimate_hours": {
+  "sam_outlines_h": 0.7,
+  "caches_h": 0.06,
+  "training_h": 1.73,
+  "validation_h": 0.08,
+  "d8_outputs_h": 0.04,
+  "notebook_12_h": 3.01
+ },
+ "note": "estimate assumes the new runs stop after as many rounds as the frozen L4 runs; +15% overhead"
+}

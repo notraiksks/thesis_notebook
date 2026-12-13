@@ -1,0 +1,20 @@
+{
+  "log_entry": "V2-0299",
+  "amendment": "A21",
+  "config_sha256": "907d0abd6a079f1ec26c9b754c9753e83f7349c97db548fef83e776f6c71bcbf",
+  "bundle_sha256": "30095448787326834445a8b21b16afc5dfc76a28ee9585325a6a0598b9846f46",
+  "payload_bytes": 1545659760,
+  "crops": 1025,
+  "models": 15,
+  "labels_included": false,
+  "offline_checks_passed": 7,
+  "actual_test_inference_run": false,
+  "actual_test_scoring_run": false,
+  "requires_user_colab_launch": true,
+  "drive_written": false,
+  "estimate_minutes": [
+    15,
+    25
+  ],
+  "estimate_basis": "Prior L4 D8 prediction/export tail median56.1s at1245 crops;15*56.1*1025/1245 ~693s plusSAM ~141s and cache/setup variability; not measured test runtime."
+}

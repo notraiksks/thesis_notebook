@@ -1,0 +1,91 @@
+{
+ "made_at": "2026-11-05T09:09:32",
+ "mode": "val",
+ "label": "det_val30 (selection data)",
+ "config": "ops/configs/final_detector_e3x_combined.json",
+ "config_sha256": "a2b8b365bfc255490f624368c599a2490a9a1002e04feff03f0f88e0b5653ead",
+ "predictions_from": "ops/results/rehearsal_det_val30_a8",
+ "threshold": 0.51432,
+ "rpf_equals_record": true,
+ "all": {
+  "split": "det_val",
+  "mode": "whole",
+  "protocol": false,
+  "conf": 0.51432,
+  "threshold_rule": "given (from det_val)",
+  "recall": 0.7428,
+  "precision": 0.6708,
+  "f1": 0.705,
+  "ap50": 0.7102,
+  "n_images": 30,
+  "n_gt": 661.0,
+  "ci95": {
+   "recall": [
+    0.6931,
+    0.7875
+   ],
+   "precision": [
+    0.6115,
+    0.7192
+   ],
+   "f1": [
+    0.6576,
+    0.7411
+   ]
+  }
+ },
+ "Detector-Boxing det_val": {
+  "split": "det_val",
+  "mode": "whole",
+  "protocol": false,
+  "conf": 0.51432,
+  "threshold_rule": "given (from det_val)",
+  "recall": 0.7772,
+  "precision": 0.63,
+  "f1": 0.6959,
+  "ap50": 0.6819,
+  "n_images": 10,
+  "n_gt": 184.0,
+  "ci95": {
+   "recall": [
+    0.6642,
+    0.8629
+   ],
+   "precision": [
+    0.5213,
+    0.7308
+   ],
+   "f1": [
+    0.6008,
+    0.777
+   ]
+  }
+ },
+ "For_Boxing val": {
+  "split": "det_val",
+  "mode": "whole",
+  "protocol": false,
+  "conf": 0.51432,
+  "threshold_rule": "given (from det_val)",
+  "recall": 0.7296,
+  "precision": 0.6891,
+  "f1": 0.7088,
+  "ap50": 0.7239,
+  "n_images": 20,
+  "n_gt": 477.0,
+  "ci95": {
+   "recall": [
+    0.6745,
+    0.7783
+   ],
+   "precision": [
+    0.6187,
+    0.738
+   ],
+   "f1": [
+    0.657,
+    0.7466
+   ]
+  }
+ }
+}

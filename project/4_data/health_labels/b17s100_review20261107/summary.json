@@ -1,0 +1,15 @@
+{
+  "amendment": "A19",
+  "method": "model-assisted expert revision",
+  "source": "data/stage2-crops/b17s100/labels_consensus.csv",
+  "source_sha256": "ee02ed9caf0a55ccace023d7d454b69786fc67b2a317777e5422ade135296bee",
+  "review_sha256": "9e3739b7780ed7044abdf9c06a3bc3126919f1434d9f16ec248d08be2751352e",
+  "rows": 6897,
+  "train": 5599,
+  "val": 1245,
+  "previous_val": 1258,
+  "unsure_excluded": 13,
+  "confirmed": 290,
+  "changed_class": 171,
+  "sha256": "679493ddaf1a0b15fa70dcd0d25f897889732c2bddd0323a202a805140bd2b3a"
+}

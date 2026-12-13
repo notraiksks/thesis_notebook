@@ -1,0 +1,28 @@
+{
+  "_status": "DRAFT starting recipe (Ultralytics defaults for YOLOv8s fine-tuning). Values are fixed in preregistration_v2.json before any run; changes after that are logged as runs with new configs, chosen on quadrat val / det_val only.",
+  "name": "baseline",
+  "model": "yolov8s.pt",
+  "train": {
+    "imgsz": 640,
+    "epochs": 100,
+    "patience": 20,
+    "batch": 16,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "lrf": 0.01,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 3,
+    "close_mosaic": 10,
+    "hsv_h": 0.015,
+    "hsv_s": 0.7,
+    "hsv_v": 0.4,
+    "degrees": 0.0,
+    "translate": 0.1,
+    "scale": 0.5,
+    "fliplr": 0.5,
+    "flipud": 0.5,
+    "mosaic": 1.0,
+    "mixup": 0.0
+  },
+  "plots": true
+}

@@ -1,0 +1,88 @@
+region_id,sheet,image,conf,area,verdict (colony / several colonies / not coral / unsure),comment
+1,1,Coral-Garden/Deep/2024-07/T3/GOPR3034.JPG,0.201,0.455,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+2,1,Sapangan/Deep/2024-07/T1/P7031644.JPG,0.324,0.452,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+3,1,Sapangan/Deep/2024-07/T2/GOPR3309.JPG,0.282,0.445,"sand, ground-surface",
+4,1,Coral-Garden/Shallow/2024-08/T1/GOPR4855.JPG,0.356,0.434,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+5,1,Coral-Garden/Shallow/2024-07/T1/GOPR3120.JPG,0.188,0.424,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+6,1,Giant-Clam/Shallow/2024-08/T3/GOPR4489.JPG,0.276,0.421,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+7,1,Harka-Piloto/Deep/2024-07/T2/GOPR3658.JPG,0.236,0.416,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+8,1,Harka-Piloto/Deep/2024-07/T1/GOPR3565.JPG,0.372,0.409,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+9,1,Sapangan/Deep/2024-08/T2/GOPR4798.JPG,0.33,0.402,"sand, ground-surface",
+10,1,Harka-Piloto/Shallow/2024-07/T3/GOPR3828.JPG,0.16,0.398,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+11,1,Coral-Garden/Shallow/2024-07/T1/GOPR3125.JPG,0.26,0.391,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+12,1,Coral-Garden/Deep/2024-07/T2/GOPR2984.JPG,0.428,0.386,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+13,2,Coral-Garden/Shallow/2024-07/T1/GOPR3120.JPG,0.361,0.382,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+14,2,Sapangan/Deep/2024-08/T3/GOPR5032.JPG,0.299,0.376,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+15,2,Giant-Clam/Shallow/2024-07/T3/GOPR3516.JPG,0.387,0.368,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+16,2,Sapangan/Deep/2024-07/T3/GOPR3324.JPG,0.419,0.358,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+17,2,Sapangan/Deep/2024-08/T3/GOPR5068.JPG,0.297,0.354,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+18,2,Coral-Garden/Deep/2024-07/T3/GOPR3035.JPG,0.3,0.353,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+19,2,Harka-Piloto/Shallow/2024-08/T3/GOPR5628.JPG,0.419,0.328,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+20,2,Sapangan/Deep/2024-08/T1/GOPR4743.JPG,0.426,0.306,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+21,2,Sapangan/Deep/2024-08/T1/GOPR4742.JPG,0.436,0.303,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+22,2,Coral-Garden/Shallow/2024-07/T2/GOPR3155.JPG,0.287,0.29,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+23,2,Harka-Piloto/Shallow/2024-08/T3/GOPR5603.JPG,0.391,0.288,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+24,2,Harka-Piloto/Deep/2024-08/T1/GOPR5334.JPG,0.382,0.269,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+25,3,Harka-Piloto/Shallow/2024-08/T3/GOPR5603.JPG,0.319,0.269,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+26,3,Harka-Piloto/Deep/2024-07/T2/GOPR3617.JPG,0.296,0.266,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+27,3,Sapangan/Deep/2024-07/T3/GOPR3367.JPG,0.304,0.265,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+28,3,Harka-Piloto/Shallow/2024-08/T2/GOPR5528.JPG,0.154,0.246,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+29,3,Harka-Piloto/Deep/2024-08/T3/GOPR5423.JPG,0.382,0.24,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+30,3,Sapangan/Deep/2024-08/T2/GOPR4779.JPG,0.43,0.24,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+31,3,Giant-Clam/Shallow/2024-07/T3/GOPR3535.JPG,0.338,0.237,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+32,3,Coral-Garden/Deep/2024-07/T3/GOPR3034.JPG,0.335,0.236,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+33,3,Harka-Piloto/Shallow/2024-07/T3/GOPR3828.JPG,0.269,0.231,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+34,3,Giant-Clam/Shallow/2024-08/T2/GOPR4449.JPG,0.274,0.224,"sand, ground-surface",
+35,3,Giant-Clam/Shallow/2024-08/T1/GOPR4375.JPG,0.172,0.215,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+36,3,Sapangan/Deep/2024-07/T2/GOPR3268.JPG,0.405,0.215,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+37,4,Harka-Piloto/Shallow/2024-07/T2/GOPR3770.JPG,0.443,0.214,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+38,4,Coral-Garden/Shallow/2024-08/T2/GOPR4937.JPG,0.272,0.204,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+39,4,Sapangan/Deep/2024-08/T1/GOPR4743.JPG,0.359,0.202,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+40,4,Coral-Garden/Deep/2024-07/T3/GOPR3035.JPG,0.202,0.192,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+41,4,Coral-Garden/Shallow/2024-08/T2/GOPR4924.JPG,0.172,0.187,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+42,4,Harka-Piloto/Deep/2024-07/T2/GOPR3662.JPG,0.273,0.186,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+43,4,Giant-Clam/Shallow/2024-08/T3/GOPR4488.JPG,0.307,0.185,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+44,4,Harka-Piloto/Deep/2024-08/T1/GOPR5340.JPG,0.338,0.183,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+45,4,Sapangan/Deep/2024-07/T3/GOPR3355.JPG,0.195,0.173,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+46,4,Harka-Piloto/Deep/2024-08/T3/GOPR5434.JPG,0.28,0.17,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+47,4,Sapangan/Deep/2024-07/T3/GOPR3344.JPG,0.355,0.164,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+48,4,Harka-Piloto/Shallow/2024-08/T3/GOPR5587.JPG,0.243,0.162,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+49,5,Sapangan/Deep/2024-08/T2/GOPR4774.JPG,0.199,0.161,"sand, ground-surface",
+50,5,Harka-Piloto/Deep/2024-07/T3/GOPR3679.JPG,0.374,0.16,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+51,5,Harka-Piloto/Shallow/2024-07/T2/GOPR3749.JPG,0.431,0.159,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+52,5,Harka-Piloto/Shallow/2024-07/T3/GOPR3811.JPG,0.345,0.159,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+53,5,Sapangan/Deep/2024-08/T3/GOPR5033.JPG,0.198,0.159,"sand, ground-surface",
+54,5,Giant-Clam/Shallow/2024-07/T1/GOPR3402.JPG,0.216,0.154,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+55,5,Coral-Garden/Deep/2024-08/T1/GOPR4528.JPG,0.171,0.149,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+56,5,Sapangan/Deep/2024-07/T2/GOPR3268.JPG,0.211,0.144,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+57,5,Sapangan/Deep/2024-07/T2/GOPR3302.JPG,0.356,0.142,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+58,5,Coral-Garden/Shallow/2024-07/T1/GOPR3128.JPG,0.321,0.14,multiple colonies,
+59,5,Sapangan/Deep/2024-08/T1/GOPR4743.JPG,0.394,0.139,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+60,5,Harka-Piloto/Deep/2024-08/T3/GOPR5439.JPG,0.305,0.138,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+61,6,Coral-Garden/Deep/2024-07/T3/GOPR3030.JPG,0.405,0.136,rubbles,
+62,6,Harka-Piloto/Shallow/2024-07/T2/GOPR3780.JPG,0.197,0.133,multiple colonies,
+63,6,Harka-Piloto/Deep/2024-07/T2/GOPR3652.JPG,0.435,0.131,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+64,6,Coral-Garden/Deep/2024-07/T1/GOPR2938.JPG,0.444,0.13,massive rock,
+65,6,Coral-Garden/Deep/2024-07/T2/GOPR3021.JPG,0.227,0.13,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+66,6,Harka-Piloto/Deep/2024-08/T2/GOPR5371.JPG,0.175,0.129,multiple colonies,
+67,6,Giant-Clam/Shallow/2024-08/T2/GOPR4463.JPG,0.296,0.127,massive rock,
+68,6,Harka-Piloto/Deep/2024-08/T1/GOPR5317.JPG,0.225,0.127,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+69,6,Harka-Piloto/Shallow/2024-07/T1/GOPR3850.JPG,0.361,0.12,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+70,6,Harka-Piloto/Deep/2024-08/T2/GOPR5400.JPG,0.309,0.117,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+71,6,Harka-Piloto/Shallow/2024-07/T2/GOPR3770.JPG,0.396,0.117,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+72,6,Coral-Garden/Shallow/2024-07/T2/GOPR3155.JPG,0.431,0.116,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+73,7,Giant-Clam/Shallow/2024-07/T3/GOPR3492.JPG,0.35,0.115,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+74,7,Harka-Piloto/Shallow/2024-07/T1/GOPR3870.JPG,0.19,0.114,multiple colonies,
+75,7,Harka-Piloto/Deep/2024-08/T1/GOPR5326.JPG,0.439,0.111,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+76,7,Harka-Piloto/Deep/2024-08/T1/GOPR5334.JPG,0.413,0.111,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+77,7,Sapangan/Deep/2024-07/T3/GOPR3354.JPG,0.429,0.111,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+78,7,Harka-Piloto/Deep/2024-07/T3/GOPR3716.JPG,0.165,0.11,several colonies,
+79,7,Harka-Piloto/Deep/2024-08/T1/GOPR5331.JPG,0.202,0.109,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+80,7,Sapangan/Deep/2024-07/T2/GOPR3268.JPG,0.172,0.107,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+81,7,Coral-Garden/Shallow/2024-08/T3/GOPR4980.JPG,0.368,0.106,"rubbles, sand, ground-surface",
+82,7,Coral-Garden/Deep/2024-08/T1/GOPR4528.JPG,0.308,0.104,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+83,7,Sapangan/Deep/2024-08/T1/GOPR4729.JPG,0.324,0.103,"rubbles, sand, ground-surface",
+84,7,Coral-Garden/Shallow/2024-08/T1/GOPR4826.JPG,0.185,0.102,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+85,8,Giant-Clam/Shallow/2024-07/T1/GOPR3396.JPG,0.293,0.1,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+86,8,Harka-Piloto/Deep/2024-07/T3/GOPR3679.JPG,0.421,0.1,colony,"Some to many overlaps, not tightly boxed, not the entire massive whole coral colony is in the area, some hit and miss."
+87,8,Harka-Piloto/Shallow/2024-07/T1/GOPR3850.JPG,0.338,0.1,multiple colonies,

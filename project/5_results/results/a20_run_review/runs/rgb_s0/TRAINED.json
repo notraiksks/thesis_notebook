@@ -1,0 +1,101 @@
+{
+  "identity": "8e576104227193d217c82b46e5f66576900c56fd6f0bf7805365ac29883143a1",
+  "run": {
+    "run_id": "917da4421c",
+    "task": "health",
+    "recipe": {
+      "arch": "resnet50",
+      "weights": "IMAGENET1K_V2",
+      "imgsz": 224,
+      "optimizer": "AdamW",
+      "lr": 0.0001,
+      "weight_decay": 0.0001,
+      "batch": 32,
+      "epochs": 40,
+      "patience": 8,
+      "class_weights": "inverse_frequency",
+      "aug": "flip+rot90+affine(0.05,0.9-1.1)+bc0.1"
+    },
+    "labels": "data/a20/rgb/labels.csv",
+    "labels_sha256": "48dabf43ce5a287df5d87e6cb28978e2843c30b5c61eb5d6879924c8b0ee1647",
+    "seed": 0,
+    "crops_csv_sha256": "aba116a2abc488d68260230e2bd770bdba7d19d2b905169fbcb2f294f81952a3",
+    "start_weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+    "variant": "base",
+    "classes": [
+      "LC",
+      "PB",
+      "DC",
+      "DCA"
+    ],
+    "n_train": 6703,
+    "n_val": 1051,
+    "train_counts": [
+      2324,
+      1735,
+      1603,
+      1041
+    ],
+    "val_counts": [
+      452,
+      264,
+      180,
+      155
+    ],
+    "epochs_run": 15,
+    "best_epoch": 7,
+    "val_metric": "macro_f1",
+    "val_selected_max": 0.825,
+    "val_last": 0.784,
+    "val": {
+      "macro_f1": 0.8249667084534439,
+      "balanced_acc": 0.8178956997897905,
+      "acc": 0.8287345385347288,
+      "recall": [
+        0.9049,
+        0.6742,
+        0.8667,
+        0.8258
+      ],
+      "confusion": [
+        [
+          409,
+          31,
+          1,
+          11
+        ],
+        [
+          57,
+          178,
+          23,
+          6
+        ],
+        [
+          2,
+          22,
+          156,
+          0
+        ],
+        [
+          21,
+          6,
+          0,
+          128
+        ]
+      ]
+    },
+    "val_note": "val_selected_max is the maximum over epochs on the same val data used for early stopping: optimistic, not a generalisation estimate",
+    "device": "cuda:0",
+    "gpu": "NVIDIA L4",
+    "torchvision": "0.29.1+cu130",
+    "seconds": 1786.6,
+    "torch": "2.14.1+cu130",
+    "smoke": false,
+    "finished_at": "2026-11-07T21:36:49",
+    "best_weights": "runs/stage2/917da4421c/best.pt"
+  },
+  "files": {
+    "best.pt": "5dd78987bb899fd7943670527e3816f55ce46fc2a06561f8cbf43f000d8719ec",
+    "history.csv": "66ec1608ca446488b7ffef5b2a5ac62c5cf0942f2e14b3b09027f1e8a5295d3e"
+  }
+}

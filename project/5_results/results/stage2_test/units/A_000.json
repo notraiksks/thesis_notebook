@@ -1,0 +1,923 @@
+{
+ "kind": "A",
+ "key": "DB001_GOPR2952.JPG",
+ "n_ref": 22,
+ "n_det": 15,
+ "n_matched": 8,
+ "rows": {
+  "0": [
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 198.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 778.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "DCA",
+    "part": "A",
+    "long_side": 423.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "OTHERS",
+    "part": "A",
+    "long_side": 1365.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "LC",
+    "pred": "PB",
+    "part": "A",
+    "long_side": 176.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 331.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 191.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "LC",
+    "pred": "LC",
+    "part": "A",
+    "long_side": 317.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ],
+  "1": [
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 198.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 778.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "DCA",
+    "part": "A",
+    "long_side": 423.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "DCA",
+    "part": "A",
+    "long_side": 1365.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "LC",
+    "pred": "PB",
+    "part": "A",
+    "long_side": 176.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 331.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 191.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "LC",
+    "pred": "OTHERS",
+    "part": "A",
+    "long_side": 317.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ],
+  "2": [
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 198.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 778.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "DCA",
+    "part": "A",
+    "long_side": 423.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "DCA",
+    "part": "A",
+    "long_side": 1365.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "LC",
+    "pred": "PB",
+    "part": "A",
+    "long_side": 176.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 331.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 191.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "LC",
+    "pred": "DCA",
+    "part": "A",
+    "long_side": 317.0
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB001_GOPR2952.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ]
+ },
+ "probs": {
+  "0": [
+   [
+    0.007778533734381199,
+    0.0019232931081205606,
+    0.4112699031829834,
+    0.586651086807251,
+    0.00015577804879285395
+   ],
+   null,
+   null,
+   null,
+   null,
+   null,
+   [
+    0.009768947958946228,
+    0.00262497179210186,
+    0.0746794268488884,
+    0.9210428595542908,
+    0.0016526818508282304
+   ],
+   null,
+   null,
+   null,
+   [
+    0.6607006788253784,
+    0.0934797003865242,
+    0.008271589875221252,
+    0.0001632954808883369,
+    0.8980854153633118
+   ],
+   null,
+   [
+    0.9407126903533936,
+    0.001091556972824037,
+    6.13626471022144e-05,
+    1.1192262263648445e-06,
+    0.9988459348678589
+   ],
+   [
+    0.004779797978699207,
+    0.1935584545135498,
+    0.8032900094985962,
+    0.0017472696490585804,
+    0.0014042725088074803
+   ],
+   null,
+   [
+    2.5549599740770645e-05,
+    0.0010621274122968316,
+    0.0321400947868824,
+    0.9666318297386169,
+    0.0001659541012486443
+   ],
+   [
+    0.0047083101235330105,
+    0.002865047426894307,
+    0.06427737325429916,
+    0.931973934173584,
+    0.0008836066699586809
+   ],
+   null,
+   null,
+   [
+    0.04086169973015785,
+    0.5812488794326782,
+    0.28418973088264465,
+    0.004369261674582958,
+    0.13019220530986786
+   ],
+   null,
+   null
+  ],
+  "1": [
+   [
+    0.0002631359384395182,
+    0.01798461191356182,
+    0.3550555109977722,
+    0.5790005922317505,
+    0.047959208488464355
+   ],
+   null,
+   null,
+   null,
+   null,
+   null,
+   [
+    0.5718961954116821,
+    0.007964136078953743,
+    0.021564340218901634,
+    0.6455080509185791,
+    0.32496345043182373
+   ],
+   null,
+   null,
+   null,
+   [
+    0.6900041103363037,
+    0.21739962697029114,
+    0.017720581963658333,
+    0.0008360309875570238,
+    0.7640438079833984
+   ],
+   null,
+   [
+    0.07622697204351425,
+    0.031070087105035782,
+    0.0026719425804913044,
+    0.0002271758858114481,
+    0.9660308361053467
+   ],
+   [
+    0.0004191840998828411,
+    0.038463741540908813,
+    0.9578452110290527,
+    0.0007389378151856363,
+    0.0029520606622099876
+   ],
+   null,
+   [
+    0.0013876119628548622,
+    0.0018166821682825685,
+    0.0032710039522498846,
+    0.994537889957428,
+    0.0003744727582670748
+   ],
+   [
+    0.14376294612884521,
+    0.005660025868564844,
+    0.0518791601061821,
+    0.9400763511657715,
+    0.002384452149271965
+   ],
+   null,
+   null,
+   [
+    0.9656256437301636,
+    0.684711754322052,
+    0.062173031270504,
+    0.004614977166056633,
+    0.248500257730484
+   ],
+   null,
+   null
+  ],
+  "2": [
+   [
+    0.1832369565963745,
+    0.0077518862672150135,
+    0.29802295565605164,
+    0.6924309730529785,
+    0.0017941674450412393
+   ],
+   null,
+   null,
+   null,
+   null,
+   null,
+   [
+    0.23128032684326172,
+    0.006435290444642305,
+    0.05958190932869911,
+    0.9294424057006836,
+    0.0045404573902487755
+   ],
+   null,
+   null,
+   null,
+   [
+    0.12371402978897095,
+    0.1363593488931656,
+    0.0369737483561039,
+    2.9296657885424793e-05,
+    0.8266375660896301
+   ],
+   null,
+   [
+    0.34740766882896423,
+    0.0027080371510237455,
+    0.001490502618253231,
+    0.00018520993762649596,
+    0.9956163167953491
+   ],
+   [
+    0.03551958501338959,
+    0.018612543120980263,
+    0.9780678153038025,
+    0.0011007722932845354,
+    0.0022188653238117695
+   ],
+   null,
+   [
+    1.4634663784818258e-05,
+    0.0026237969286739826,
+    0.021260840818285942,
+    0.9757197499275208,
+    0.00039554425165988505
+   ],
+   [
+    0.008892045356333256,
+    0.00482311611995101,
+    0.08127130568027496,
+    0.9123855829238892,
+    0.0015200130874291062
+   ],
+   null,
+   null,
+   [
+    0.0042574359104037285,
+    0.3249988555908203,
+    0.15795794129371643,
+    0.002543448703363538,
+    0.5144997835159302
+   ],
+   null,
+   null
+  ]
+ },
+ "ens_rows": [
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "DC",
+   "pred": "DC",
+   "part": "A",
+   "long_side": 198.0
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "DCA",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "DCA",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "PB",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "DC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "DC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "DC",
+   "pred": "DC",
+   "part": "A",
+   "long_side": 778.0
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "DC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "LC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "LC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "DCA",
+   "pred": "DCA",
+   "part": "A",
+   "long_side": 423.0
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "DCA",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "DCA",
+   "pred": "DCA",
+   "part": "A",
+   "long_side": 1365.0
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "LC",
+   "pred": "PB",
+   "part": "A",
+   "long_side": 176.0
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "DCA",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "DC",
+   "pred": "DC",
+   "part": "A",
+   "long_side": 331.0
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "DCA",
+   "pred": "DC",
+   "part": "A",
+   "long_side": 191.0
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "DCA",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "LC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "LC",
+   "pred": "LC",
+   "part": "A",
+   "long_side": 317.0
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "DCA",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB001_GOPR2952.JPG",
+   "label": "DC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  }
+ ],
+ "ens_probs": [
+  [
+   0.04021305963397026,
+   0.01262728776782751,
+   0.4689917266368866,
+   0.5005446076393127,
+   0.01783633790910244
+  ],
+  null,
+  null,
+  null,
+  null,
+  null,
+  [
+   0.3548358380794525,
+   0.0049841562286019325,
+   0.06024789437651634,
+   0.8280137181282043,
+   0.10675422102212906
+  ],
+  null,
+  null,
+  null,
+  [
+   0.38887104392051697,
+   0.21907199919223785,
+   0.035606179386377335,
+   0.0003930293023586273,
+   0.744928777217865
+  ],
+  null,
+  [
+   0.42269477248191833,
+   0.009123525582253933,
+   0.002105297986418009,
+   0.0002423805563012138,
+   0.9885287284851074
+  ],
+  [
+   0.008232374675571918,
+   0.08635040372610092,
+   0.9031376838684082,
+   0.0034515622537583113,
+   0.0070604425854980946
+  ],
+  null,
+  [
+   0.00026428335695527494,
+   0.0014738865429535508,
+   0.014161813072860241,
+   0.9840620160102844,
+   0.00030226484523154795
+  ],
+  [
+   0.24775059521198273,
+   0.00558093236759305,
+   0.0902351513504982,
+   0.9020459055900574,
+   0.0021380148828029633
+  ],
+  null,
+  null,
+  [
+   0.4579910337924957,
+   0.5051587224006653,
+   0.14840708673000336,
+   0.005535843316465616,
+   0.3408983051776886
+  ],
+  null,
+  null
+ ]
+}

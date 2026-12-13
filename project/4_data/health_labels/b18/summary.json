@@ -1,0 +1,58 @@
+{
+ "amendment": "A17",
+ "base_sha256": "ee02ed9caf0a55ccace023d7d454b69786fc67b2a317777e5422ade135296bee",
+ "rows": 8165,
+ "used": 8125,
+ "train": 6867,
+ "val": 1258,
+ "train_by_class": {
+  "LC": 2136,
+  "PB": 1610,
+  "DC": 1503,
+  "DCA": 916,
+  "OTHERS": 702
+ },
+ "new_labelled": {
+  "DC": 535,
+  "PB": 487,
+  "LC": 413,
+  "OTHERS": 319,
+  "DCA": 246
+ },
+ "new_added": 1268,
+ "unclear": 300,
+ "unclear_changed": 134,
+ "unclear_unsure": 0,
+ "unclear_old_to_new": {
+  "DC": {
+   "DC": 17,
+   "LC": 9,
+   "PB": 8
+  },
+  "DCA": {
+   "DCA": 23,
+   "LC": 7,
+   "OTHERS": 1,
+   "PB": 2
+  },
+  "LC": {
+   "DC": 2,
+   "DCA": 10,
+   "LC": 113,
+   "PB": 10
+  },
+  "OTHERS": {
+   "DC": 17,
+   "DCA": 11,
+   "LC": 23,
+   "OTHERS": 2,
+   "PB": 9
+  },
+  "PB": {
+   "DC": 2,
+   "LC": 23,
+   "PB": 11
+  }
+ },
+ "sha256": "4806ab42637bb85ad9b8ea576ee09f42b8fd0125b4cbf68e63fe2db219ffefb8"
+}

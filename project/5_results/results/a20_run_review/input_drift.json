@@ -1,0 +1,3338 @@
+{
+  "approved_zip_sha256": "39b44a6f4e5e958b9ddc7cff2848b1df6c12f11feeef451fdcdec1bb5c78386f",
+  "run_zip_sha256": "53a7b3db5f59569316fa81b0512c1d30fbb3463b868f07da63e25a6368423f62",
+  "changed_images": 370,
+  "test_hash_matches": 370,
+  "matches": [
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3873_2024-07_006.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3312_2024-07_002",
+          "source": "data/stage2-crops/test/crops/T-0001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/P7031652_2024-07_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_003",
+          "source": "data/stage2-crops/test/crops/T-0013.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3797_2024-07_030.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_002",
+          "source": "data/stage2-crops/test/crops/T-0017.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5069_2024-08_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3312_2024-07_008",
+          "source": "data/stage2-crops/test/crops/T-0019.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3172_2024-07_020.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4424_2024-08_008",
+          "source": "data/stage2-crops/test/crops/T-0020.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR2943_2024-07_013.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4491_2024-08_004",
+          "source": "data/stage2-crops/test/crops/T-0021.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4974_2024-08_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_025",
+          "source": "data/stage2-crops/test/crops/T-0023.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3651_2024-07_019.jpg",
+      "matches": [
+        {
+          "crop_id": "P7031680_2024-07_007",
+          "source": "data/stage2-crops/test/crops/T-0027.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5050_2024-08_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_011",
+          "source": "data/stage2-crops/test/crops/T-0030.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3868_2024-07_049.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5511_2024-08_032",
+          "source": "data/stage2-crops/test/crops/T-0032.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3304_2024-07_003.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5085_2024-08_028",
+          "source": "data/stage2-crops/test/crops/T-0040.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3204_2024-07_001.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4491_2024-08_010",
+          "source": "data/stage2-crops/test/crops/T-0054.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR2951_2024-07_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5511_2024-08_027",
+          "source": "data/stage2-crops/test/crops/T-0062.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4618_2024-08_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_018",
+          "source": "data/stage2-crops/test/crops/T-0063.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5065_2024-08_001.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3426_2024-07_012",
+          "source": "data/stage2-crops/test/crops/T-0066.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5495_2024-08_028.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_006",
+          "source": "data/stage2-crops/test/crops/T-0069.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5412_2024-08_032.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3829_2024-07_003",
+          "source": "data/stage2-crops/test/crops/T-0077.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4664_2024-08_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_017",
+          "source": "data/stage2-crops/test/crops/T-0081.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3708_2024-07_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_013",
+          "source": "data/stage2-crops/test/crops/T-0091.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5395_2024-08_023.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_029",
+          "source": "data/stage2-crops/test/crops/T-0092.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3636_2024-07_034.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3493_2024-07_000",
+          "source": "data/stage2-crops/test/crops/T-0096.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3271_2024-07_007.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_032",
+          "source": "data/stage2-crops/test/crops/T-0099.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4936_2024-08_001.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_007",
+          "source": "data/stage2-crops/test/crops/T-0117.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3875_2024-07_009.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_036",
+          "source": "data/stage2-crops/test/crops/T-0118.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3895_2024-07_052.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_015",
+          "source": "data/stage2-crops/test/crops/T-0119.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3361_2024-07_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_040",
+          "source": "data/stage2-crops/test/crops/T-0120.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3672_2024-07_030.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2952_2024-07_012",
+          "source": "data/stage2-crops/test/crops/T-0125.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3660_2024-07_003.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_004",
+          "source": "data/stage2-crops/test/crops/T-0126.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3225_2024-07_016.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4491_2024-08_009",
+          "source": "data/stage2-crops/test/crops/T-0127.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5393_2024-08_022.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3312_2024-07_007",
+          "source": "data/stage2-crops/test/crops/T-0130.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4916_2024-08_001.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5085_2024-08_022",
+          "source": "data/stage2-crops/test/crops/T-0133.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3745_2024-07_008.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4791_2024-08_002",
+          "source": "data/stage2-crops/test/crops/T-0142.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5538_2024-08_022.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_017",
+          "source": "data/stage2-crops/test/crops/T-0158.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3867_2024-07_044.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3426_2024-07_001",
+          "source": "data/stage2-crops/test/crops/T-0175.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5608_2024-08_017.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_016",
+          "source": "data/stage2-crops/test/crops/T-0181.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3857_2024-07_026.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_000",
+          "source": "data/stage2-crops/test/crops/T-0185.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3868_2024-07_012.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5085_2024-08_024",
+          "source": "data/stage2-crops/test/crops/T-0186.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3867_2024-07_017.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5085_2024-08_002",
+          "source": "data/stage2-crops/test/crops/T-0189.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3571_2024-07_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3829_2024-07_025",
+          "source": "data/stage2-crops/test/crops/T-0191.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3664_2024-07_022.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4424_2024-08_011",
+          "source": "data/stage2-crops/test/crops/T-0193.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5444_2024-08_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5085_2024-08_014",
+          "source": "data/stage2-crops/test/crops/T-0200.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3521_2024-07_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_023",
+          "source": "data/stage2-crops/test/crops/T-0202.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4782_2024-08_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_024",
+          "source": "data/stage2-crops/test/crops/T-0205.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3532_2024-07_015.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5511_2024-08_004",
+          "source": "data/stage2-crops/test/crops/T-0211.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3624_2024-07_017.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4424_2024-08_000",
+          "source": "data/stage2-crops/test/crops/T-0221.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3881_2024-07_018.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5085_2024-08_019",
+          "source": "data/stage2-crops/test/crops/T-0223.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5358_2024-08_007.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3325_2024-07_006",
+          "source": "data/stage2-crops/test/crops/T-0228.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3807_2024-07_033.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5511_2024-08_008",
+          "source": "data/stage2-crops/test/crops/T-0230.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3817_2024-07_006.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_020",
+          "source": "data/stage2-crops/test/crops/T-0248.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4398_2024-08_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4491_2024-08_006",
+          "source": "data/stage2-crops/test/crops/T-0255.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3765_2024-07_019.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_020",
+          "source": "data/stage2-crops/test/crops/T-0258.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3624_2024-07_041.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_014",
+          "source": "data/stage2-crops/test/crops/T-0263.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5303_2024-08_043.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_022",
+          "source": "data/stage2-crops/test/crops/T-0267.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4672_2024-08_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4791_2024-08_000",
+          "source": "data/stage2-crops/test/crops/T-0273.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5329_2024-08_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4491_2024-08_002",
+          "source": "data/stage2-crops/test/crops/T-0275.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5307_2024-08_013.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_016",
+          "source": "data/stage2-crops/test/crops/T-0278.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR2993_2024-07_003.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_011",
+          "source": "data/stage2-crops/test/crops/T-0280.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3093_2024-07_009.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_005",
+          "source": "data/stage2-crops/test/crops/T-0290.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5409_2024-08_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_007",
+          "source": "data/stage2-crops/test/crops/T-0304.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5292_2024-08_003.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3829_2024-07_015",
+          "source": "data/stage2-crops/test/crops/T-0307.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5054_2024-08_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3829_2024-07_009",
+          "source": "data/stage2-crops/test/crops/T-0326.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR2965_2024-07_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_000",
+          "source": "data/stage2-crops/test/crops/T-0331.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5496_2024-08_024.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3312_2024-07_003",
+          "source": "data/stage2-crops/test/crops/T-0335.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5530_2024-08_017.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3426_2024-07_011",
+          "source": "data/stage2-crops/test/crops/T-0354.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4410_2024-08_010.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_011",
+          "source": "data/stage2-crops/test/crops/T-0356.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5423_2024-08_012.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_006",
+          "source": "data/stage2-crops/test/crops/T-0360.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/P7031671_2024-07_001.jpg",
+      "matches": [
+        {
+          "crop_id": "P7031680_2024-07_005",
+          "source": "data/stage2-crops/test/crops/T-0362.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4989_2024-08_011.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3325_2024-07_009",
+          "source": "data/stage2-crops/test/crops/T-0364.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3591_2024-07_047.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_014",
+          "source": "data/stage2-crops/test/crops/T-0365.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5556_2024-08_020.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3493_2024-07_001",
+          "source": "data/stage2-crops/test/crops/T-0368.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3643_2024-07_003.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4395_2024-08_001",
+          "source": "data/stage2-crops/test/crops/T-0375.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4893_2024-08_012.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_039",
+          "source": "data/stage2-crops/test/crops/T-0378.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5378_2024-08_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3829_2024-07_031",
+          "source": "data/stage2-crops/test/crops/T-0386.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3864_2024-07_044.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3205_2024-07_000",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3205_2024-07_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3821_2024-07_020.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3497_2024-07_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3497_2024-07_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4384_2024-08_008.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5424_2024-08_016",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5424_2024-08_016.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3869_2024-07_013.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3771_2024-07_000",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3771_2024-07_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3563_2024-07_039.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4957_2024-08_002",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4957_2024-08_002.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5481_2024-08_013.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4403_2024-08_006",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4403_2024-08_006.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5608_2024-08_021.jpg",
+      "matches": [
+        {
+          "crop_id": "P7031651_2024-07_000",
+          "source": "data/stage2-crops/test/part_b/crops/P7031651_2024-07_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4598_2024-08_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3222_2024-07_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3222_2024-07_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3689_2024-07_036.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3699_2024-07_003",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3699_2024-07_003.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5604_2024-08_008.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3118_2024-07_013",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3118_2024-07_013.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5489_2024-08_001.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2933_2024-07_013",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR2933_2024-07_013.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3865_2024-07_025.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4627_2024-08_014",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4627_2024-08_014.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3745_2024-07_027.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3489_2024-07_002",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3489_2024-07_002.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3379_2024-07_009.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3118_2024-07_012",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3118_2024-07_012.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3752_2024-07_028.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3339_2024-07_003",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3339_2024-07_003.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/P7031645_2024-07_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5304_2024-08_006",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5304_2024-08_006.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3168_2024-07_001.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4957_2024-08_005",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4957_2024-08_005.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3627_2024-07_010.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5062_2024-08_012",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5062_2024-08_012.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5623_2024-08_013.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3322_2024-07_007",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3322_2024-07_007.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3851_2024-07_020.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5030_2024-08_004",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5030_2024-08_004.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3480_2024-07_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2942_2024-07_003",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR2942_2024-07_003.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5395_2024-08_025.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5384_2024-08_039",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5384_2024-08_039.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3801_2024-07_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4986_2024-08_005",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4986_2024-08_005.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR2943_2024-07_007.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5447_2024-08_014",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5447_2024-08_014.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3132_2024-07_017.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3674_2024-07_005",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3674_2024-07_005.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5455_2024-08_009.jpg",
+      "matches": [
+        {
+          "crop_id": "P7031651_2024-07_007",
+          "source": "data/stage2-crops/test/part_b/crops/P7031651_2024-07_007.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3672_2024-07_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2987_2024-07_009",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR2987_2024-07_009.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3655_2024-07_007.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5030_2024-08_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5030_2024-08_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4935_2024-08_019.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2942_2024-07_000",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR2942_2024-07_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3632_2024-07_009.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3677_2024-07_011",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3677_2024-07_011.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5456_2024-08_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3497_2024-07_002",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3497_2024-07_002.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4372_2024-08_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5332_2024-08_011",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5332_2024-08_011.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4387_2024-08_009.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4615_2024-08_000",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4615_2024-08_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5064_2024-08_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3683_2024-07_003",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3683_2024-07_003.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3641_2024-07_021.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4434_2024-08_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4434_2024-08_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3752_2024-07_032.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3812_2024-07_000",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3812_2024-07_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5455_2024-08_001.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5560_2024-08_013",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5560_2024-08_013.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3511_2024-07_018.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3133_2024-07_024",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3133_2024-07_024.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5388_2024-08_009.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5447_2024-08_018",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5447_2024-08_018.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5050_2024-08_014.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4462_2024-08_000",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4462_2024-08_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3015_2024-07_006.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2987_2024-07_007",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR2987_2024-07_007.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4415_2024-08_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3572_2024-07_005",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3572_2024-07_005.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3824_2024-07_007.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3055_2024-07_009",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3055_2024-07_009.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3672_2024-07_022.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3635_2024-07_015",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3635_2024-07_015.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5379_2024-08_013.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3588_2024-07_002",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3588_2024-07_002.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4394_2024-08_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5591_2024-08_041",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5591_2024-08_041.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3399_2024-07_009.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3602_2024-07_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3602_2024-07_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4387_2024-08_015.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4615_2024-08_002",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4615_2024-08_002.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3643_2024-07_010.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3683_2024-07_007",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3683_2024-07_007.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5394_2024-08_003.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3161_2024-07_016",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3161_2024-07_016.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4979_2024-08_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4459_2024-08_011",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4459_2024-08_011.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5559_2024-08_022.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3572_2024-07_024",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3572_2024-07_024.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4739_2024-08_011.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3325_2024-07_007",
+          "source": "data/stage2-crops/test/crops/T-0016.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3412_2024-07_012.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3426_2024-07_010",
+          "source": "data/stage2-crops/test/crops/T-0031.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5499_2024-08_036.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4791_2024-08_006",
+          "source": "data/stage2-crops/test/crops/T-0034.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4563_2024-08_020.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5511_2024-08_028",
+          "source": "data/stage2-crops/test/crops/T-0035.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3646_2024-07_014.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_002",
+          "source": "data/stage2-crops/test/crops/T-0041.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3772_2024-07_024.jpg",
+      "matches": [
+        {
+          "crop_id": "P7031680_2024-07_001",
+          "source": "data/stage2-crops/test/crops/T-0043.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5495_2024-08_030.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4491_2024-08_000",
+          "source": "data/stage2-crops/test/crops/T-0046.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3597_2024-07_031.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_017",
+          "source": "data/stage2-crops/test/crops/T-0050.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3175_2024-07_020.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_013",
+          "source": "data/stage2-crops/test/crops/T-0068.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3755_2024-07_018.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2952_2024-07_015",
+          "source": "data/stage2-crops/test/crops/T-0071.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3569_2024-07_013.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_028",
+          "source": "data/stage2-crops/test/crops/T-0330.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5366_2024-08_016.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5085_2024-08_023",
+          "source": "data/stage2-crops/test/crops/T-0332.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/P7031641_2024-07_001.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_009",
+          "source": "data/stage2-crops/test/crops/T-0082.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3400_2024-07_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3829_2024-07_028",
+          "source": "data/stage2-crops/test/crops/T-0333.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5435_2024-08_011.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3829_2024-07_006",
+          "source": "data/stage2-crops/test/crops/T-0334.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3573_2024-07_016.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_010",
+          "source": "data/stage2-crops/test/crops/T-0338.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR2986_2024-07_012.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5511_2024-08_038",
+          "source": "data/stage2-crops/test/crops/T-0339.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3576_2024-07_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_001",
+          "source": "data/stage2-crops/test/crops/T-0342.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3564_2024-07_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_004",
+          "source": "data/stage2-crops/test/crops/T-0343.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4781_2024-08_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_030",
+          "source": "data/stage2-crops/test/crops/T-0344.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3399_2024-07_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3426_2024-07_007",
+          "source": "data/stage2-crops/test/crops/T-0346.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4735_2024-08_012.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_022",
+          "source": "data/stage2-crops/test/crops/T-0084.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5445_2024-08_027.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2952_2024-07_021",
+          "source": "data/stage2-crops/test/crops/T-0101.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3466_2024-07_022.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5085_2024-08_011",
+          "source": "data/stage2-crops/test/crops/T-0104.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3361_2024-07_007.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_013",
+          "source": "data/stage2-crops/test/crops/T-0105.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4932_2024-08_006.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3829_2024-07_027",
+          "source": "data/stage2-crops/test/crops/T-0350.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3863_2024-07_010.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_000",
+          "source": "data/stage2-crops/test/crops/T-0351.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3894_2024-07_055.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5511_2024-08_014",
+          "source": "data/stage2-crops/test/crops/T-0352.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3618_2024-07_009.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3829_2024-07_018",
+          "source": "data/stage2-crops/test/crops/T-0353.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3586_2024-07_024.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4424_2024-08_005",
+          "source": "data/stage2-crops/test/crops/T-0355.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4550_2024-08_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_004",
+          "source": "data/stage2-crops/test/crops/T-0111.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4629_2024-08_006.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5085_2024-08_004",
+          "source": "data/stage2-crops/test/crops/T-0122.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3628_2024-07_048.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5085_2024-08_003",
+          "source": "data/stage2-crops/test/crops/T-0167.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3425_2024-07_011.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_000",
+          "source": "data/stage2-crops/test/crops/T-0168.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3807_2024-07_018.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_009",
+          "source": "data/stage2-crops/test/crops/T-0171.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR2994_2024-07_011.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_010",
+          "source": "data/stage2-crops/test/crops/T-0172.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3043_2024-07_017.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_031",
+          "source": "data/stage2-crops/test/crops/T-0173.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3864_2024-07_049.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3829_2024-07_017",
+          "source": "data/stage2-crops/test/crops/T-0357.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3689_2024-07_043.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4791_2024-08_005",
+          "source": "data/stage2-crops/test/crops/T-0358.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3576_2024-07_056.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2952_2024-07_018",
+          "source": "data/stage2-crops/test/crops/T-0206.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3874_2024-07_041.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4424_2024-08_003",
+          "source": "data/stage2-crops/test/crops/T-0361.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5324_2024-08_021.jpg",
+      "matches": [
+        {
+          "crop_id": "P7031680_2024-07_014",
+          "source": "data/stage2-crops/test/crops/T-0212.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4626_2024-08_006.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_016",
+          "source": "data/stage2-crops/test/crops/T-0214.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4846_2024-08_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3493_2024-07_005",
+          "source": "data/stage2-crops/test/crops/T-0225.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3054_2024-07_006.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3493_2024-07_006",
+          "source": "data/stage2-crops/test/crops/T-0229.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5035_2024-08_003.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_028",
+          "source": "data/stage2-crops/test/crops/T-0233.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3198_2024-07_014.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2952_2024-07_004",
+          "source": "data/stage2-crops/test/crops/T-0238.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5578_2024-08_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5085_2024-08_029",
+          "source": "data/stage2-crops/test/crops/T-0366.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3757_2024-07_021.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_009",
+          "source": "data/stage2-crops/test/crops/T-0369.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3229_2024-07_009.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2952_2024-07_020",
+          "source": "data/stage2-crops/test/crops/T-0261.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5395_2024-08_011.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3325_2024-07_000",
+          "source": "data/stage2-crops/test/crops/T-0010.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3768_2024-07_018.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3426_2024-07_017",
+          "source": "data/stage2-crops/test/crops/T-0014.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3358_2024-07_003.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4624_2024-08_000",
+          "source": "data/stage2-crops/test/crops/T-0268.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3072_2024-07_006.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4424_2024-08_006",
+          "source": "data/stage2-crops/test/crops/T-0272.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4709_2024-08_009.jpg",
+      "matches": [
+        {
+          "crop_id": "P7031680_2024-07_013",
+          "source": "data/stage2-crops/test/crops/T-0022.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3362_2024-07_008.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5511_2024-08_033",
+          "source": "data/stage2-crops/test/crops/T-0282.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3146_2024-07_008.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3325_2024-07_011",
+          "source": "data/stage2-crops/test/crops/T-0285.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3797_2024-07_041.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_033",
+          "source": "data/stage2-crops/test/crops/T-0036.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5412_2024-08_007.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3829_2024-07_020",
+          "source": "data/stage2-crops/test/crops/T-0037.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4501_2024-08_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2952_2024-07_005",
+          "source": "data/stage2-crops/test/crops/T-0044.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3463_2024-07_015.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_026",
+          "source": "data/stage2-crops/test/crops/T-0048.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3803_2024-07_020.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_013",
+          "source": "data/stage2-crops/test/crops/T-0055.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3896_2024-07_010.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3312_2024-07_000",
+          "source": "data/stage2-crops/test/crops/T-0058.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3571_2024-07_021.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5085_2024-08_010",
+          "source": "data/stage2-crops/test/crops/T-0286.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3377_2024-07_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5085_2024-08_005",
+          "source": "data/stage2-crops/test/crops/T-0059.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3511_2024-07_029.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4491_2024-08_007",
+          "source": "data/stage2-crops/test/crops/T-0293.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5395_2024-08_001.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_015",
+          "source": "data/stage2-crops/test/crops/T-0064.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3518_2024-07_014.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_042",
+          "source": "data/stage2-crops/test/crops/T-0295.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR2936_2024-07_008.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5085_2024-08_027",
+          "source": "data/stage2-crops/test/crops/T-0297.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4520_2024-08_009.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3312_2024-07_006",
+          "source": "data/stage2-crops/test/crops/T-0070.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5394_2024-08_026.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3325_2024-07_004",
+          "source": "data/stage2-crops/test/crops/T-0074.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4675_2024-08_010.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5085_2024-08_015",
+          "source": "data/stage2-crops/test/crops/T-0310.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5434_2024-08_014.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2952_2024-07_014",
+          "source": "data/stage2-crops/test/crops/T-0311.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3215_2024-07_023.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3312_2024-07_001",
+          "source": "data/stage2-crops/test/crops/T-0323.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3173_2024-07_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_001",
+          "source": "data/stage2-crops/test/crops/T-0090.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4629_2024-08_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_001",
+          "source": "data/stage2-crops/test/crops/T-0094.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3131_2024-07_006.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3325_2024-07_008",
+          "source": "data/stage2-crops/test/crops/T-0337.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4551_2024-08_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2952_2024-07_002",
+          "source": "data/stage2-crops/test/crops/T-0340.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5555_2024-08_014.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2952_2024-07_016",
+          "source": "data/stage2-crops/test/crops/T-0345.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR2966_2024-07_007.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3312_2024-07_009",
+          "source": "data/stage2-crops/test/crops/T-0347.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5303_2024-08_039.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5085_2024-08_018",
+          "source": "data/stage2-crops/test/crops/T-0348.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3346_2024-07_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2952_2024-07_008",
+          "source": "data/stage2-crops/test/crops/T-0382.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3711_2024-07_019.jpg",
+      "matches": [
+        {
+          "crop_id": "P7031680_2024-07_003",
+          "source": "data/stage2-crops/test/crops/T-0106.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3108_2024-07_017.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4986_2024-08_000",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4986_2024-08_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3584_2024-07_001.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3325_2024-07_010",
+          "source": "data/stage2-crops/test/crops/T-0110.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3864_2024-07_052.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3829_2024-07_007",
+          "source": "data/stage2-crops/test/crops/T-0124.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4384_2024-08_011.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_019",
+          "source": "data/stage2-crops/test/crops/T-0132.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5574_2024-08_017.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_038",
+          "source": "data/stage2-crops/test/crops/T-0135.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3585_2024-07_011.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3829_2024-07_016",
+          "source": "data/stage2-crops/test/crops/T-0136.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3570_2024-07_009.jpg",
+      "matches": [
+        {
+          "crop_id": "P7031680_2024-07_004",
+          "source": "data/stage2-crops/test/crops/T-0144.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3014_2024-07_012.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5446_2024-08_029",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5446_2024-08_029.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3799_2024-07_030.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2952_2024-07_003",
+          "source": "data/stage2-crops/test/crops/T-0145.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5375_2024-08_010.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_005",
+          "source": "data/stage2-crops/test/crops/T-0148.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3672_2024-07_011.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3426_2024-07_023",
+          "source": "data/stage2-crops/test/crops/T-0155.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5292_2024-08_028.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2970_2024-07_013",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR2970_2024-07_013.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3875_2024-07_013.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3426_2024-07_020",
+          "source": "data/stage2-crops/test/crops/T-0159.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4848_2024-08_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2952_2024-07_019",
+          "source": "data/stage2-crops/test/crops/T-0160.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3880_2024-07_035.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3426_2024-07_019",
+          "source": "data/stage2-crops/test/crops/T-0164.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4466_2024-08_007.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4723_2024-08_002",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4723_2024-08_002.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3585_2024-07_046.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3829_2024-07_023",
+          "source": "data/stage2-crops/test/crops/T-0165.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3634_2024-07_032.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_018",
+          "source": "data/stage2-crops/test/crops/T-0166.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4893_2024-08_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3426_2024-07_014",
+          "source": "data/stage2-crops/test/crops/T-0174.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5327_2024-08_026.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3523_2024-07_006",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3523_2024-07_006.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3824_2024-07_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2952_2024-07_001",
+          "source": "data/stage2-crops/test/crops/T-0176.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3502_2024-07_012.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_034",
+          "source": "data/stage2-crops/test/crops/T-0178.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3807_2024-07_007.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_007",
+          "source": "data/stage2-crops/test/crops/T-0179.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3439_2024-07_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4403_2024-08_011",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4403_2024-08_011.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5306_2024-08_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2952_2024-07_013",
+          "source": "data/stage2-crops/test/crops/T-0187.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4439_2024-08_014.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5442_2024-08_014",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5442_2024-08_014.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4502_2024-08_018.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2940_2024-07_004",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR2940_2024-07_004.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3628_2024-07_054.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3007_2024-07_006",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3007_2024-07_006.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3121_2024-07_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5085_2024-08_001",
+          "source": "data/stage2-crops/test/crops/T-0190.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4881_2024-08_001.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3637_2024-07_011",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3637_2024-07_011.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3704_2024-07_013.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_012",
+          "source": "data/stage2-crops/test/crops/T-0192.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5533_2024-08_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4491_2024-08_003",
+          "source": "data/stage2-crops/test/crops/T-0195.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3681_2024-07_020.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4553_2024-08_014",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4553_2024-08_014.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5577_2024-08_021.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3426_2024-07_004",
+          "source": "data/stage2-crops/test/crops/T-0231.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5028_2024-08_013.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4716_2024-08_013",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4716_2024-08_013.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4740_2024-08_013.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4706_2024-08_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4706_2024-08_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5389_2024-08_018.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_021",
+          "source": "data/stage2-crops/test/crops/T-0239.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5574_2024-08_037.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_017",
+          "source": "data/stage2-crops/test/crops/T-0242.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4421_2024-08_011.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3006_2024-07_005",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3006_2024-07_005.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3458_2024-07_006.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4373_2024-08_000",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4373_2024-08_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4509_2024-08_022.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3520_2024-07_013",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3520_2024-07_013.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3217_2024-07_017.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5384_2024-08_034",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5384_2024-08_034.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3811_2024-07_031.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3426_2024-07_015",
+          "source": "data/stage2-crops/test/crops/T-0243.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3586_2024-07_028.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_008",
+          "source": "data/stage2-crops/test/crops/T-0246.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3713_2024-07_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4577_2024-08_000",
+          "source": "data/stage2-crops/test/crops/T-0259.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3808_2024-07_034.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2923_2024-07_003",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR2923_2024-07_003.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3884_2024-07_041.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_001",
+          "source": "data/stage2-crops/test/crops/T-0269.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3785_2024-07_015.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3829_2024-07_022",
+          "source": "data/stage2-crops/test/crops/T-0274.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5596_2024-08_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_027",
+          "source": "data/stage2-crops/test/crops/T-0276.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5039_2024-08_006.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3645_2024-07_023",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3645_2024-07_023.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4421_2024-08_006.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4903_2024-08_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4903_2024-08_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3583_2024-07_026.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5511_2024-08_046",
+          "source": "data/stage2-crops/test/crops/T-0279.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3507_2024-07_030.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3222_2024-07_010",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3222_2024-07_010.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3857_2024-07_010.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3426_2024-07_009",
+          "source": "data/stage2-crops/test/crops/T-0288.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3519_2024-07_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3777_2024-07_028",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3777_2024-07_028.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3396_2024-07_019.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3325_2024-07_003",
+          "source": "data/stage2-crops/test/crops/T-0289.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3791_2024-07_028.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3426_2024-07_022",
+          "source": "data/stage2-crops/test/crops/T-0294.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4898_2024-08_007.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_006",
+          "source": "data/stage2-crops/test/crops/T-0296.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/P7031647_2024-07_001.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3398_2024-07_003",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3398_2024-07_003.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3018_2024-07_021.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5568_2024-08_021",
+          "source": "data/stage2-crops/test/crops/T-0298.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3011_2024-07_012.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3829_2024-07_002",
+          "source": "data/stage2-crops/test/crops/T-0303.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3570_2024-07_028.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_027",
+          "source": "data/stage2-crops/test/crops/T-0305.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5484_2024-08_012.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3493_2024-07_003",
+          "source": "data/stage2-crops/test/crops/T-0308.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4893_2024-08_011.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4777_2024-08_000",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4777_2024-08_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5611_2024-08_020.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3493_2024-07_002",
+          "source": "data/stage2-crops/test/crops/T-0320.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5457_2024-08_014.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5599_2024-08_016",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5599_2024-08_016.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3526_2024-07_010.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4841_2024-08_006",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4841_2024-08_006.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4596_2024-08_001.jpg",
+      "matches": [
+        {
+          "crop_id": "P7031679_2024-07_001",
+          "source": "data/stage2-crops/test/part_b/crops/P7031679_2024-07_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5455_2024-08_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_019",
+          "source": "data/stage2-crops/test/crops/T-0321.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3378_2024-07_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3426_2024-07_018",
+          "source": "data/stage2-crops/test/crops/T-0328.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3712_2024-07_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2952_2024-07_000",
+          "source": "data/stage2-crops/test/crops/T-0336.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5590_2024-08_020.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3325_2024-07_001",
+          "source": "data/stage2-crops/test/crops/T-0341.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3654_2024-07_010.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4791_2024-08_004",
+          "source": "data/stage2-crops/test/crops/T-0359.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR2982_2024-07_018.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3702_2024-07_025",
+          "source": "data/stage2-crops/test/crops/T-0363.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3889_2024-07_015.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4750_2024-08_003",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4750_2024-08_003.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4939_2024-08_001.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3398_2024-07_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3398_2024-07_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5302_2024-08_033.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3426_2024-07_013",
+          "source": "data/stage2-crops/test/crops/T-0367.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3606_2024-07_038.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3096_2024-07_000",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3096_2024-07_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5321_2024-08_008.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3469_2024-07_003",
+          "source": "data/stage2-crops/test/crops/T-0383.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3165_2024-07_011.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3783_2024-07_011",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3783_2024-07_011.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3486_2024-07_012.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3277_2024-07_020",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3277_2024-07_020.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4717_2024-08_015.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2952_2024-07_010",
+          "source": "data/stage2-crops/test/crops/T-0385.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3708_2024-07_025.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3161_2024-07_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3161_2024-07_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4412_2024-08_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3760_2024-07_003",
+          "source": "data/stage2-crops/test/crops/T-0388.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3513_2024-07_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3426_2024-07_016",
+          "source": "data/stage2-crops/test/crops/T-0389.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3810_2024-07_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3686_2024-07_023",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3686_2024-07_023.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5532_2024-08_024.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3394_2024-07_015",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3394_2024-07_015.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3445_2024-07_016.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4901_2024-08_004",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4901_2024-08_004.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3440_2024-07_009.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4706_2024-08_002",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4706_2024-08_002.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5556_2024-08_015.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2987_2024-07_010",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR2987_2024-07_010.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3867_2024-07_047.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5001_2024-08_000",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5001_2024-08_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3803_2024-07_035.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3277_2024-07_011",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3277_2024-07_011.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3713_2024-07_013.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3133_2024-07_044",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3133_2024-07_044.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3010_2024-07_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4790_2024-08_000",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4790_2024-08_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3858_2024-07_031.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4814_2024-08_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4814_2024-08_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4971_2024-08_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3042_2024-07_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3042_2024-07_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5397_2024-08_030.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4671_2024-08_003",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4671_2024-08_003.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5054_2024-08_006.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4777_2024-08_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4777_2024-08_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4847_2024-08_006.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5442_2024-08_012",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5442_2024-08_012.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4518_2024-08_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4383_2024-08_015",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4383_2024-08_015.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3875_2024-07_011.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3674_2024-07_026",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3674_2024-07_026.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3821_2024-07_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3777_2024-07_013",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3777_2024-07_013.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4456_2024-08_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3176_2024-07_010",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3176_2024-07_010.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3664_2024-07_018.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3489_2024-07_000",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3489_2024-07_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4971_2024-08_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3699_2024-07_029",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3699_2024-07_029.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3642_2024-07_027.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5427_2024-08_020",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5427_2024-08_020.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3688_2024-07_020.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3879_2024-07_037",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3879_2024-07_037.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3754_2024-07_017.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4373_2024-08_004",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4373_2024-08_004.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4511_2024-08_009.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5560_2024-08_015",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5560_2024-08_015.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3620_2024-07_040.jpg",
+      "matches": [
+        {
+          "crop_id": "P7031679_2024-07_000",
+          "source": "data/stage2-crops/test/part_b/crops/P7031679_2024-07_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3241_2024-07_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3228_2024-07_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3228_2024-07_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3625_2024-07_027.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2918_2024-07_016",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR2918_2024-07_016.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5303_2024-08_024.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4723_2024-08_000",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4723_2024-08_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR2997_2024-07_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3472_2024-07_016",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3472_2024-07_016.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3576_2024-07_028.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5539_2024-08_009",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5539_2024-08_009.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3203_2024-07_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3091_2024-07_011",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3091_2024-07_011.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3701_2024-07_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3777_2024-07_019",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3777_2024-07_019.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3177_2024-07_018.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2933_2024-07_007",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR2933_2024-07_007.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3895_2024-07_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3291_2024-07_003",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3291_2024-07_003.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3894_2024-07_044.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3677_2024-07_017",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3677_2024-07_017.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5028_2024-08_010.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4915_2024-08_000",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4915_2024-08_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4842_2024-08_007.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3523_2024-07_010",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3523_2024-07_010.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3199_2024-07_010.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3849_2024-07_054",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3849_2024-07_054.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4550_2024-08_001.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3042_2024-07_004",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3042_2024-07_004.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5325_2024-08_006.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4845_2024-08_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4845_2024-08_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3852_2024-07_053.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3448_2024-07_009",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3448_2024-07_009.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4975_2024-08_009.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3763_2024-07_022",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3763_2024-07_022.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3507_2024-07_008.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3710_2024-07_015",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3710_2024-07_015.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4662_2024-08_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3786_2024-07_004",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3786_2024-07_004.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3821_2024-07_022.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3472_2024-07_010",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3472_2024-07_010.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4507_2024-08_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3800_2024-07_012",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3800_2024-07_012.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4655_2024-08_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3063_2024-07_000",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3063_2024-07_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3654_2024-07_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3472_2024-07_019",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3472_2024-07_019.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3586_2024-07_055.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4660_2024-08_004",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4660_2024-08_004.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5299_2024-08_015.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3107_2024-07_003",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3107_2024-07_003.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5604_2024-08_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3091_2024-07_004",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3091_2024-07_004.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5432_2024-08_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4660_2024-08_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4660_2024-08_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3632_2024-07_000.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3674_2024-07_013",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3674_2024-07_013.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3368_2024-07_004.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3349_2024-07_012",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3349_2024-07_012.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5408_2024-08_016.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3237_2024-07_003",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3237_2024-07_003.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5590_2024-08_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5617_2024-08_006",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5617_2024-08_006.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3813_2024-07_012.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3637_2024-07_019",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3637_2024-07_019.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3619_2024-07_067.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5075_2024-08_004",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5075_2024-08_004.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3627_2024-07_035.jpg",
+      "matches": [
+        {
+          "crop_id": "P7031648_2024-07_000",
+          "source": "data/stage2-crops/test/part_b/crops/P7031648_2024-07_000.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5383_2024-08_021.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5631_2024-08_009",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5631_2024-08_009.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3513_2024-07_028.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3489_2024-07_003",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3489_2024-07_003.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3626_2024-07_036.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4663_2024-08_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4663_2024-08_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR4718_2024-08_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3472_2024-07_008",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3472_2024-07_008.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3852_2024-07_023.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3176_2024-07_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3176_2024-07_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3660_2024-07_020.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3107_2024-07_006",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3107_2024-07_006.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3160_2024-07_001.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3228_2024-07_028",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3228_2024-07_028.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3653_2024-07_023.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3523_2024-07_011",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3523_2024-07_011.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3839_2024-07_019.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4852_2024-08_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4852_2024-08_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3584_2024-07_052.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4553_2024-08_015",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4553_2024-08_015.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5002_2024-08_001.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3042_2024-07_002",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3042_2024-07_002.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3789_2024-07_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4678_2024-08_005",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4678_2024-08_005.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3586_2024-07_035.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3393_2024-07_016",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3393_2024-07_016.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR5421_2024-08_021.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR3151_2024-07_001",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR3151_2024-07_001.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3564_2024-07_005.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5476_2024-08_053",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5476_2024-08_053.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3773_2024-07_024.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR2923_2024-07_005",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR2923_2024-07_005.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3533_2024-07_002.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR4723_2024-08_003",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR4723_2024-08_003.jpg"
+        }
+      ]
+    },
+    {
+      "training_file": "data/stage2-crops/batch9/crops/GOPR3664_2024-07_025.jpg",
+      "matches": [
+        {
+          "crop_id": "GOPR5361_2024-08_016",
+          "source": "data/stage2-crops/test/part_b/crops/GOPR5361_2024-08_016.jpg"
+        }
+      ]
+    }
+  ]
+}

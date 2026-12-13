@@ -1,0 +1,243 @@
+{
+ "entry": "V2-0320",
+ "made_at": "2026-11-11T16:49:50",
+ "split": "Stage 2 validation photos (validation only; no test data)",
+ "key": "data/stage2-crops/validation_review20261107/labels.csv",
+ "key_note": "labels after the reference biologist's model-assisted review of 474 patches (171 changed, 13 UNSURE dropped)",
+ "setup": {
+  "name": "new",
+  "detector": "ops/configs/final_detector_e3x_combined.json",
+  "stage2": "reproduction/untrained_models/13_stage2_final_setup/final_stage2_gray_new.json",
+  "stage2_config_hash": "48a7588fbd",
+  "filter_threshold": 0.6625891923904419
+ },
+ "n_patches": 1199,
+ "n_photos": 268,
+ "n_matched": 908,
+ "coverage_all": 0.7573,
+ "coverage_per_label": {
+  "LC": 0.8318,
+  "PB": 0.8016,
+  "DC": 0.8678,
+  "DCA": 0.6711,
+  "OTHERS": 0.4837
+ },
+ "coverage_note": "share of labelled boxes (first frozen detector's boxes) that an E3x combined box reproduces at IoU >= 0.5; agreement with the old detector, not detector recall",
+ "NEW_matched": {
+  "macro_f1": 0.8005467920986946,
+  "f1": {
+   "LC": 0.8394062078272605,
+   "PB": 0.6989795918367347,
+   "DC": 0.8657718120805369,
+   "DCA": 0.7980295566502463
+  },
+  "recall_matched": {
+   "LC": 0.8497267759562842,
+   "PB": 0.6782178217821783,
+   "DC": 0.8543046357615894,
+   "DCA": 0.81,
+   "OTHERS": 0.651685393258427
+  },
+  "coral_rejected": 0.042735042735042736,
+  "others_rejected": 0.651685393258427,
+  "n_matched": 908
+ },
+ "NEW_macro_f1_ci95": [
+  0.7698,
+  0.8286
+ ],
+ "NEW_end_to_end_recall": {
+  "LC": 0.7068181818181818,
+  "PB": 0.5436507936507936,
+  "DC": 0.7413793103448276,
+  "DCA": 0.5436241610738255,
+  "OTHERS": 0.31521739130434784
+ },
+ "NEW_end_to_end_mean_health_recall": 0.6339,
+ "NEW_end_to_end_mean_health_recall_ci95": [
+  0.599,
+  0.6667
+ ],
+ "without_A8_detector_test_photos": {
+  "n_patches": 1199,
+  "n_photos": 268,
+  "NEW_matched_macro_f1": 0.8005467920986946,
+  "NEW_end_to_end_recall": {
+   "LC": 0.7068181818181818,
+   "PB": 0.5436507936507936,
+   "DC": 0.7413793103448276,
+   "DCA": 0.5436241610738255,
+   "OTHERS": 0.31521739130434784
+  }
+ },
+ "OLD_same_patches": {
+  "macro_f1": 0.8016904601087063,
+  "f1": {
+   "LC": 0.8463611859838275,
+   "PB": 0.6956521739130435,
+   "DC": 0.8513513513513513,
+   "DCA": 0.8133971291866029
+  },
+  "recall_matched": {
+   "LC": 0.8579234972677595,
+   "PB": 0.6732673267326733,
+   "DC": 0.8344370860927153,
+   "DCA": 0.85,
+   "OTHERS": 0.651685393258427
+  },
+  "coral_rejected": 0.03785103785103785,
+  "others_rejected": 0.651685393258427,
+  "n_matched": 908
+ },
+ "OLD_same_patches_macro_f1_ci95": [
+  0.7698,
+  0.8299
+ ],
+ "OLD_all_patches": {
+  "macro_f1": 0.7837817888571113,
+  "f1": {
+   "LC": 0.8314855875831486,
+   "PB": 0.7014028056112225,
+   "DC": 0.8141592920353983,
+   "DCA": 0.7880794701986755
+  },
+  "recall_matched": {
+   "LC": 0.8522727272727273,
+   "PB": 0.6944444444444444,
+   "DC": 0.7931034482758621,
+   "DCA": 0.7986577181208053,
+   "OTHERS": 0.6630434782608695
+  },
+  "coral_rejected": 0.04926108374384237,
+  "others_rejected": 0.6630434782608695,
+  "n_matched": 1199
+ },
+ "NEW_minus_OLD_macro_f1": -0.0011,
+ "NEW_minus_OLD_ci95": [
+  -0.0187,
+  0.0162
+ ],
+ "parity_old_path_vs_saved_A20_outputs": {
+  "filter_p_others_max_abs": 0.0022902190685272217,
+  "health_probs_max_abs": 0.01764494925737381,
+  "health_probs_p99_abs": 0.001400429010391239,
+  "labels_differ_from_saved_outputs": 2
+ },
+ "parity_sources": [
+  "reproduction/untrained_models/12_stage2_training/runs/stage2/ed0581e850/val_outputs.npz",
+  "reproduction/untrained_models/12_stage2_training/runs/stage2/e19aa5d68b/val_outputs.npz",
+  "reproduction/untrained_models/12_stage2_training/runs/stage2/4cb476b7f9/val_outputs.npz",
+  "reproduction/untrained_models/12_stage2_training/runs/stage2/38bd59ff8c/val_outputs.npz",
+  "reproduction/untrained_models/12_stage2_training/runs/stage2/f4972808ae/val_outputs.npz",
+  "reproduction/untrained_models/12_stage2_training/runs/stage2/1c793f1886/val_outputs.npz"
+ ],
+ "detection_vs_V2_0226_cpu": {
+  "matched_same_flag": 1.0,
+  "matched_here": 908,
+  "matched_v2_0226": 908,
+  "box_max_abs_px_where_both": 8.621406903892762
+ },
+ "mask_fallback_share": {
+  "new": 0.0,
+  "old": 0.0
+ },
+ "timing": {
+  "made_at": "2026-11-11T08:23:46",
+  "entry": "V2-0320",
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA L4",
+  "load_seconds": 8.3,
+  "run_seconds_this_session": 591.0,
+  "photos": 268,
+  "setup": "new",
+  "stage2_config": "reproduction/untrained_models/13_stage2_final_setup/final_stage2_gray_new.json",
+  "new_this_session": 908,
+  "old_this_session": 1199,
+  "ultralytics": "8.4.173",
+  "median_seconds_per_photo": 2.08,
+  "sum_seconds_photos": 588.14
+ },
+ "confusion_NEW": [
+  [
+   311,
+   29,
+   1,
+   12,
+   13
+  ],
+  [
+   39,
+   137,
+   13,
+   3,
+   10
+  ],
+  [
+   2,
+   15,
+   129,
+   1,
+   4
+  ],
+  [
+   7,
+   4,
+   0,
+   81,
+   8
+  ],
+  [
+   16,
+   5,
+   4,
+   6,
+   58
+  ]
+ ],
+ "confusion_OLD_same_patches": [
+  [
+   314,
+   27,
+   2,
+   12,
+   11
+  ],
+  [
+   38,
+   136,
+   13,
+   4,
+   11
+  ],
+  [
+   2,
+   18,
+   126,
+   1,
+   4
+  ],
+  [
+   6,
+   4,
+   0,
+   85,
+   5
+  ],
+  [
+   16,
+   4,
+   4,
+   7,
+   58
+  ]
+ ],
+ "confusion_order": [
+  "LC",
+  "PB",
+  "DC",
+  "DCA",
+  "OTHERS"
+ ],
+ "bootstrap": "2,000 photo resamples, numpy default_rng(0)"
+}

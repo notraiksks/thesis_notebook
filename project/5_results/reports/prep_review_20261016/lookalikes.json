@@ -1,0 +1,82 @@
+{
+ "stems": [
+  "p3150036",
+  "p3150136",
+  "p3160027",
+  "pb280017",
+  "pb280020",
+  "pb280021",
+  "pb280041",
+  "pc030044",
+  "pc030047",
+  "pc060100"
+ ],
+ "pairs": [
+  {
+   "dataset": "coral-quadrat-2",
+   "file": "PB280017_JPG.rf.fbdc26bae4f1a66a0f9bdeb3f4ea820e.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Improvement\\Detector-Boxing\\images\\DB074_GOPR3281.JPG",
+   "distance": 9
+  },
+  {
+   "dataset": "coral-quadrat-2",
+   "file": "PB280021_JPG.rf.02e33e86af7c460c6d301d5cab09e67a.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Phase_2\\CoralNet-Test-Images\\Coral Garden\\2024_AUG_CG_S\\2024_AUG_CG_S_T3\\GOPR4990.JPG",
+   "distance": 9
+  },
+  {
+   "dataset": "coral-quadrat-2",
+   "file": "PB280041_JPG.rf.680db10a1ed612ca9b139d26fda2fa3a.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Phase_2\\CoralNet-Test-Images\\Giant Clam (Shallow Only)\\2024_AUG_GC_D\\2024_AUG_GC_T3\\GOPR4490.JPG",
+   "distance": 8
+  },
+  {
+   "dataset": "coral-quadrat-2",
+   "file": "PC030044_JPG.rf.f58d7e05f806e760de4330227d4f4351.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Phase_2\\CoralNet-Test-Images\\Sapangan (Deep Only)\\2024_AUG_SAP_D\\2024_AUG_S_T1\\GOPR4724.JPG",
+   "distance": 9
+  },
+  {
+   "dataset": "coral-quadrat-2",
+   "file": "PC030047_JPG.rf.aadff8e6b200f727e19f65c2ac2f45f1.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Phase_2\\CoralNet-Test-Images\\Coral Garden\\2024_AUG_CG_S\\2024_AUG_CG_S_T1\\GOPR4831.JPG",
+   "distance": 10
+  },
+  {
+   "dataset": "coral-quadrat-2",
+   "file": "PC060100_JPG.rf.7c42cb3691df9595856be0d882e97fc0.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Phase_2\\CoralNet-Test-Images\\Giant Clam (Shallow Only)\\2024_AUG_GC_D\\2024_AUG_GC_T1\\GOPR4405.JPG",
+   "distance": 10
+  },
+  {
+   "dataset": "coral-quadrat-md",
+   "file": "P3150036_JPG.rf.287021921417147aa835f646ee2e74b8.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Phase_2\\CoralNet-Test-Images\\Coral Garden\\2024_AUG_CG_S\\2024_AUG_CG_S_T2\\GOPR4927.JPG",
+   "distance": 9
+  },
+  {
+   "dataset": "coral-quadrat-md",
+   "file": "P3160027_JPG.rf.33cc02a3dc89511657faca2946a4d0f2.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Phase_2\\CoralNet-Test-Images\\Coral Garden\\2024_AUG_CG_S\\2024_AUG_CG_S_T1\\GOPR4831.JPG",
+   "distance": 10
+  },
+  {
+   "dataset": "coral-quadrat-md",
+   "file": "P3150136_JPG.rf.96cbf6e1baef173d37d967cabff66608.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Improvement\\Detector-Boxing\\images\\DB007_GOPR3493.JPG",
+   "distance": 9
+  },
+  {
+   "dataset": "coral-quadrat-md",
+   "file": "PB280020_JPG.rf.ae44d6f0f305b8895c01a58df7ef27d6.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Improvement\\Detector-Boxing\\images\\DB016_GOPR3312.JPG",
+   "distance": 10
+  },
+  {
+   "dataset": "coral-quadrat-md",
+   "file": "PC030044_JPG.rf.f579fa484ab43f92ee6003fbc7959ae1.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Phase_2\\CoralNet-Test-Images\\Sapangan (Deep Only)\\2024_AUG_SAP_D\\2024_AUG_S_T1\\GOPR4724.JPG",
+   "distance": 9
+  }
+ ]
+}

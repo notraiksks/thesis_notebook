@@ -1,0 +1,38 @@
+[
+ {
+  "step": "12",
+  "measure": "filter model seed 0: validation balanced acc (best round; new on b17's validation patches, original on b16's: for information)",
+  "original": 0.8176,
+  "new": 0.8057
+ },
+ {
+  "step": "12",
+  "measure": "health model seed 0: validation macro f1 (best round; new on b17's validation patches, original on b16's: for information)",
+  "original": 0.7424,
+  "new": 0.7612
+ },
+ {
+  "step": "12",
+  "measure": "filter model seed 1: validation balanced acc (best round; new on b17's validation patches, original on b16's: for information)",
+  "original": 0.8054,
+  "new": 0.8179
+ },
+ {
+  "step": "12",
+  "measure": "health model seed 1: validation macro f1 (best round; new on b17's validation patches, original on b16's: for information)",
+  "original": 0.7372,
+  "new": 0.7663
+ },
+ {
+  "step": "12",
+  "measure": "filter model seed 2: validation balanced acc (best round; new on b17's validation patches, original on b16's: for information)",
+  "original": 0.8035,
+  "new": 0.8041
+ },
+ {
+  "step": "12",
+  "measure": "health model seed 2: validation macro f1 (best round; new on b17's validation patches, original on b16's: for information)",
+  "original": 0.7311,
+  "new": 0.7719
+ }
+]

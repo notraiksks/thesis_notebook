@@ -1,0 +1,1 @@
+[{"crop_id": "GOPR3897_2024-07_056", "why": "low score", "iou_kept": 0.0, "iou_all3": 0.709, "score_all3": 0.45952, "iou_any": 0.709, "score_any": 0.45952, "iou_raw": 0.846}, {"crop_id": "GOPR3897_2024-07_026", "why": "boxed differently", "iou_kept": 0.399, "iou_all3": 0.399, "score_all3": 0.84864, "iou_any": 0.418, "score_any": 0.39679333333333333, "iou_raw": 0.462}]

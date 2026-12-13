@@ -1,0 +1,53 @@
+{
+  "status": "approved_nine_runs_A20_V2-0290",
+  "date": "2026-11-08T00:52:08",
+  "labels": {
+    "path": "data/stage2-crops/b19_review20261107/labels_consensus.csv",
+    "sha256": "646174cba3c900983caf4e54532915deefe72b7bd9c2cc50993d963970c8ed67"
+  },
+  "validation": "data/stage2-crops/validation_review20261107/labels.csv",
+  "train_total": 7599,
+  "health_train": 6578,
+  "val_total": 1245,
+  "health_val": 1051,
+  "batch8": 1268,
+  "batch9": 732,
+  "batch9_classes": {
+    "LC": 413,
+    "OTHERS": 319
+  },
+  "recommended": {
+    "runs": 9,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "shared_rgb_filter_runs": 3,
+    "rgb_health_runs": 3,
+    "grayscale_health_runs": 3,
+    "filter_use": "same newly trained RGB filter ensemble for both health branches; all 732 Batch 9 patches contribute to training",
+    "estimate_l4_hours": [
+      1.9,
+      2.3
+    ]
+  },
+  "alternative": {
+    "runs": 6,
+    "shared_rgb_filter_runs": 0,
+    "rgb_health_runs": 3,
+    "grayscale_health_runs": 3,
+    "limitation": "319 new OTHERS patches do not train a model if the filter remains frozen"
+  },
+  "estimate_basis": {
+    "previous_health_train": 4956,
+    "previous_rgb_seconds": 485.5,
+    "previous_gray_seconds": 642.8,
+    "new_health_train": 6578,
+    "previous_filter_train": 6867,
+    "previous_three_filter_seconds": 1719.0,
+    "new_filter_train": 7599,
+    "new_mask_count_approx": 2000
+  },
+  "method": "updated model-assisted validation key, unchanged recipes/SAM settings; no test material; no automatic adoption"
+}

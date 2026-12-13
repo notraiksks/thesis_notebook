@@ -1,0 +1,327 @@
+{
+ "_status": "FROZEN 2026-10-21 (approved and signed by the adviser, Christian V. Maderazo, M.Eng., on the plain-language version ops/docs/PREREGISTRATION_STAGE2_FOR_ADVISER.md; recorded V2-0068). Frozen after the biologists' labels were collected and before any Stage 2 model was trained. Changes = dated entries in 'amendments', written before the result; the SHA-256 of this file is recorded in ops/LOG.md. Replaces the 'stage2' DRAFT block of preregistration_v2.json (left untouched).",
+ "decided_by_rai_2026_10_18": {
+  "crop_source": "seed 0 of ops/configs/final_detector.json (run 1a74128a7c, det_val threshold 0.44701, whole image 1,280 px); rule 'lowest seed', fixed after the det_test result was known (seed 0 det_test recall 0.558 = the 3-seed mean); inference exactly as scored (eval_coralnet: conf >= 0.01, NMS IoU 0.6, max_det 1000, whole image), then the threshold (review V2-0047)",
+  "first_batch": "1,200 crops: 300 pool images (25 per site x depth x month cell) x 4 random crops, 600 per labeller, 100 labelled by both",
+  "labels": "LC, PB, DC, DCA, OTHERS (not a hard coral colony), UNSURE",
+  "test": "the 20 det_test images: health label for every biologist box (assigned boxer; boxer A on the 10 double-boxed images), labelled by both labellers, consensus = ground truth. Rai chose this test use of the det_test images and their boxes on 2026-10-18 (AskUserQuestion, V2-0046); the end-to-end run itself still needs its own APPROVE V2 TEST <config_hash>"
+ },
+ "data": {
+  "pool": "data/Coralnet minus the CoralNet test cohort (180), its quadrats, and det_val/det_test quadrats (any month): 1,500 images / 752 quadrats (ops/tools/make_stage2_crops.py pool_images)",
+  "crop": "detector box + 10% of the box side on each side, clipped; native resolution JPEG q95 with the source photo EXIF kept (sizes updated, provenance in DocumentName; ops/tools/exif_crop.py); resized to the model input by the training code",
+  "labellers": "the two biologists (A, B), blind to any model output; labels from a model are never ground truth",
+  "agreement": "Cohen's kappa (6 labels and the 4 health labels) on the 100 double-labelled batch-1 crops, and on the test set before consensus; reported, never used to drop crops",
+  "training_labels": "single label per crop; double-labelled crops: used only if both agree, otherwise excluded and counted; UNSURE excluded and counted; exclusion counts reported per class and split. Note: only the 100 double-labelled crops can be filtered by agreement; the other crops carry unmeasured single-labeller noise (kappa on the shared crops is its estimate)",
+  "splits": "train / val = 80 / 20 by quadrat_key over the WHOLE pool, drawn once (per site x depth, seed 20261018) and persisted in data/stage2-crops/quadrat_splits.csv (601 train / 151 val quadrats); every labelling batch uses it, so a quadrat never changes side",
+  "class_size_check": "after batch 1, if any class has fewer than 30 training or 10 validation crops, Claude reports the counts and Rai decides (G4/G5) between a targeted labelling batch, merging DC + DCA, or reporting that class as not learnable; no automatic default"
+ },
+ "model": {
+  "architecture": "cascade: (1) filter CORAL (LC/PB/DC/DCA) vs OTHERS, (2) health LC/PB/DC/DCA on crops the filter keeps; both ResNet50, ImageNet-pretrained (torchvision IMAGENET1K_V2)",
+  "recipe": "224 px input (resize long side, pad to square), AdamW lr 1e-4, weight decay 1e-4, batch 32, <= 40 epochs, early stopping on val macro-F1 (patience 8), class-weighted cross-entropy (inverse frequency), augmentation: flips, 90-degree rotations, small scale/translate; no colour augmentation beyond brightness/contrast +-10% (health is colour)",
+  "seeds": "3 seeds (0, 1, 2) per option; report each and the mean",
+  "compute": "Colab L4 (V2-D018 budget) or the laptop CPU for inference"
+ },
+ "selection": {
+  "data": "Stage 2 val split only (never the test boxes)",
+  "metric": "macro-F1 over the 4 health classes (health model); balanced accuracy (filter)",
+  "rule": "an option replaces the baseline recipe only if its mean val metric over 3 seeds is > 0.02 higher; otherwise the baseline stays. Options are added as dated amendments before they are run.",
+  "filter_threshold": "probability threshold for OTHERS chosen on val to keep >= 95% of CORAL crops (recall of CORAL >= 0.95), then fixed",
+  "reporting": "val_selected_max (best epoch on the same val data used for early stopping) is optimistic and is reported as such, with the last-epoch val value; only the test is an unbiased estimate"
+ },
+ "test": {
+  "data": "data/Stage2-Labelling/Test (391 det_test boxes, consensus labels)",
+  "end_to_end": "detector seed 0 (frozen inference) on the 20 det_test images; each labelled biologist box (assigned boxer; boxer A on the 10 double-boxed images) is matched one-to-one to a detection at IoU >= 0.5 (greedy by detection confidence); a matched box gets the cascade's label (OTHERS if the filter rejects it); an unmatched box counts as missed; detections matching no labelled box are counted and reported (no health label), never scored as a class",
+  "metrics": [
+   "health classification on matched boxes: macro-F1 and per-class recall over LC/PB/DC/DCA, confusion matrix (5 x 5 incl. OTHERS)",
+   "end-to-end per-class recall (missed boxes count as errors)",
+   "filter: share of true CORAL boxes wrongly rejected; share of OTHERS boxes rejected",
+   "95% image-clustered bootstrap CIs (2,000 resamples), each seed and the mean"
+  ],
+  "once": "evaluated once after ops/configs/final_stage2.json is frozen (G7) and Rai types APPROVE V2 TEST <config_hash>",
+  "success_target": "no pass/fail verdict (Rai's reading of the adviser's answer, 2026-10-21): all metrics are reported with CIs, and the report additionally states whether the mean macro-F1 (3 seeds) over LC/PB/DC/DCA on the colonies the detector found reached the 0.60 reference",
+  "ci_note": "bootstrap over images, conditional on the trained models (seed-to-seed spread reported separately)"
+ },
+ "adviser_approval": {
+  "date": "2026-10-21",
+  "adviser": "Christian V. Maderazo, M.Eng.",
+  "decisions": {
+   "labels_LC_PB_DC_DCA_OTHERS_UNSURE_blind_two_biologists": "Yes",
+   "batch_1": "Yes (form row: 1,200 crops, 100 double-labelled; the built batch has 1,049 crops because 21 photos had no detection and 32 fewer than 4, V2-0048; 100 double-labelled as proposed)",
+   "split_80_20_by_quadrat_val_only_3_seeds_0_02_margin": "Yes",
+   "test_20_det_test_photos_consensus_once": "Yes",
+   "success_target": "report without a pass/fail target, or macro-F1 >= 0.60 on found colonies (adviser's words)"
+  },
+  "comment_verbatim": "The researchers shall not limit themselves to a certain target or to this preregistration. If the researchers can achieve more than that, then that's better. The researchers shall not also limit themselves to a fixed decision. The researchers may use any kind of ways and means necessary (if any and where appropriate) that would give them better results. I trust that the researchers will make rational and logical decisions.",
+  "how_the_comment_is_applied": "as for the detector: further options may be explored before the test, each added as a dated amendment BEFORE it is run and judged by the same validation rule; the integrity rules do not loosen (choices on the Stage 2 val split only, test labels never used for training or selection, the test evaluated once, every result reported)."
+ },
+ "amendments": [
+  {
+   "id": "A1",
+   "date": "2026-10-21 03:40 +08",
+   "decided_by": "Rai (option A, AskUserQuestion), under the adviser's 2026-10-21 comment",
+   "reason": "baseline cascade val macro-F1 0.513 < 0.60 reference; crops have a median long side of ~370 px, so 224 px may lose fine bleaching texture",
+   "adds": "variant px320: filter and health trained at 320 px input (train_stage2.py --variant px320), everything else as the baseline, seeds 0 1 2",
+   "selection": "baseline = the pre-registered recipe (runs V2-0072); baseline value 0.513 (seeds 0.528 / 0.501 / 0.510), computed BEFORE any amendment run (ops/results/stage2_val_compare.json). Comparison metric for A1-A3 (needed because A3 changes the architecture): mean over 3 seeds of the CASCADE macro-F1 over LC/PB/DC/DCA on all 165 used Stage 2 val crops (ops/tools/stage2_val_compare.py; filter threshold by the pre-registered 95%-CORAL-kept rule). An option wins only if its mean is > 0.02 above the baseline; if several win, the highest mean is chosen; combining winning options would be a further amendment written before it is run. Otherwise the baseline stays.",
+   "written_before_results": true,
+   "result": "2026-10-21 (V2-0074): px320 0.501 (0.509 / 0.480 / 0.514) vs baseline 0.513: -0.012 -> does not win; the pre-registered baseline cascade stays (ops/results/stage2_val_compare.json)"
+  },
+  {
+   "id": "A2",
+   "date": "2026-10-21 03:40 +08",
+   "decided_by": "Rai (option A)",
+   "reason": "baseline models overfit within 3-9 epochs (train loss ~0.06 by epoch 10-14)",
+   "adds": "variant gentle: lr 3e-5 (baseline 1e-4), label smoothing 0.1, geometric augmentation translate 0.10 / scale 0.8-1.2 (baseline 0.05 / 0.9-1.1); colour augmentation unchanged (health is colour); 224 px; filter and health; seeds 0 1 2",
+   "selection": "baseline = the pre-registered recipe (runs V2-0072); baseline value 0.513 (seeds 0.528 / 0.501 / 0.510), computed BEFORE any amendment run (ops/results/stage2_val_compare.json). Comparison metric for A1-A3 (needed because A3 changes the architecture): mean over 3 seeds of the CASCADE macro-F1 over LC/PB/DC/DCA on all 165 used Stage 2 val crops (ops/tools/stage2_val_compare.py; filter threshold by the pre-registered 95%-CORAL-kept rule). An option wins only if its mean is > 0.02 above the baseline; if several win, the highest mean is chosen; combining winning options would be a further amendment written before it is run. Otherwise the baseline stays.",
+   "written_before_results": true,
+   "result": "2026-10-21 (V2-0074): gentle 0.510 (0.490 / 0.544 / 0.496) vs 0.513: -0.003 -> does not win; the pre-registered baseline cascade stays (ops/results/stage2_val_compare.json)"
+  },
+  {
+   "id": "A3",
+   "date": "2026-10-21 03:40 +08",
+   "decided_by": "Rai (option A)",
+   "reason": "the filter keeps 95% of CORAL but rejects only 0.33 of OTHERS on val; the two-step cascade costs ~0.06 macro-F1 versus the health model alone",
+   "adds": "task five: one ResNet50 over LC/PB/DC/DCA/OTHERS (baseline recipe, 224 px, class-weighted, early stopping on its 5-class val macro-F1), prediction = argmax; replaces the filter + health cascade if it wins; seeds 0 1 2",
+   "selection": "baseline = the pre-registered recipe (runs V2-0072); baseline value 0.513 (seeds 0.528 / 0.501 / 0.510), computed BEFORE any amendment run (ops/results/stage2_val_compare.json). Comparison metric for A1-A3 (needed because A3 changes the architecture): mean over 3 seeds of the CASCADE macro-F1 over LC/PB/DC/DCA on all 165 used Stage 2 val crops (ops/tools/stage2_val_compare.py; filter threshold by the pre-registered 95%-CORAL-kept rule). An option wins only if its mean is > 0.02 above the baseline; if several win, the highest mean is chosen; combining winning options would be a further amendment written before it is run. Otherwise the baseline stays.",
+   "written_before_results": true,
+   "result": "2026-10-21 (V2-0074): five 0.517 (0.532 / 0.529 / 0.489) vs 0.513: +0.004 < 0.02 -> tie, does not win; the pre-registered baseline cascade stays (ops/results/stage2_val_compare.json)"
+  },
+  {
+   "id": "A4",
+   "date": "2026-10-21 05:00 +08",
+   "decided_by": "Rai (G7 answer 'Explore more first', then 'Second labelling batch'; AskUserQuestion 2026-10-21), under the adviser's comment",
+   "reason": "A1-A3 did not separate from the baseline (0.501-0.517 vs 0.513): with ~16 val crops for DC/DCA/OTHERS and kappa ~0.5, more and rarer-class labels are the remaining lever",
+   "adds": "labelling batch 2 (ops/tools/make_stage2_batch2.py, seed 20261021): ~252 new pool photos not in batch 1 (21 per site x depth x month cell); all frozen-detector boxes (seed 0, frozen inference + threshold) are cropped as in batch 1; ~1,000 crops selected: half uniformly at random (natural class mix), half 'enriched' = crops the baseline cascade (mean of its 3 seeds, CPU thresholds) predicts PB / DC / DCA / OTHERS, equal quota per predicted class (shortfall filled at random); at most 8 crops per photo. The labellers see only the view (no prediction, no stratum). Same labels, same app, ~500 per labeller, 100 double-labelled. Train/val side from the fixed pool-wide quadrat split. Selection stratum and prediction recorded per crop (never shown).",
+   "selection": "after the labels: the baseline recipe (unchanged) is retrained on batch 1 + batch 2, 3 seeds ('baseline+B2'). Comparison set = all used val crops of batch 1 + batch 2; metric = mean over 3 seeds of the cascade macro-F1 over LC/PB/DC/DCA (stage2_val_compare.py, filter threshold by the 95%-CORAL-kept rule on the same set); baseline (batch 1 only) and baseline+B2 are both scored on this same set. baseline+B2 replaces the baseline if its mean is > 0.02 higher; otherwise the baseline stays. Reported in addition: both models on the batch-1 val crops only (natural class mix) and on the batch-2 random-stratum val crops. Note: enriched sampling shifts the class mix of the comparison set toward the rare classes; macro-F1 averages per class, and the natural-mix numbers are reported beside it.",
+   "written_before_results": true,
+   "results": "V2-0083 (b12 val, 350 crops, consensus labels A6): trained on batch 1 + 2 mean 0.5957 (sd 0.036) vs batch 1 only 0.5265 (sd 0.018) -> +0.069 > 0.02, baseline+B2 adopted. Natural mix: batch-1 val 0.5456 vs 0.4842; batch-2 random-stratum val 0.5817 vs 0.4547."
+  },
+  {
+   "id": "A5",
+   "date": "2026-10-21 13:20 +08",
+   "decided_by": "the adviser (relayed by Rai, 2026-10-21) for the pass requirement; Rai (AskUserQuestion 2026-10-21) for the pass definition and the three levers",
+   "reason": "the adviser now requires the ResNet50 stage to pass instead of a report-only verdict. Written before any batch-2 label exists, before any lever below is run, and before the one test evaluation",
+   "success_target": "PASS if the point estimate of the test macro-F1 over LC/PB/DC/DCA (test.metrics: health classification on matched boxes, end to end on the 20 det_test images, consensus labels) of the frozen configuration is >= 0.60; otherwise FAIL. If the frozen configuration is the seed ensemble (L3) the headline is the ensemble cascade, else the mean over the 3 seed cascades; each seed cascade is reported too. The 95% image-clustered bootstrap CI is reported beside the verdict. The test is evaluated once; the verdict is reported whichever way it falls, with no re-run, re-threshold or re-selection on test. Replaces test.success_target ('no pass/fail', V2-0068).",
+   "context": "second-biologist agreement on the 100 shared batch-1 crops (Janice vs Matthew, 4 health classes): macro-F1 0.635 (agreement.json); baseline val cascade 0.513, rehearsal 0.511 [0.440, 0.567]",
+   "levers": {
+    "L1_reference_labels": "train and val labels follow labeller A (Matthew), the reference the consensus meeting chose for the test labels (V2-0070): on double-labelled crops A's label is used unless it is UNSURE (stage2_labels.py batch --reference A -> labels_refA.csv; labels.csv unchanged). Adopted on principle (training labels match the test reference), not on a val score; the baseline recipe is retrained on it (3 seeds) and becomes the comparison point for L2/L3. Applied to batch 2 the same way.",
+    "L2_balanced": "variant 'balanced': class-balanced sampling (WeightedRandomSampler, inverse class frequency, with replacement, epoch length unchanged) in place of the loss class weights (the baseline already weights the loss by inverse frequency; the sampler replaces it, not added on top). 3 seeds, filter and health, on labels_refA.csv. Adopted if its cascade val macro-F1 mean is > 0.02 above L1's (selection.rule).",
+    "L3_ensemble_tta": "inference only: average the softmax probabilities of the 3 seed models of the adopted recipe, each on the crop and its horizontal flip (filter and health); filter threshold by the 95%-CORAL-kept rule on the ensemble's val p(OTHERS). Adopted if its val macro-F1 is >= the mean of the 3 single-seed cascades of the same recipe on the same val crops (no margin: no new training and no new parameters are fitted).",
+    "comparison_set": "all used batch-1 val crops under labels_refA.csv; stored crops, stage2_val_compare.py; then per A4 once batch 2 is labelled (the adopted recipe and inference retrained on batch 1 + 2)"
+   },
+   "not_allowed": "any use of the test labels or test predictions before the freeze; changing the metric, the classes or the 0.60 value after results; unlabelled or undisclosed training data",
+   "written_before_results": true,
+   "results": "V2-0082 (batch-1 val, 169 crops, Matthew's labels): L1 base mean 0.4842 [ensemble+TTA 0.5017]; L2 balanced 0.4891 [0.5107] -> +0.005, L2 NOT adopted; L3 adopted (0.5017 >= 0.4842). On the A4 set with the adopted batch 1 + 2 models: ensemble+TTA 0.6002 >= single-seed mean 0.5957 -> L3 adopted (V2-0083)."
+  },
+  {
+   "id": "A6",
+   "date": "2026-10-22 01:40 +08",
+   "decided_by": "the biologists by mutual agreement (Matthew and Janice), relayed by Rai 2026-10-22",
+   "reason": "both biologists state that some patches may have been mislabelled by accident and agree on a reference labeller per batch",
+   "change": "A5 L1 refined: on batch-1 disagreements the label of labeller A (Matthew) is the truth (labels_refA.csv, unchanged); on batch-2 disagreements the label of labeller B (Janice) is the truth (stage2_labels.py batch --batch batch2 --reference B -> batch2/labels_refB.csv). Combined training/val file data/stage2-crops/b12/labels_consensus.csv. Test labels unchanged (consensus meeting, V2-0070). Written before any batch-2 training run.",
+   "written_before_results": true
+  },
+  {
+   "id": "A7",
+   "date": "2026-10-22 05:30 +08",
+   "decided_by": "Rai (G7 answer 'Labelling batch 3 first', AskUserQuestion 2026-10-22)",
+   "reason": "the proposed setup (V2-0084) reaches 0.600 on the enriched b12 val set but 0.55-0.58 on the natural mix; batch 2 was the only lever with a clear gain (+0.069, A4)",
+   "adds": "labelling batch 3, built exactly like batch 2 (A4 design: make_stage2_batch2.py --batch batch3, seed 20261022): ~252 new pool photos (21 per site x depth x month cell, none from batch 1 or 2); frozen detector boxes; scored by the proposed cascade of V2-0084 (final_stage2.proposed.json, mean of its 3 seeds, mean CPU threshold); 500 random + 500 enriched (125 each predicted PB / DC / DCA / OTHERS), <= 8 per photo, labellers blind, 100 shared, label ids S3-xxxx.",
+   "reference_labeller": "to be stated by the biologists before the batch-3 labels are imported (as in A6); recorded here before any batch-3 training run",
+   "selection": "after the labels: the adopted setup (base recipe, 3 seeds, ensemble + flip TTA) retrained on batch 1 + 2 + 3 ('b123'). Comparison set = all used val crops of batches 1-3 (reference labels per batch); metric = cascade macro-F1 over LC/PB/DC/DCA, mean of 3 seeds (stage2_val_compare.py); b123 replaces b12 if > 0.02 higher; L3 re-checked on the winner (ensemble >= its single-seed mean). Natural-mix numbers (batch-1 val, batch-2 and batch-3 random-stratum val) reported beside it. Then G7.",
+   "written_before_results": true
+  },
+  {
+   "id": "A8",
+   "date": "2026-10-24 16:57 +08",
+   "decided_by": "Rai (AskUserQuestion 2026-10-24, V2-0092..V2-0095); the adviser agreed to resuming the thesis (V2-0092)",
+   "reason": "thesis phase resumed (V2-0091) with the biologist's new labels: batch 3 and batches 4-6, built and labelled on another device (Rai)",
+   "data": "batches 3-6 enter Stage 2 training and validation with data/Stage2-Labelling/Batch-3..6/labels_A.csv (Matthew only; no second labeller, so no agreement figure for these batches). Batch 3: the 1,000 crops of A7, all labelled by Matthew (package rebuilt on the other device: key_private.csv 1,060 rows = 1,000 new + 60 repeats). Batches 4-6: 1,000 crops each, A4 design (params.json: seed 20261028, 500 random + 500 enriched, frozen detector seed 0, scored by final_stage2.proposed.json). The 'labeller' field 'model (...)' in batch4..6/params.json is an error; the labels are Matthew's (Rai, V2-0091).",
+   "pool_change": "the 'pool' rule no longer excludes, for batches 4-6: crops from version-1 CoralNet test-cohort photos (129 photos, 531 crops; Rai, V2-0095: the version-1 cohort has no role in V2) and crops from det_test / det_val quadrat numbers in the other month (111 crops; Rai, V2-0093; 7/7 July-August pairs of one quadrat number showed different scenes). The 20 det_test photos themselves (the Stage 2 test) stay out of training.",
+   "repeats": "batch 3 includes 60 repeats of crops Matthew labelled in batch 1 (27) or batch 2 (33); 52/60 identical. His newer label replaces his earlier one, as with the V2-0089 corrections; the batch-1/2 reference rules (A6) are otherwise unchanged.",
+   "splits": "by quadrat number from data/stage2-crops/quadrat_splits.csv (885 quadrats; batch 1-3 assignments unchanged, V2-0091); batch 4-6 crops marked 'new' in crops.csv take their quadrat's split from that file.",
+   "selection": "the adopted setup (base recipe, filter + health, 3 seeds, ensemble + flip TTA) retrained on batches 1-6 ('b1-6') vs the current b12 setup (V2-0083/V2-0084). Comparison set = all used val crops of batches 1-6 (reference labels: batch 1 Matthew, batch 2 Janice, batches 3-6 Matthew); metric = cascade macro-F1 over LC/PB/DC/DCA, mean of 3 seeds (stage2_val_compare.py); b1-6 replaces b12 if > 0.02 higher; L3 re-checked on the winner (ensemble >= its single-seed mean). Natural-mix numbers (random-stratum val crops of each batch) reported beside it. Then G7, then the single test (APPROVE V2 TEST <hash>). Estimate ~0.7 Colab L4 h [assumption, scaled from V2-0082].",
+   "supersedes": "A7 'selection' (b123 vs b12) and A7 'reference_labeller' (batch 3 has one labeller)",
+   "written_before_results": true,
+   "revision_2026_10_24": "written 2026-10-24 17:40 +08, before any A8 run (Rai, AskUserQuestion, V2-0102; reason: early stopping on the comparison crops would favour b1-6, thesis-code-reviewer V2-0101). Comparison set = 'holdout': half of the batch 3-6 val quadrats that hold no batch 1-2 crop (make_stage2_b16.py, seed 20261024): 45 quadrats, 357 used crops (LC 129, PB 91, DC 51, DCA 42, OTHERS 44; natural mix 169). No model stops on them: b12 models never saw them, b1-6 models stop on the remaining 910 val crops (train 4,779). Metric and rule unchanged: cascade macro-F1 over LC/PB/DC/DCA, mean of 3 seeds, b1-6 adopted if > 0.02 higher than b12 on the holdout; L3 re-checked on the holdout; natural-mix numbers on the holdout's random-stratum crops beside it. Replaces 'Comparison set = all used val crops of batches 1-6' in 'selection'.",
+   "thresholds_2026_10_24": "written 2026-10-24 17:50 +08, before any A8 run (Rai, AskUserQuestion, V2-0104): if b1-6 is adopted, the final filter thresholds (per seed and ensemble, 95%-CORAL-kept rule) and the G7 proposal are derived on all 1,267 val crops of b16 (val 910 + holdout 357), after the A8 comparison on the holdout has been made."
+  },
+  {
+   "id": "A9",
+   "date": "2026-10-24 20:47 +08",
+   "decided_by": "Rai (chat and AskUserQuestion 2026-10-24, V2-0112)",
+   "reason": "the Stage 2 test key is Matthew's labels; Rai wants all training labels to follow Matthew",
+   "change": "batch-2 disagreements between the labellers take Matthew's (A) label instead of Janice's (B) (replaces A6 for batch 2; batch 1 already took A). Affects 17 batch-2 crops (15 train, 2 val).",
+   "scope": "future training only. The A8 models (runs 266638b880, 00e56e4d5e, 4b35ec5398, 8192cbfa2c, 4fb1e84a99, 13de0a676f) are kept as trained on b16/labels_consensus.csv (sha256 888b2681115f..., batch 2 with Janice's label on those 17 crops); not retrained (Rai: 0.3% of the training labels). The thesis states this.",
+   "written_before_results": true
+  },
+  {
+   "id": "A10",
+   "date": "2026-10-24 21:26 +08",
+   "decided_by": "Rai (AskUserQuestion 2026-10-24, V2-0099, V2-0111, V2-0115)",
+   "change": "the Stage 2 test is enlarged with patches from the 173 CoralNet photos never used for anything (list data/stage2-crops/a10_test_photos.csv, sha256 baebb05a265e7b35540191b58d67006a309fe9278f4a535a9d43cae56ce459f1): frozen detector seed 0 as in the test, random boxes (no selection by prediction), 10% margin crops, labelled by Matthew blind to any model output, UNSURE excluded.",
+   "pass_rule": "A5 (macro-F1 over LC/PB/DC/DCA >= 0.60, point estimate) on the 391 test boxes + the new patches scored as one set; the 391-only score reported beside it; image-clustered bootstrap CI.",
+   "open": "patches per photo (Rai decides before the package is built); written here before any patch is drawn.",
+   "written_before_results": true,
+   "resolved_2026_10_24": "written 2026-10-24 22:23 +08, before any patch is drawn (Rai, AskUserQuestion, V2-0118): 4 detections per photo drawn at random (seed 20261024) from the frozen detector's output on each of the 173 photos (all of them if a photo has fewer than 4); pass rule confirmed: A5 on Part A (391 test boxes, matched) + Part B (these patches) together; Part A and Part B also reported separately."
+  },
+  {
+   "id": "A11",
+   "date": "2026-10-24 21:26 +08",
+   "decided_by": "Rai (AskUserQuestion 2026-10-24, V2-0115)",
+   "change": "the 43 CoralNet photos used only by the detector (33 det_train/Box-Training-2 photos in no batch + the 10 det_val photos; list data/stage2-crops/a11_train_photos.csv, sha256 f1c50f22cb30850763b0d0cd7cbbcd85855abad925bff7332d93d5216a5c60ef) join the Stage 2 TRAINING pool (train split regardless of quadrat number), for future training once labelled. They are never test material (the detector learnt on or was tuned with them).",
+   "written_before_results": true
+  },
+  {
+   "id": "A12",
+   "date": "2026-10-24 22:23 +08",
+   "decided_by": "Rai (AskUserQuestion 2026-10-24, V2-0118)",
+   "change": "after Matthew labels the A11 photos (all frozen-detector boxes of the 43 photos, 10% margin crops, labelled blind, mixed with the A10 test patches), the adopted recipe (base, filter + health, 3 seeds) is retrained on batches 1-6 + A11 ('b1-6+A11'), with A9 applied (batch-2 disagreements -> Matthew). New crops are all 'train'. Same val (910) for stopping, same holdout (357).",
+   "selection": "b1-6+A11 replaces the A8 b1-6 setup only if its holdout macro-F1 (mean of 3 seeds) is > 0.02 higher than b1-6's 0.6744 (V2-0109), the margin used in A4/A7/A8; L3 re-checked on the holdout; if adopted, thresholds on all 1,267 val crops (A8 rule) and a new rehearsal; otherwise the V2-0110 proposal stands (regenerated for the current pre-registration).",
+   "written_before_results": true
+  },
+  {
+   "id": "A13",
+   "date": "2026-10-24 22:23 +08",
+   "decided_by": "Rai (AskUserQuestion 2026-10-24, V2-0118)",
+   "change": "learning-curve DIAGNOSTIC: the adopted recipe (base, filter + health, 3 seeds) trained on 25%, 50% and 75% of the b16 training crops (nested subsets, stratified by label, seed 20261024); val (910) for stopping; scored on the holdout (357) with stage2_val_compare.py; the 100% point is V2-0109 (0.6744).",
+   "use": "only to decide whether to ask the biologists for more training labels; no model from A13 can be adopted, frozen or tested. Estimate ~1.2 Colab L4 h.",
+   "written_before_results": true
+  },
+  {
+   "id": "A14",
+   "date": "2026-10-25 23:55 +08",
+   "decided_by": "Rai (chat 2026-10-25: \"I choose C\"; options A/B/C explained V2-0124..V2-0129)",
+   "change": "two changes to the final ensemble (L3 of A5), for the setup kept by A12 (b1-6 if A12 is not adopted, b1-6+A11 if it is): (1) test-time views D8: filter and health softmax averaged over the 8 rotations/flips of each crop (identity, rot90/180/270, and the same four of the horizontally flipped crop) instead of identity + horizontal flip; (2) 5 seeds (0-4) instead of 3: seeds 3 and 4 trained with the same recipe (base), labels and val (910) stopping as seeds 0-2.",
+   "evidence_before": "val-only screen V2-0124 (910 val crops; the holdout was not scored): A8 ensemble D8 0.7358 vs L3 0.7237, +0.0122, paired image-clustered bootstrap 95% CI [-0.0019, 0.0262]. 5 seeds: no measurement; 1 -> 3 seeds gave +0.027 on val (V2-0124).",
+   "selection": "after the A12 decision, on the holdout (357), in this order: (a) D8 is kept unless the 3-seed ensemble with D8 scores a lower cascade macro-F1 than with L3; (b) 5 seeds are kept unless the 5-seed ensemble (views from (a)) scores lower than the 3-seed ensemble. Same 'not worse' form as the L3 rule of A5. A12's own rule (mean of 3 single seeds, > +0.02) is unchanged. Then the A8 threshold rule (95%-CORAL-kept on the ensemble's p(OTHERS), all 1,267 val crops), a rehearsal, the proposal, and G7.",
+   "test": "the frozen setup runs on the test exactly as selected here (views and seeds); Part A and Part B as A10.",
+   "cost": "seeds 3-4 of the kept setup: 4 runs, ~0.3-0.4 Colab L4 h; D8 inference ~4x L3.",
+   "written_before_results": true
+  },
+  {
+   "id": "A15",
+   "date": "2026-10-26 01:30 +08",
+   "decided_by": "Rai (chat 2026-10-26: remove very small patches from all splits and run the same procedure; AskUserQuestion: 'Under 224 px', 'Better one wins', 'All patches, as written'; V2-0131, V2-0133)",
+   "change": "a second, parallel version of the final procedure, 'S224': every Stage 2 patch whose stored crop (detector box + 10% margin, before the 224-px letterbox) has a long side < 224 px is removed from training, validation (early stopping), the holdout and the threshold crops. Built from the label file kept by A12 (b16 -> b16_s224, b16a11 -> b16a11_s224; status 'excluded: small (< 224 px)'); base recipe, filter + health, seeds 0-4; A14's rules (D8 vs L3, 5 vs 3 seeds) applied within S224 on its own holdout; A8 thresholds on its own val + holdout crops.",
+   "evidence_before": "V2-0131 (training/val data only): val ensemble macro-F1 by size fifth 0.680/0.703/0.747/0.754/0.711; Matthew-Janice agreement 0.71/0.70/0.76/0.86/0.80; patches < 224 px: train 997 of 5,627 (b16a11), val 152 of 910, holdout 69 of 357, Part B 101 of 636.",
+   "selection": "S224 replaces the normal final setup only if its final ensemble (views and seeds chosen by A14 within S224) has a cascade macro-F1 more than 0.02 higher than the normal final ensemble on the SAME holdout crops (the holdout crops >= 224 px, 288 if A12 is not adopted or adopted alike); filter threshold re-derived on those crops for both (as A8/A12); unrounded.",
+   "test": "the final model (whichever wins) classifies every test patch; the A10 pass rule (macro-F1 >= 0.60 on Part A + Part B, all patches) stands as written. Reported beside it: the same score on test patches >= 224 px (Part A: the matched detection's crop; Part B: the stored crop) and the number of patches < 224 px.",
+   "cost": "+10 runs, ~0.5 Colab L4 h, in the same session as A12/A14.",
+   "written_before_results": true
+  },
+  {
+   "id": "A16",
+   "date": "2026-11-06 15:44 +08",
+   "decided_by": "Rai (chat and AskUserQuestion 2026-11-06, V2-0251; detector of the re-used test: Rai 2026-11-06, V2-0253)",
+   "reason": "Stage 2 is redone in notebooks/untrained_models, as the detector was for A8. Validation makes the decisions, so the set-aside holdout goes back into validation; all labelled training patches are used; Matthew reconfirms his batch 4-6 labels.",
+   "data": {
+    "training_file": "data/stage2-crops/b17/labels_consensus.csv (new; written by ops/tools/make_stage2_b17.py). b16 stays unchanged as the record of the frozen models (final_stage2.json).",
+    "patches": "the 6,049 b16 patches (batches 1-6) + batch 7's 848 training patches (A11), as labelled: cut from the D3x seed-0 boxes, not re-cut from E3x combined boxes (the labels belong to these patches; the frozen setup classifies E3x combined boxes as well as D3x boxes, V2-0227). Never: a Stage 2 test patch (Part A boxes, Part B patches) or any patch from a Stage 2 test photo.",
+    "labels": "batch 1: as in b16 (disagreements of its 100 double-labelled patches -> Matthew, A6). Batch 2: disagreements -> Matthew (A9; 17 patches differ from b16). Batch 3: as in b16 (repeats: Matthew's newer label, A8). Batches 4-6: Matthew's reviewed label from data/Stage2-Labelling/Batch-N/labels_A_review.csv (review with his earlier label shown and pre-selected, Rai V2-0251; reported as a reconfirmation, not an independent second label, with the changed labels per class); b17 is built only when every batch 4-6 patch has a reviewed label. Batch 7: batch7/labels.csv as labelled. UNSURE excluded and counted, as before.",
+    "splits": "quadrat split unchanged (data/stage2-crops/quadrat_splits.csv): b16 train stays train; b16 val and b16 holdout both become val (910 + 357 = 1,267 before the review); batch 7 all train (A11, 'regardless of quadrat number'): 107 of its patches lie in 5 quadrat numbers that also have val patches, all from other photos (V2-0251); the training-file check reports this and refuses any photo in two splits."
+   },
+   "recipe": "unchanged (A8 models + A14): base recipe of ops/train_stage2.py, filter CORAL vs OTHERS + health LC/PB/DC/DCA, ImageNet start (models/pretrained/resnet50-11ad3fa6.pth), seeds 0 1 2, early stopping on val (now about 1,267 patches; patience 8), cascade with D8 views, ensemble = mean of softmax over 3 seeds x 8 views, filter threshold by the 95%-CORAL-kept rule on val. Trained on Colab L4 through notebooks/untrained_models/12 (6 runs, about 0.8-1 h).",
+   "selection": "none: one setup, no option is compared, so no set-aside comparison set is needed. Validation scores are optimistic (validation chose the epochs and the threshold) and are reported as such, not used to compare with the frozen setup.",
+   "adoption": "Rai decides (G7) from the validation evidence before any test score: ops/configs/final_stage2_a16.json pins this file's sha256, the b17 sha256, the 6 weights and E3x combined (final_detector_e3x_combined.json). The test result cannot change the adoption.",
+   "evaluation": "after adoption, the spent Stage 2 test is re-used ONCE, with Rai typing APPROVE V2 TEST <config_hash of final_stage2_a16.json>. Part A = the 391 biologist boxes on the 20 det_test photos; the colonies are found by E3x combined (the adopted detector: 3 E3x seeds combined, threshold 0.51432; Rai: 'E3x combined will remain the primary detector') and matched one-to-one at IoU >= 0.5 as in 'test'. Part B = the 636 A10 patches as they are. Headline (A10 rule): ensemble macro-F1 over LC/PB/DC/DCA on Part A (matched) + Part B pooled, PASS if >= 0.60 (point estimate), 95% image-clustered bootstrap (2,000). Beside it: Part A, Part B, each seed, end-to-end recall, the A15 >= 224 px score, and, for comparison with the first test only, Part A with the frozen D3x seed-0 detector. Reported as a RE-USED test: the first test's results (0.724 [0.693, 0.751], V2-0147) were known when this amendment was written and stay on record.",
+   "sha_note": "appending A16 changes this file's sha256: run_stage2_test.py then refuses the frozen final_stage2.json, whose single test is spent (V2-0147); the new config pins the new sha256.",
+   "written_before_results": true,
+   "revision_2026_11_06": {
+    "date": "2026-11-06 16:42 +08",
+    "decided_by": "Rai (chat 2026-11-06, V2-0256), relaying labeller A (Matthew)",
+    "written_before_results": true,
+    "review_protocol": "Matthew reviewed batches 4-6 in the app with his earlier label shown and pre-selected, and saved a label only where he changed it (87 saves on 2026-11-06, 82 of them changes: 75 coral -> OTHERS, 7 between coral classes). Rai: Matthew validated all three batches ('everything is good to go'). Rule: a patch with a saved review label takes it; a patch without one keeps its earlier label. Counts reported per batch as saved / changed / kept. Replaces 'b17 is built only when every batch 4-6 patch has a reviewed label'.",
+    "batch7": "Batch 7's 798 coral training patches (A11; first-round labels LC, PB, DC or DCA in data/stage2-crops/batch7/labels.csv) are reviewed by Matthew in the same way (app task review7, built from batch7/labels.csv and batch7_key.csv only); its 50 OTHERS training patches keep their label. The 636 Part B test patches are never shown in the app or changed. b17 takes batch 7 from batch7/labels_a16.csv. Replaces 'batch 7: batch7/labels.csv as labelled'.",
+    "build": "b17 is built once Matthew's review of batches 4, 5, 6 and 7 is collected (one collection; the review4-6 tasks stay in the app until then)."
+   },
+   "revision_2026_11_06b": {
+    "date": "2026-11-06 16:57 +08",
+    "decided_by": "Rai (chat and AskUserQuestion follow-up 2026-11-06, V2-0257): 'batch 7 must be reviewed not just training patches, but all of the patches that are in batch 7', then 'Option 3' after the options were explained (V2-0257)",
+    "written_before_results": true,
+    "replaces": "the 'batch7' and 'build' items of revision_2026_11_06 (batch 7 coral training patches only; Part B never in the app)",
+    "batch7": "all 1,484 batch 7 patches are reviewed by Matthew in one app task (review7), mixed as in the original batch 7 so that training and test patches cannot be told apart: the 848 A11 training patches (incl. the 50 OTHERS) and the 636 Part B test patches (A10). Same protocol as batches 4-6 (earlier label shown and pre-selected; a saved label replaces it, an unsaved patch keeps it). Training part -> data/stage2-crops/batch7/labels_a16.csv (b17 takes batch 7 from it); test part -> data/stage2-crops/test/part_b/labels_a16.csv (new file). test/part_b/labels.csv stays as the key of the first test.",
+    "evaluation": "option 3 (Rai): the re-used test scores Part B against the REVIEWED key (test/part_b/labels_a16.csv); Part A's key (391 boxes, consensus, data/stage2-crops/test/labels.csv) is unchanged. The headline is not compared with the first test's 0.724 (different Part B key); the thesis states that the Part B key was revised by its labeller after the first test had been scored, with his earlier label shown, blind to any model output.",
+    "handling": "test labels stay on the project laptop (app folder and data/); never uploaded; Claude reports only how many Part B labels changed, not their classes, before the test; the notebooks never read Part B labels (they take batch 7's training labels from batch7/labels_a16.csv).",
+    "build": "b17 is built once Matthew's review of batches 4, 5, 6 and 7 is collected (one collection)."
+   }
+  },
+  {
+   "id": "A17",
+   "date": "2026-11-07 00:18 +08",
+   "decided_by": "Rai (chat and AskUserQuestion 2026-11-06/07, V2-0266..V2-0269)",
+   "written_before_results": true,
+   "base": "the S100 setting of branch Pipeline-V2-Explore3 (patches whose stored crop has a long side < 100 px excluded from training, validation and the test; training file b17s100, sha256 ee02ed9caf0a...). Adopted as the base by Rai ('We'll adopt the Experiment') although the branch's pre-registered rule (EX3-0003) did not keep it: S100 0.7287 vs A16 0.7285 on the same 1,258 validation patches, +0.0002 < +0.02 (V2-0266/0267). Reported as the owner's choice: the same validation performance with the smallest colonies (< 100 px) left unlabelled.",
+   "batch8": "about 2,000 new patches for training, labelled blind by Matthew (labeller A) in the app (no earlier label, no model output shown), from the unlabelled detector boxes (D3x seed 0, as all earlier patches) on training-split photos (quadrat_splits.csv 'train'; never a photo with any test role, ops/results/coralnet_photo_roles.csv), crop long side >= 100 px, at most 8 new patches per photo, seed 20261107: 1,800 enriched (600 each from boxes whose stored prediction in batch2-6 crops.csv is PB, DC, DCA; shortfall filled at random) + 200 at random. Mixed into the same task: up to 300 'unclear' training patches = the b17s100 training patches with the lowest cascade probability of their own label under the A16 seed-0 models (identity view), relabelled blind. Label ids shuffled; the private key holds which is which.",
+   "use": "new patches: Matthew's PB, DC and DCA labels go to training (split 'train'); his LC, OTHERS and UNSURE labels on new patches are recorded, not used (Rai). Unclear patches: his new label replaces the old one (UNSURE -> excluded). Validation (1,258) and the test are not touched. Training file b18 = b17s100 + these.",
+   "training": "unchanged recipe (ops/train_stage2.py base, ImageNet start, filter + health, seeds 0 1 2, early stopping on the 1,258 validation patches, D8, 95%-CORAL threshold rule), Colab L4.",
+   "judging": "b18 models vs the S100 models on the same 1,258 validation patches (>= 100 px): ensemble 3 seeds x 8 views, threshold by the rule on these patches, macro-F1 over LC/PB/DC/DCA. b18 adopted only if > +0.02 above S100; otherwise S100 stays. Both optimistic. Then G7 (Rai), then the one re-used Stage 2 test as A16 (revision b) with patches < 100 px removed.",
+   "revision_2026_11_07": {
+    "date": "2026-11-07 01:24 +08",
+    "decided_by": "Rai (chat 2026-11-07, V2-0270)",
+    "written_before_results": true,
+    "change": "the unclear patches are NOT mixed into Batch 8: two app tasks for labeller A, 'Batch 8' (the 2,000 new patches, ids S8-0001..2000) and 'Batch 8 unclear' (the 300 unclear training patches, ids U8-0001..0300); both blind (no earlier label, no model output). Note: in a task of its own the labeller knows these patches were flagged as doubtful; reported with the result. Rules for their use unchanged (new label replaces old; UNSURE -> excluded)."
+   }
+  },
+  {
+   "id": "A18",
+   "date": "2026-11-07T18:32",
+   "decided_by": "Rai: retrain again; separate the 732 unused Batch 8 patches as Batch 9; prepare for Colab",
+   "written_before_results": true,
+   "data": "b19 = b18 plus 732 previously unused Batch 8 training patches (413 LC, 319 OTHERS), copied as Batch 9 with original crop IDs and Matthew labels; original Batch 8 kept as historical provenance. No relabelling. Validation unchanged (1,258); no test material.",
+   "training": "Same base recipe, ImageNet start, filter and health, seeds 0/1/2, Colab L4; D8 ensemble and 95%-CORAL-kept validation threshold. Batch 9 trains filter on all 732; health uses only its 413 coral LC patches.",
+   "judging": "Carry forward A17 rule: b19 replaces adopted S100 only if validation ensemble macro-F1 > S100 + 0.02 on the same 1,258 validation patches; also report b18 comparison. Optimistic validation scores. G7 and exact G1 phrase still required; no test in this bundle."
+  },
+  {
+   "id": "A19",
+   "date": "2026-11-07T23:02",
+   "decided_by": "Rai: apply Matthew labels from today, then proceed with diagnostic comparison recommendations",
+   "written_before_original_pilot_results": false,
+   "rescore_plan_registered_before_computation": true,
+   "reason": "Matthew reviewed all 474 validation model disagreements with current label preselected and RGB/grayscale predictions visible; 290 confirmed, 171 changed class, 13 UNSURE. This is model-assisted post hoc label revision.",
+   "labels": "Versioned replacements of b17s100 and b19 labels; reviewed labels supersede current validation labels for subsequent work. Historical input files and frozen model configs unchanged. All training rows and unreviewed validation rows unchanged.",
+   "unsure": "Set 13 reviewed UNSURE validation crops to excluded: UNSURE (model-assisted review); retain them in row-level data and report 1245/1258 scored coverage. Both models use identical eligible crops.",
+   "diagnostic": "No inference/training: rescore saved matched-runtime RGB and grayscale seed-0 D8 predictions, same cached RGB filter and original threshold 0.850214958190918. Report original full 1258, original key on same 1245 retained crops, reviewed key on those 1245; paired photo-bootstrap 2000 with fixed threshold. No threshold refit or score replacement.",
+   "interpretation": "Reviewed-key scores are model-assisted label-revision diagnostics, not independent confirmation or improvement from training. Old results remain. No test access, no model adoption.",
+   "continuation": "Review diagnostic results before planning three-seed confirmation. If future early stopping uses revised validation labels, retrain both seed-0 health controls along with seeds 1/2; do not mix old-key early-stopped seed 0 with new-key seeds as an unchanged recipe."
+  },
+  {
+   "id": "A20",
+   "date": "2026-11-08T01:09",
+   "decided_by": "Rai approves proposed 9-run configuration; include isolated Batch 9 in both versions; optimize L4 usage",
+   "written_before_results": true,
+   "data": "b19_review20261107: 7599 train /1245 val; health 6578 train/1051 val; Batch8 1268 PB/DC/DCA and Batch9 732 LC/OTHERS physically disjoint. 13 reviewed UNSURE excluded. Validation labels model-assisted, not independent blind evidence.",
+   "models": "3 shared RGB filters (seeds0/1/2) +3 RGB health +3 background-gray health. Same labels, ImageNet starts, original fp32 base recipe/batch32/img224/AdamW/lr1e-4/patience8 for every relevant pair. All nine freshly trained; same shared filters in both branches.",
+   "preprocessing": "Same SAM2.1 base box prompt and <5% fallback. Exact lossless letterbox224 RGB/gray PNG caches, before unchanged stochastic augmentation; assert train/eval input parity. Reuse only hash/provenance-checked masks, generate missing masks. No changed colours inside masks.",
+   "efficiency": "Local Colab SSD data and PNG caches, no Drive reads during epochs; up to3 separate training jobs with2 data workers and1 CPU compute thread each, sized by a single fp32 batch32 CUDA memory probe with conservative margin. No AMP, batch/image changes, or silently retried OOM. Any failed job stops launch, preserves complete runs and ends runtime.",
+   "evaluation": "D8 probabilities for all9 on the same1245 val patches; each seed plus mean-softmax3-seed ensembles. Shared filter operating thresholds follow95%-CORAL-kept rule on the updated validation key, identical across RGB/gray. Macro-F1/precision/recall/confusions, paired photo bootstrap2000 and ensemble difference.",
+   "selection": "Grayscale eligible for Rai adoption only if unrounded ensemble cascade macro-F1 > RGB +0.02. Model-assisted validation exploratory; this rule does not establish independent generalization. G7 remains separate; no test set use.",
+   "resume": "Pin output identity to exact bundle/protocol/runtime. Verify checkpoints by hash; skip completed jobs only. An interrupted unfinished model restarts from its seed, not epoch-level resume. Persist finished weights/history/predictions and manifest, end runtime after success/failure.",
+   "budget": "Serial baseline estimate1.9-2.3 L4h; calibrated from prior health pair1128.3s at4956 vs6578 train, filters1719s at6867 vs7599, plus masks/inference/IO. Concurrent3 may shorten wall time; actual savings unverified until Colab."
+  },
+  {
+   "id": "A21",
+   "date": "2026-11-08",
+   "decided_by": "Rai: test allthree ensembles; chooses stored crops; exact APPROVE V2 TEST 907d0abd6a",
+   "written_before_test_results": true,
+   "config_sha256": "907d0abd6a079f1ec26c9b754c9753e83f7349c97db548fef83e776f6c71bcbf",
+   "scope": "Classifier-only comparison of S100/RGB/Gray on1025 eligible stored test crops (PartA expert references+PartB detector crops); no detector/end-to-end evaluation",
+   "data": "Same status-used crops with max(width,height)>=100, reviewed A16 PartB key. Two smaller stored crops excluded equally. No training/threshold fitting.",
+   "models": "15 exact pinned checkpoints; D8 mean-softmax3seeds. S100 filter threshold0.6191303730010986 from reviewed validation; RGB/Gray shared filter threshold0.7107463479042053. Gray same SAM settings as A20.",
+   "execution": "Colab L4 FP32 inference only, unlabeled payload, local label key/scoring. Test key not uploaded. Resume only hashed completed prediction files for same package/runtime.",
+   "report": "Allthree pooled and PartA/PartB scores, per-class F1/recall/precision/confusion and2000 paired photo-bootstrap intervals. Exploratory re-use of spent test; ranking is not independent model-selection evidence; no automatic adoption."
+  },
+  {
+   "id": "A22",
+   "date": "2026-11-08",
+   "status": "APPROVED exact G1 e03c3f355f; inference/scoring pending",
+   "written_before_test_results": true,
+   "decided_by": "Rai: finish what can in Colab then laptop CPU/GPU; CPU chosen because MX150 unsupported",
+   "config_sha256": "e03c3f355f3853ae9360fc7e493af96e771576c9eb98894112925ca31d00ab44",
+   "unchanged": "A21 same1025 crops,15 weights,classes,D8/3seed means and fixed validation thresholds",
+   "change": "Explicit mixed L4/CPU execution exception, per-batch backend provenance. GPU mask/cache first,32-case prep and128-case prediction checkpoints. GPU stopping time896.3s from SETUP at0.58CU/1.94CUh with180s reserve; current balance may cap lower.",
+   "parity": "4 fixed unlabeled validation probes per model; CPU references pinned. GPU maxabs<=1e-4 and same argmax; failing model wholly deferred to CPU before test predictions. CPU replay<=1e-6. Cached224px RGB/gray pixels reused across devices.",
+   "limitations": "Probe agreement is not bitwise equality or guaranteed numerical bound for all test cases. Record mixed devices and exploratory spent-test re-use. No tuning/adoption from test ranking.",
+   "recovery": "Hash-verified normal handoff; if absent5min past recorded GPU deadline, snapshot/recover completed component records automatically; reject/recompute corrupt components. Explicit recovery and CPU-only fallback available. Local watcher prevents idle sleep."
+  }
+ ]
+}

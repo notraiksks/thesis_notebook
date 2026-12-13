@@ -1,0 +1,886 @@
+quadrat_key,site,depth,split
+Coral Garden D|T1|1,Coral-Garden,Deep,val
+Coral Garden D|T1|10,Coral-Garden,Deep,train
+Coral Garden D|T1|11,Coral-Garden,Deep,val
+Coral Garden D|T1|12,Coral-Garden,Deep,val
+Coral Garden D|T1|13,Coral-Garden,Deep,train
+Coral Garden D|T1|14,Coral-Garden,Deep,train
+Coral Garden D|T1|15,Coral-Garden,Deep,train
+Coral Garden D|T1|16,Coral-Garden,Deep,train
+Coral Garden D|T1|17,Coral-Garden,Deep,train
+Coral Garden D|T1|19,Coral-Garden,Deep,train
+Coral Garden D|T1|2,Coral-Garden,Deep,train
+Coral Garden D|T1|20,Coral-Garden,Deep,train
+Coral Garden D|T1|21,Coral-Garden,Deep,train
+Coral Garden D|T1|22,Coral-Garden,Deep,train
+Coral Garden D|T1|23,Coral-Garden,Deep,train
+Coral Garden D|T1|24,Coral-Garden,Deep,train
+Coral Garden D|T1|25,Coral-Garden,Deep,train
+Coral Garden D|T1|26,Coral-Garden,Deep,train
+Coral Garden D|T1|27,Coral-Garden,Deep,val
+Coral Garden D|T1|28,Coral-Garden,Deep,train
+Coral Garden D|T1|29,Coral-Garden,Deep,train
+Coral Garden D|T1|3,Coral-Garden,Deep,train
+Coral Garden D|T1|30,Coral-Garden,Deep,train
+Coral Garden D|T1|32,Coral-Garden,Deep,train
+Coral Garden D|T1|34,Coral-Garden,Deep,train
+Coral Garden D|T1|35,Coral-Garden,Deep,train
+Coral Garden D|T1|37,Coral-Garden,Deep,train
+Coral Garden D|T1|38,Coral-Garden,Deep,train
+Coral Garden D|T1|39,Coral-Garden,Deep,train
+Coral Garden D|T1|4,Coral-Garden,Deep,train
+Coral Garden D|T1|41,Coral-Garden,Deep,train
+Coral Garden D|T1|43,Coral-Garden,Deep,train
+Coral Garden D|T1|44,Coral-Garden,Deep,train
+Coral Garden D|T1|45,Coral-Garden,Deep,train
+Coral Garden D|T1|48,Coral-Garden,Deep,train
+Coral Garden D|T1|49,Coral-Garden,Deep,train
+Coral Garden D|T1|5,Coral-Garden,Deep,train
+Coral Garden D|T1|50,Coral-Garden,Deep,train
+Coral Garden D|T1|6,Coral-Garden,Deep,val
+Coral Garden D|T1|9,Coral-Garden,Deep,train
+Coral Garden D|T2|1,Coral-Garden,Deep,train
+Coral Garden D|T2|10,Coral-Garden,Deep,train
+Coral Garden D|T2|11,Coral-Garden,Deep,train
+Coral Garden D|T2|12,Coral-Garden,Deep,train
+Coral Garden D|T2|13,Coral-Garden,Deep,train
+Coral Garden D|T2|15,Coral-Garden,Deep,train
+Coral Garden D|T2|16,Coral-Garden,Deep,train
+Coral Garden D|T2|17,Coral-Garden,Deep,train
+Coral Garden D|T2|19,Coral-Garden,Deep,val
+Coral Garden D|T2|2,Coral-Garden,Deep,train
+Coral Garden D|T2|20,Coral-Garden,Deep,train
+Coral Garden D|T2|21,Coral-Garden,Deep,val
+Coral Garden D|T2|22,Coral-Garden,Deep,train
+Coral Garden D|T2|23,Coral-Garden,Deep,train
+Coral Garden D|T2|24,Coral-Garden,Deep,train
+Coral Garden D|T2|25,Coral-Garden,Deep,train
+Coral Garden D|T2|26,Coral-Garden,Deep,train
+Coral Garden D|T2|3,Coral-Garden,Deep,train
+Coral Garden D|T2|30,Coral-Garden,Deep,val
+Coral Garden D|T2|32,Coral-Garden,Deep,train
+Coral Garden D|T2|33,Coral-Garden,Deep,train
+Coral Garden D|T2|34,Coral-Garden,Deep,train
+Coral Garden D|T2|35,Coral-Garden,Deep,train
+Coral Garden D|T2|36,Coral-Garden,Deep,train
+Coral Garden D|T2|38,Coral-Garden,Deep,train
+Coral Garden D|T2|39,Coral-Garden,Deep,train
+Coral Garden D|T2|4,Coral-Garden,Deep,val
+Coral Garden D|T2|42,Coral-Garden,Deep,train
+Coral Garden D|T2|43,Coral-Garden,Deep,train
+Coral Garden D|T2|45,Coral-Garden,Deep,train
+Coral Garden D|T2|47,Coral-Garden,Deep,train
+Coral Garden D|T2|48,Coral-Garden,Deep,val
+Coral Garden D|T2|49,Coral-Garden,Deep,val
+Coral Garden D|T2|5,Coral-Garden,Deep,train
+Coral Garden D|T2|50,Coral-Garden,Deep,val
+Coral Garden D|T2|6,Coral-Garden,Deep,val
+Coral Garden D|T2|8,Coral-Garden,Deep,train
+Coral Garden D|T2|9,Coral-Garden,Deep,train
+Coral Garden D|T3|1,Coral-Garden,Deep,train
+Coral Garden D|T3|10,Coral-Garden,Deep,train
+Coral Garden D|T3|11,Coral-Garden,Deep,train
+Coral Garden D|T3|12,Coral-Garden,Deep,train
+Coral Garden D|T3|13,Coral-Garden,Deep,val
+Coral Garden D|T3|15,Coral-Garden,Deep,train
+Coral Garden D|T3|16,Coral-Garden,Deep,val
+Coral Garden D|T3|17,Coral-Garden,Deep,train
+Coral Garden D|T3|2,Coral-Garden,Deep,val
+Coral Garden D|T3|21,Coral-Garden,Deep,train
+Coral Garden D|T3|22,Coral-Garden,Deep,train
+Coral Garden D|T3|23,Coral-Garden,Deep,train
+Coral Garden D|T3|24,Coral-Garden,Deep,val
+Coral Garden D|T3|25,Coral-Garden,Deep,train
+Coral Garden D|T3|26,Coral-Garden,Deep,train
+Coral Garden D|T3|27,Coral-Garden,Deep,train
+Coral Garden D|T3|28,Coral-Garden,Deep,train
+Coral Garden D|T3|29,Coral-Garden,Deep,val
+Coral Garden D|T3|3,Coral-Garden,Deep,train
+Coral Garden D|T3|30,Coral-Garden,Deep,train
+Coral Garden D|T3|32,Coral-Garden,Deep,train
+Coral Garden D|T3|34,Coral-Garden,Deep,train
+Coral Garden D|T3|35,Coral-Garden,Deep,train
+Coral Garden D|T3|36,Coral-Garden,Deep,val
+Coral Garden D|T3|37,Coral-Garden,Deep,train
+Coral Garden D|T3|38,Coral-Garden,Deep,val
+Coral Garden D|T3|39,Coral-Garden,Deep,train
+Coral Garden D|T3|4,Coral-Garden,Deep,val
+Coral Garden D|T3|41,Coral-Garden,Deep,val
+Coral Garden D|T3|42,Coral-Garden,Deep,train
+Coral Garden D|T3|43,Coral-Garden,Deep,train
+Coral Garden D|T3|44,Coral-Garden,Deep,train
+Coral Garden D|T3|45,Coral-Garden,Deep,train
+Coral Garden D|T3|46,Coral-Garden,Deep,val
+Coral Garden D|T3|47,Coral-Garden,Deep,train
+Coral Garden D|T3|48,Coral-Garden,Deep,train
+Coral Garden D|T3|49,Coral-Garden,Deep,train
+Coral Garden D|T3|5,Coral-Garden,Deep,val
+Coral Garden D|T3|50,Coral-Garden,Deep,train
+Coral Garden D|T3|6,Coral-Garden,Deep,train
+Coral Garden D|T3|9,Coral-Garden,Deep,train
+Coral Garden S|T1|1,Coral-Garden,Shallow,train
+Coral Garden S|T1|10,Coral-Garden,Shallow,train
+Coral Garden S|T1|11,Coral-Garden,Shallow,val
+Coral Garden S|T1|12,Coral-Garden,Shallow,train
+Coral Garden S|T1|13,Coral-Garden,Shallow,val
+Coral Garden S|T1|15,Coral-Garden,Shallow,train
+Coral Garden S|T1|16,Coral-Garden,Shallow,val
+Coral Garden S|T1|17,Coral-Garden,Shallow,train
+Coral Garden S|T1|2,Coral-Garden,Shallow,train
+Coral Garden S|T1|21,Coral-Garden,Shallow,train
+Coral Garden S|T1|22,Coral-Garden,Shallow,train
+Coral Garden S|T1|23,Coral-Garden,Shallow,train
+Coral Garden S|T1|24,Coral-Garden,Shallow,train
+Coral Garden S|T1|25,Coral-Garden,Shallow,train
+Coral Garden S|T1|27,Coral-Garden,Shallow,val
+Coral Garden S|T1|28,Coral-Garden,Shallow,train
+Coral Garden S|T1|29,Coral-Garden,Shallow,train
+Coral Garden S|T1|3,Coral-Garden,Shallow,train
+Coral Garden S|T1|30,Coral-Garden,Shallow,val
+Coral Garden S|T1|32,Coral-Garden,Shallow,train
+Coral Garden S|T1|33,Coral-Garden,Shallow,train
+Coral Garden S|T1|34,Coral-Garden,Shallow,train
+Coral Garden S|T1|35,Coral-Garden,Shallow,train
+Coral Garden S|T1|36,Coral-Garden,Shallow,val
+Coral Garden S|T1|37,Coral-Garden,Shallow,train
+Coral Garden S|T1|38,Coral-Garden,Shallow,train
+Coral Garden S|T1|39,Coral-Garden,Shallow,train
+Coral Garden S|T1|4,Coral-Garden,Shallow,val
+Coral Garden S|T1|41,Coral-Garden,Shallow,train
+Coral Garden S|T1|42,Coral-Garden,Shallow,train
+Coral Garden S|T1|43,Coral-Garden,Shallow,train
+Coral Garden S|T1|44,Coral-Garden,Shallow,train
+Coral Garden S|T1|45,Coral-Garden,Shallow,train
+Coral Garden S|T1|47,Coral-Garden,Shallow,train
+Coral Garden S|T1|48,Coral-Garden,Shallow,train
+Coral Garden S|T1|49,Coral-Garden,Shallow,train
+Coral Garden S|T1|5,Coral-Garden,Shallow,train
+Coral Garden S|T1|50,Coral-Garden,Shallow,train
+Coral Garden S|T1|6,Coral-Garden,Shallow,train
+Coral Garden S|T1|9,Coral-Garden,Shallow,train
+Coral Garden S|T2|1,Coral-Garden,Shallow,train
+Coral Garden S|T2|10,Coral-Garden,Shallow,val
+Coral Garden S|T2|11,Coral-Garden,Shallow,train
+Coral Garden S|T2|12,Coral-Garden,Shallow,train
+Coral Garden S|T2|13,Coral-Garden,Shallow,train
+Coral Garden S|T2|15,Coral-Garden,Shallow,train
+Coral Garden S|T2|16,Coral-Garden,Shallow,train
+Coral Garden S|T2|17,Coral-Garden,Shallow,train
+Coral Garden S|T2|19,Coral-Garden,Shallow,train
+Coral Garden S|T2|2,Coral-Garden,Shallow,train
+Coral Garden S|T2|20,Coral-Garden,Shallow,train
+Coral Garden S|T2|21,Coral-Garden,Shallow,val
+Coral Garden S|T2|22,Coral-Garden,Shallow,train
+Coral Garden S|T2|23,Coral-Garden,Shallow,train
+Coral Garden S|T2|25,Coral-Garden,Shallow,train
+Coral Garden S|T2|26,Coral-Garden,Shallow,train
+Coral Garden S|T2|27,Coral-Garden,Shallow,val
+Coral Garden S|T2|28,Coral-Garden,Shallow,val
+Coral Garden S|T2|29,Coral-Garden,Shallow,train
+Coral Garden S|T2|3,Coral-Garden,Shallow,train
+Coral Garden S|T2|30,Coral-Garden,Shallow,train
+Coral Garden S|T2|32,Coral-Garden,Shallow,train
+Coral Garden S|T2|34,Coral-Garden,Shallow,train
+Coral Garden S|T2|35,Coral-Garden,Shallow,train
+Coral Garden S|T2|36,Coral-Garden,Shallow,val
+Coral Garden S|T2|37,Coral-Garden,Shallow,val
+Coral Garden S|T2|38,Coral-Garden,Shallow,train
+Coral Garden S|T2|39,Coral-Garden,Shallow,val
+Coral Garden S|T2|4,Coral-Garden,Shallow,train
+Coral Garden S|T2|41,Coral-Garden,Shallow,train
+Coral Garden S|T2|42,Coral-Garden,Shallow,train
+Coral Garden S|T2|43,Coral-Garden,Shallow,train
+Coral Garden S|T2|44,Coral-Garden,Shallow,train
+Coral Garden S|T2|45,Coral-Garden,Shallow,train
+Coral Garden S|T2|47,Coral-Garden,Shallow,val
+Coral Garden S|T2|48,Coral-Garden,Shallow,train
+Coral Garden S|T2|49,Coral-Garden,Shallow,train
+Coral Garden S|T2|5,Coral-Garden,Shallow,train
+Coral Garden S|T2|50,Coral-Garden,Shallow,train
+Coral Garden S|T2|6,Coral-Garden,Shallow,val
+Coral Garden S|T2|7,Coral-Garden,Shallow,val
+Coral Garden S|T2|8,Coral-Garden,Shallow,train
+Coral Garden S|T2|9,Coral-Garden,Shallow,train
+Coral Garden S|T3|1,Coral-Garden,Shallow,train
+Coral Garden S|T3|10,Coral-Garden,Shallow,train
+Coral Garden S|T3|11,Coral-Garden,Shallow,train
+Coral Garden S|T3|12,Coral-Garden,Shallow,train
+Coral Garden S|T3|13,Coral-Garden,Shallow,val
+Coral Garden S|T3|15,Coral-Garden,Shallow,train
+Coral Garden S|T3|16,Coral-Garden,Shallow,val
+Coral Garden S|T3|17,Coral-Garden,Shallow,train
+Coral Garden S|T3|2,Coral-Garden,Shallow,train
+Coral Garden S|T3|21,Coral-Garden,Shallow,train
+Coral Garden S|T3|22,Coral-Garden,Shallow,train
+Coral Garden S|T3|23,Coral-Garden,Shallow,val
+Coral Garden S|T3|24,Coral-Garden,Shallow,train
+Coral Garden S|T3|25,Coral-Garden,Shallow,val
+Coral Garden S|T3|27,Coral-Garden,Shallow,train
+Coral Garden S|T3|28,Coral-Garden,Shallow,train
+Coral Garden S|T3|29,Coral-Garden,Shallow,train
+Coral Garden S|T3|3,Coral-Garden,Shallow,train
+Coral Garden S|T3|30,Coral-Garden,Shallow,train
+Coral Garden S|T3|32,Coral-Garden,Shallow,train
+Coral Garden S|T3|34,Coral-Garden,Shallow,train
+Coral Garden S|T3|35,Coral-Garden,Shallow,train
+Coral Garden S|T3|36,Coral-Garden,Shallow,train
+Coral Garden S|T3|37,Coral-Garden,Shallow,train
+Coral Garden S|T3|38,Coral-Garden,Shallow,val
+Coral Garden S|T3|39,Coral-Garden,Shallow,train
+Coral Garden S|T3|4,Coral-Garden,Shallow,train
+Coral Garden S|T3|41,Coral-Garden,Shallow,val
+Coral Garden S|T3|42,Coral-Garden,Shallow,train
+Coral Garden S|T3|43,Coral-Garden,Shallow,train
+Coral Garden S|T3|44,Coral-Garden,Shallow,train
+Coral Garden S|T3|45,Coral-Garden,Shallow,train
+Coral Garden S|T3|46,Coral-Garden,Shallow,train
+Coral Garden S|T3|47,Coral-Garden,Shallow,train
+Coral Garden S|T3|48,Coral-Garden,Shallow,train
+Coral Garden S|T3|49,Coral-Garden,Shallow,train
+Coral Garden S|T3|5,Coral-Garden,Shallow,val
+Coral Garden S|T3|50,Coral-Garden,Shallow,train
+Coral Garden S|T3|6,Coral-Garden,Shallow,train
+Coral Garden S|T3|9,Coral-Garden,Shallow,val
+Giant Clam|T1|1,Giant-Clam,Shallow,train
+Giant Clam|T1|10,Giant-Clam,Shallow,train
+Giant Clam|T1|11,Giant-Clam,Shallow,train
+Giant Clam|T1|12,Giant-Clam,Shallow,train
+Giant Clam|T1|13,Giant-Clam,Shallow,train
+Giant Clam|T1|15,Giant-Clam,Shallow,train
+Giant Clam|T1|16,Giant-Clam,Shallow,val
+Giant Clam|T1|17,Giant-Clam,Shallow,val
+Giant Clam|T1|19,Giant-Clam,Shallow,train
+Giant Clam|T1|2,Giant-Clam,Shallow,train
+Giant Clam|T1|20,Giant-Clam,Shallow,train
+Giant Clam|T1|21,Giant-Clam,Shallow,train
+Giant Clam|T1|22,Giant-Clam,Shallow,train
+Giant Clam|T1|23,Giant-Clam,Shallow,train
+Giant Clam|T1|24,Giant-Clam,Shallow,train
+Giant Clam|T1|25,Giant-Clam,Shallow,train
+Giant Clam|T1|26,Giant-Clam,Shallow,train
+Giant Clam|T1|27,Giant-Clam,Shallow,train
+Giant Clam|T1|28,Giant-Clam,Shallow,train
+Giant Clam|T1|29,Giant-Clam,Shallow,train
+Giant Clam|T1|3,Giant-Clam,Shallow,train
+Giant Clam|T1|32,Giant-Clam,Shallow,train
+Giant Clam|T1|33,Giant-Clam,Shallow,train
+Giant Clam|T1|34,Giant-Clam,Shallow,train
+Giant Clam|T1|35,Giant-Clam,Shallow,train
+Giant Clam|T1|36,Giant-Clam,Shallow,train
+Giant Clam|T1|37,Giant-Clam,Shallow,train
+Giant Clam|T1|38,Giant-Clam,Shallow,train
+Giant Clam|T1|4,Giant-Clam,Shallow,train
+Giant Clam|T1|41,Giant-Clam,Shallow,train
+Giant Clam|T1|42,Giant-Clam,Shallow,train
+Giant Clam|T1|43,Giant-Clam,Shallow,train
+Giant Clam|T1|44,Giant-Clam,Shallow,train
+Giant Clam|T1|45,Giant-Clam,Shallow,train
+Giant Clam|T1|47,Giant-Clam,Shallow,train
+Giant Clam|T1|48,Giant-Clam,Shallow,train
+Giant Clam|T1|49,Giant-Clam,Shallow,train
+Giant Clam|T1|5,Giant-Clam,Shallow,train
+Giant Clam|T1|6,Giant-Clam,Shallow,train
+Giant Clam|T1|7,Giant-Clam,Shallow,train
+Giant Clam|T1|8,Giant-Clam,Shallow,train
+Giant Clam|T1|9,Giant-Clam,Shallow,train
+Giant Clam|T2|1,Giant-Clam,Shallow,train
+Giant Clam|T2|10,Giant-Clam,Shallow,train
+Giant Clam|T2|11,Giant-Clam,Shallow,val
+Giant Clam|T2|12,Giant-Clam,Shallow,train
+Giant Clam|T2|13,Giant-Clam,Shallow,train
+Giant Clam|T2|15,Giant-Clam,Shallow,train
+Giant Clam|T2|16,Giant-Clam,Shallow,train
+Giant Clam|T2|17,Giant-Clam,Shallow,train
+Giant Clam|T2|19,Giant-Clam,Shallow,train
+Giant Clam|T2|2,Giant-Clam,Shallow,val
+Giant Clam|T2|20,Giant-Clam,Shallow,train
+Giant Clam|T2|21,Giant-Clam,Shallow,val
+Giant Clam|T2|22,Giant-Clam,Shallow,train
+Giant Clam|T2|23,Giant-Clam,Shallow,train
+Giant Clam|T2|24,Giant-Clam,Shallow,train
+Giant Clam|T2|25,Giant-Clam,Shallow,train
+Giant Clam|T2|26,Giant-Clam,Shallow,val
+Giant Clam|T2|27,Giant-Clam,Shallow,train
+Giant Clam|T2|28,Giant-Clam,Shallow,train
+Giant Clam|T2|29,Giant-Clam,Shallow,val
+Giant Clam|T2|3,Giant-Clam,Shallow,train
+Giant Clam|T2|30,Giant-Clam,Shallow,val
+Giant Clam|T2|32,Giant-Clam,Shallow,val
+Giant Clam|T2|34,Giant-Clam,Shallow,train
+Giant Clam|T2|35,Giant-Clam,Shallow,train
+Giant Clam|T2|36,Giant-Clam,Shallow,train
+Giant Clam|T2|37,Giant-Clam,Shallow,val
+Giant Clam|T2|38,Giant-Clam,Shallow,val
+Giant Clam|T2|41,Giant-Clam,Shallow,train
+Giant Clam|T2|42,Giant-Clam,Shallow,val
+Giant Clam|T2|43,Giant-Clam,Shallow,train
+Giant Clam|T2|44,Giant-Clam,Shallow,val
+Giant Clam|T2|45,Giant-Clam,Shallow,train
+Giant Clam|T2|47,Giant-Clam,Shallow,val
+Giant Clam|T2|48,Giant-Clam,Shallow,train
+Giant Clam|T2|49,Giant-Clam,Shallow,train
+Giant Clam|T2|5,Giant-Clam,Shallow,train
+Giant Clam|T2|50,Giant-Clam,Shallow,train
+Giant Clam|T2|6,Giant-Clam,Shallow,train
+Giant Clam|T2|8,Giant-Clam,Shallow,train
+Giant Clam|T2|9,Giant-Clam,Shallow,train
+Giant Clam|T3|1,Giant-Clam,Shallow,train
+Giant Clam|T3|10,Giant-Clam,Shallow,train
+Giant Clam|T3|11,Giant-Clam,Shallow,val
+Giant Clam|T3|12,Giant-Clam,Shallow,train
+Giant Clam|T3|13,Giant-Clam,Shallow,val
+Giant Clam|T3|15,Giant-Clam,Shallow,train
+Giant Clam|T3|16,Giant-Clam,Shallow,train
+Giant Clam|T3|17,Giant-Clam,Shallow,train
+Giant Clam|T3|2,Giant-Clam,Shallow,val
+Giant Clam|T3|20,Giant-Clam,Shallow,train
+Giant Clam|T3|21,Giant-Clam,Shallow,train
+Giant Clam|T3|22,Giant-Clam,Shallow,train
+Giant Clam|T3|23,Giant-Clam,Shallow,val
+Giant Clam|T3|24,Giant-Clam,Shallow,val
+Giant Clam|T3|25,Giant-Clam,Shallow,train
+Giant Clam|T3|26,Giant-Clam,Shallow,val
+Giant Clam|T3|27,Giant-Clam,Shallow,train
+Giant Clam|T3|28,Giant-Clam,Shallow,train
+Giant Clam|T3|29,Giant-Clam,Shallow,train
+Giant Clam|T3|30,Giant-Clam,Shallow,train
+Giant Clam|T3|32,Giant-Clam,Shallow,train
+Giant Clam|T3|33,Giant-Clam,Shallow,train
+Giant Clam|T3|34,Giant-Clam,Shallow,train
+Giant Clam|T3|35,Giant-Clam,Shallow,train
+Giant Clam|T3|36,Giant-Clam,Shallow,train
+Giant Clam|T3|37,Giant-Clam,Shallow,train
+Giant Clam|T3|38,Giant-Clam,Shallow,val
+Giant Clam|T3|39,Giant-Clam,Shallow,train
+Giant Clam|T3|4,Giant-Clam,Shallow,val
+Giant Clam|T3|41,Giant-Clam,Shallow,train
+Giant Clam|T3|42,Giant-Clam,Shallow,val
+Giant Clam|T3|43,Giant-Clam,Shallow,train
+Giant Clam|T3|44,Giant-Clam,Shallow,train
+Giant Clam|T3|45,Giant-Clam,Shallow,train
+Giant Clam|T3|47,Giant-Clam,Shallow,train
+Giant Clam|T3|48,Giant-Clam,Shallow,train
+Giant Clam|T3|49,Giant-Clam,Shallow,train
+Giant Clam|T3|5,Giant-Clam,Shallow,train
+Giant Clam|T3|50,Giant-Clam,Shallow,train
+Giant Clam|T3|6,Giant-Clam,Shallow,train
+Giant Clam|T3|7,Giant-Clam,Shallow,val
+Giant Clam|T3|9,Giant-Clam,Shallow,val
+Harka Piloto D|T1|1,Harka-Piloto,Deep,train
+Harka Piloto D|T1|10,Harka-Piloto,Deep,train
+Harka Piloto D|T1|11,Harka-Piloto,Deep,train
+Harka Piloto D|T1|12,Harka-Piloto,Deep,train
+Harka Piloto D|T1|13,Harka-Piloto,Deep,train
+Harka Piloto D|T1|15,Harka-Piloto,Deep,train
+Harka Piloto D|T1|16,Harka-Piloto,Deep,train
+Harka Piloto D|T1|17,Harka-Piloto,Deep,train
+Harka Piloto D|T1|19,Harka-Piloto,Deep,train
+Harka Piloto D|T1|2,Harka-Piloto,Deep,train
+Harka Piloto D|T1|20,Harka-Piloto,Deep,val
+Harka Piloto D|T1|21,Harka-Piloto,Deep,val
+Harka Piloto D|T1|22,Harka-Piloto,Deep,train
+Harka Piloto D|T1|23,Harka-Piloto,Deep,train
+Harka Piloto D|T1|24,Harka-Piloto,Deep,train
+Harka Piloto D|T1|25,Harka-Piloto,Deep,train
+Harka Piloto D|T1|26,Harka-Piloto,Deep,val
+Harka Piloto D|T1|27,Harka-Piloto,Deep,train
+Harka Piloto D|T1|28,Harka-Piloto,Deep,train
+Harka Piloto D|T1|29,Harka-Piloto,Deep,train
+Harka Piloto D|T1|3,Harka-Piloto,Deep,train
+Harka Piloto D|T1|30,Harka-Piloto,Deep,train
+Harka Piloto D|T1|32,Harka-Piloto,Deep,train
+Harka Piloto D|T1|33,Harka-Piloto,Deep,train
+Harka Piloto D|T1|34,Harka-Piloto,Deep,train
+Harka Piloto D|T1|35,Harka-Piloto,Deep,train
+Harka Piloto D|T1|36,Harka-Piloto,Deep,train
+Harka Piloto D|T1|37,Harka-Piloto,Deep,train
+Harka Piloto D|T1|38,Harka-Piloto,Deep,train
+Harka Piloto D|T1|39,Harka-Piloto,Deep,train
+Harka Piloto D|T1|4,Harka-Piloto,Deep,train
+Harka Piloto D|T1|41,Harka-Piloto,Deep,val
+Harka Piloto D|T1|42,Harka-Piloto,Deep,val
+Harka Piloto D|T1|43,Harka-Piloto,Deep,train
+Harka Piloto D|T1|44,Harka-Piloto,Deep,train
+Harka Piloto D|T1|45,Harka-Piloto,Deep,train
+Harka Piloto D|T1|47,Harka-Piloto,Deep,train
+Harka Piloto D|T1|48,Harka-Piloto,Deep,val
+Harka Piloto D|T1|49,Harka-Piloto,Deep,val
+Harka Piloto D|T1|5,Harka-Piloto,Deep,val
+Harka Piloto D|T1|50,Harka-Piloto,Deep,val
+Harka Piloto D|T1|6,Harka-Piloto,Deep,val
+Harka Piloto D|T1|7,Harka-Piloto,Deep,train
+Harka Piloto D|T1|8,Harka-Piloto,Deep,train
+Harka Piloto D|T1|9,Harka-Piloto,Deep,train
+Harka Piloto D|T2|1,Harka-Piloto,Deep,train
+Harka Piloto D|T2|10,Harka-Piloto,Deep,train
+Harka Piloto D|T2|11,Harka-Piloto,Deep,train
+Harka Piloto D|T2|12,Harka-Piloto,Deep,train
+Harka Piloto D|T2|13,Harka-Piloto,Deep,train
+Harka Piloto D|T2|15,Harka-Piloto,Deep,train
+Harka Piloto D|T2|16,Harka-Piloto,Deep,val
+Harka Piloto D|T2|17,Harka-Piloto,Deep,train
+Harka Piloto D|T2|19,Harka-Piloto,Deep,train
+Harka Piloto D|T2|2,Harka-Piloto,Deep,train
+Harka Piloto D|T2|20,Harka-Piloto,Deep,val
+Harka Piloto D|T2|21,Harka-Piloto,Deep,train
+Harka Piloto D|T2|22,Harka-Piloto,Deep,train
+Harka Piloto D|T2|23,Harka-Piloto,Deep,val
+Harka Piloto D|T2|24,Harka-Piloto,Deep,val
+Harka Piloto D|T2|25,Harka-Piloto,Deep,train
+Harka Piloto D|T2|26,Harka-Piloto,Deep,train
+Harka Piloto D|T2|27,Harka-Piloto,Deep,train
+Harka Piloto D|T2|28,Harka-Piloto,Deep,train
+Harka Piloto D|T2|29,Harka-Piloto,Deep,train
+Harka Piloto D|T2|3,Harka-Piloto,Deep,train
+Harka Piloto D|T2|30,Harka-Piloto,Deep,train
+Harka Piloto D|T2|32,Harka-Piloto,Deep,train
+Harka Piloto D|T2|33,Harka-Piloto,Deep,val
+Harka Piloto D|T2|34,Harka-Piloto,Deep,train
+Harka Piloto D|T2|35,Harka-Piloto,Deep,train
+Harka Piloto D|T2|36,Harka-Piloto,Deep,train
+Harka Piloto D|T2|37,Harka-Piloto,Deep,train
+Harka Piloto D|T2|38,Harka-Piloto,Deep,train
+Harka Piloto D|T2|39,Harka-Piloto,Deep,train
+Harka Piloto D|T2|4,Harka-Piloto,Deep,train
+Harka Piloto D|T2|41,Harka-Piloto,Deep,val
+Harka Piloto D|T2|42,Harka-Piloto,Deep,train
+Harka Piloto D|T2|43,Harka-Piloto,Deep,train
+Harka Piloto D|T2|44,Harka-Piloto,Deep,train
+Harka Piloto D|T2|45,Harka-Piloto,Deep,train
+Harka Piloto D|T2|47,Harka-Piloto,Deep,train
+Harka Piloto D|T2|48,Harka-Piloto,Deep,train
+Harka Piloto D|T2|49,Harka-Piloto,Deep,train
+Harka Piloto D|T2|5,Harka-Piloto,Deep,train
+Harka Piloto D|T2|50,Harka-Piloto,Deep,val
+Harka Piloto D|T2|6,Harka-Piloto,Deep,val
+Harka Piloto D|T2|8,Harka-Piloto,Deep,train
+Harka Piloto D|T2|9,Harka-Piloto,Deep,train
+Harka Piloto D|T3|1,Harka-Piloto,Deep,train
+Harka Piloto D|T3|10,Harka-Piloto,Deep,train
+Harka Piloto D|T3|11,Harka-Piloto,Deep,train
+Harka Piloto D|T3|12,Harka-Piloto,Deep,train
+Harka Piloto D|T3|13,Harka-Piloto,Deep,train
+Harka Piloto D|T3|15,Harka-Piloto,Deep,val
+Harka Piloto D|T3|16,Harka-Piloto,Deep,train
+Harka Piloto D|T3|17,Harka-Piloto,Deep,train
+Harka Piloto D|T3|19,Harka-Piloto,Deep,train
+Harka Piloto D|T3|2,Harka-Piloto,Deep,train
+Harka Piloto D|T3|20,Harka-Piloto,Deep,train
+Harka Piloto D|T3|21,Harka-Piloto,Deep,val
+Harka Piloto D|T3|22,Harka-Piloto,Deep,train
+Harka Piloto D|T3|23,Harka-Piloto,Deep,val
+Harka Piloto D|T3|24,Harka-Piloto,Deep,train
+Harka Piloto D|T3|25,Harka-Piloto,Deep,train
+Harka Piloto D|T3|26,Harka-Piloto,Deep,train
+Harka Piloto D|T3|27,Harka-Piloto,Deep,train
+Harka Piloto D|T3|28,Harka-Piloto,Deep,train
+Harka Piloto D|T3|29,Harka-Piloto,Deep,val
+Harka Piloto D|T3|3,Harka-Piloto,Deep,train
+Harka Piloto D|T3|30,Harka-Piloto,Deep,train
+Harka Piloto D|T3|32,Harka-Piloto,Deep,train
+Harka Piloto D|T3|34,Harka-Piloto,Deep,train
+Harka Piloto D|T3|35,Harka-Piloto,Deep,train
+Harka Piloto D|T3|36,Harka-Piloto,Deep,val
+Harka Piloto D|T3|37,Harka-Piloto,Deep,train
+Harka Piloto D|T3|38,Harka-Piloto,Deep,train
+Harka Piloto D|T3|39,Harka-Piloto,Deep,train
+Harka Piloto D|T3|4,Harka-Piloto,Deep,train
+Harka Piloto D|T3|41,Harka-Piloto,Deep,val
+Harka Piloto D|T3|42,Harka-Piloto,Deep,train
+Harka Piloto D|T3|43,Harka-Piloto,Deep,train
+Harka Piloto D|T3|44,Harka-Piloto,Deep,train
+Harka Piloto D|T3|45,Harka-Piloto,Deep,train
+Harka Piloto D|T3|47,Harka-Piloto,Deep,train
+Harka Piloto D|T3|48,Harka-Piloto,Deep,val
+Harka Piloto D|T3|49,Harka-Piloto,Deep,val
+Harka Piloto D|T3|5,Harka-Piloto,Deep,train
+Harka Piloto D|T3|50,Harka-Piloto,Deep,train
+Harka Piloto D|T3|6,Harka-Piloto,Deep,train
+Harka Piloto D|T3|7,Harka-Piloto,Deep,train
+Harka Piloto D|T3|8,Harka-Piloto,Deep,train
+Harka Piloto D|T3|9,Harka-Piloto,Deep,val
+Harka Piloto S|T1|1,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|10,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|12,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|13,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|15,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|16,Harka-Piloto,Shallow,val
+Harka Piloto S|T1|17,Harka-Piloto,Shallow,val
+Harka Piloto S|T1|19,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|2,Harka-Piloto,Shallow,val
+Harka Piloto S|T1|21,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|22,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|23,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|24,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|25,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|26,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|27,Harka-Piloto,Shallow,val
+Harka Piloto S|T1|28,Harka-Piloto,Shallow,val
+Harka Piloto S|T1|29,Harka-Piloto,Shallow,val
+Harka Piloto S|T1|3,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|30,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|32,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|34,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|35,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|36,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|39,Harka-Piloto,Shallow,val
+Harka Piloto S|T1|4,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|41,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|42,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|43,Harka-Piloto,Shallow,val
+Harka Piloto S|T1|44,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|45,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|47,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|48,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|49,Harka-Piloto,Shallow,val
+Harka Piloto S|T1|50,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|6,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|7,Harka-Piloto,Shallow,val
+Harka Piloto S|T1|8,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|9,Harka-Piloto,Shallow,val
+Harka Piloto S|T2|1,Harka-Piloto,Shallow,val
+Harka Piloto S|T2|10,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|11,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|13,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|15,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|16,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|17,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|19,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|2,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|21,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|22,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|23,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|24,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|25,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|26,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|27,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|28,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|29,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|3,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|30,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|32,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|33,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|34,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|35,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|36,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|37,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|39,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|4,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|41,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|42,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|43,Harka-Piloto,Shallow,val
+Harka Piloto S|T2|44,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|45,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|47,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|48,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|49,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|5,Harka-Piloto,Shallow,val
+Harka Piloto S|T2|50,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|6,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|7,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|8,Harka-Piloto,Shallow,val
+Harka Piloto S|T2|9,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|1,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|10,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|11,Harka-Piloto,Shallow,val
+Harka Piloto S|T3|12,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|13,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|15,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|16,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|17,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|19,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|2,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|20,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|21,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|22,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|23,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|24,Harka-Piloto,Shallow,val
+Harka Piloto S|T3|25,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|26,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|27,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|28,Harka-Piloto,Shallow,val
+Harka Piloto S|T3|29,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|3,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|30,Harka-Piloto,Shallow,val
+Harka Piloto S|T3|32,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|33,Harka-Piloto,Shallow,val
+Harka Piloto S|T3|35,Harka-Piloto,Shallow,val
+Harka Piloto S|T3|36,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|37,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|38,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|39,Harka-Piloto,Shallow,val
+Harka Piloto S|T3|4,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|41,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|42,Harka-Piloto,Shallow,val
+Harka Piloto S|T3|43,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|44,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|45,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|47,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|48,Harka-Piloto,Shallow,val
+Harka Piloto S|T3|49,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|5,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|50,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|6,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|7,Harka-Piloto,Shallow,val
+Harka Piloto S|T3|8,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|9,Harka-Piloto,Shallow,train
+Sapangan|T1|1,Sapangan,Deep,train
+Sapangan|T1|10,Sapangan,Deep,train
+Sapangan|T1|11,Sapangan,Deep,train
+Sapangan|T1|12,Sapangan,Deep,train
+Sapangan|T1|13,Sapangan,Deep,val
+Sapangan|T1|15,Sapangan,Deep,train
+Sapangan|T1|16,Sapangan,Deep,train
+Sapangan|T1|17,Sapangan,Deep,train
+Sapangan|T1|19,Sapangan,Deep,train
+Sapangan|T1|2,Sapangan,Deep,train
+Sapangan|T1|20,Sapangan,Deep,train
+Sapangan|T1|21,Sapangan,Deep,train
+Sapangan|T1|22,Sapangan,Deep,train
+Sapangan|T1|23,Sapangan,Deep,train
+Sapangan|T1|24,Sapangan,Deep,train
+Sapangan|T1|25,Sapangan,Deep,train
+Sapangan|T1|26,Sapangan,Deep,val
+Sapangan|T1|27,Sapangan,Deep,train
+Sapangan|T1|28,Sapangan,Deep,val
+Sapangan|T1|29,Sapangan,Deep,train
+Sapangan|T1|3,Sapangan,Deep,val
+Sapangan|T1|30,Sapangan,Deep,val
+Sapangan|T1|32,Sapangan,Deep,train
+Sapangan|T1|33,Sapangan,Deep,train
+Sapangan|T1|34,Sapangan,Deep,train
+Sapangan|T1|35,Sapangan,Deep,train
+Sapangan|T1|36,Sapangan,Deep,train
+Sapangan|T1|37,Sapangan,Deep,train
+Sapangan|T1|38,Sapangan,Deep,val
+Sapangan|T1|39,Sapangan,Deep,val
+Sapangan|T1|4,Sapangan,Deep,train
+Sapangan|T1|41,Sapangan,Deep,train
+Sapangan|T1|42,Sapangan,Deep,train
+Sapangan|T1|43,Sapangan,Deep,train
+Sapangan|T1|44,Sapangan,Deep,train
+Sapangan|T1|45,Sapangan,Deep,val
+Sapangan|T1|47,Sapangan,Deep,train
+Sapangan|T1|48,Sapangan,Deep,train
+Sapangan|T1|5,Sapangan,Deep,val
+Sapangan|T1|50,Sapangan,Deep,train
+Sapangan|T1|6,Sapangan,Deep,train
+Sapangan|T1|7,Sapangan,Deep,train
+Sapangan|T1|8,Sapangan,Deep,train
+Sapangan|T1|9,Sapangan,Deep,train
+Sapangan|T2|1,Sapangan,Deep,val
+Sapangan|T2|10,Sapangan,Deep,train
+Sapangan|T2|11,Sapangan,Deep,val
+Sapangan|T2|12,Sapangan,Deep,train
+Sapangan|T2|13,Sapangan,Deep,train
+Sapangan|T2|15,Sapangan,Deep,train
+Sapangan|T2|16,Sapangan,Deep,train
+Sapangan|T2|17,Sapangan,Deep,train
+Sapangan|T2|19,Sapangan,Deep,train
+Sapangan|T2|2,Sapangan,Deep,val
+Sapangan|T2|20,Sapangan,Deep,val
+Sapangan|T2|21,Sapangan,Deep,train
+Sapangan|T2|22,Sapangan,Deep,train
+Sapangan|T2|23,Sapangan,Deep,train
+Sapangan|T2|24,Sapangan,Deep,train
+Sapangan|T2|25,Sapangan,Deep,train
+Sapangan|T2|26,Sapangan,Deep,train
+Sapangan|T2|28,Sapangan,Deep,train
+Sapangan|T2|29,Sapangan,Deep,train
+Sapangan|T2|3,Sapangan,Deep,train
+Sapangan|T2|30,Sapangan,Deep,train
+Sapangan|T2|32,Sapangan,Deep,train
+Sapangan|T2|33,Sapangan,Deep,train
+Sapangan|T2|34,Sapangan,Deep,train
+Sapangan|T2|35,Sapangan,Deep,train
+Sapangan|T2|36,Sapangan,Deep,train
+Sapangan|T2|37,Sapangan,Deep,train
+Sapangan|T2|38,Sapangan,Deep,train
+Sapangan|T2|39,Sapangan,Deep,train
+Sapangan|T2|4,Sapangan,Deep,train
+Sapangan|T2|41,Sapangan,Deep,val
+Sapangan|T2|42,Sapangan,Deep,train
+Sapangan|T2|43,Sapangan,Deep,train
+Sapangan|T2|44,Sapangan,Deep,train
+Sapangan|T2|45,Sapangan,Deep,val
+Sapangan|T2|47,Sapangan,Deep,train
+Sapangan|T2|49,Sapangan,Deep,train
+Sapangan|T2|5,Sapangan,Deep,train
+Sapangan|T2|50,Sapangan,Deep,val
+Sapangan|T2|6,Sapangan,Deep,train
+Sapangan|T2|7,Sapangan,Deep,train
+Sapangan|T2|8,Sapangan,Deep,val
+Sapangan|T2|9,Sapangan,Deep,train
+Sapangan|T3|1,Sapangan,Deep,train
+Sapangan|T3|10,Sapangan,Deep,train
+Sapangan|T3|11,Sapangan,Deep,train
+Sapangan|T3|12,Sapangan,Deep,train
+Sapangan|T3|13,Sapangan,Deep,val
+Sapangan|T3|15,Sapangan,Deep,val
+Sapangan|T3|16,Sapangan,Deep,train
+Sapangan|T3|17,Sapangan,Deep,train
+Sapangan|T3|19,Sapangan,Deep,train
+Sapangan|T3|2,Sapangan,Deep,train
+Sapangan|T3|20,Sapangan,Deep,train
+Sapangan|T3|21,Sapangan,Deep,train
+Sapangan|T3|22,Sapangan,Deep,val
+Sapangan|T3|23,Sapangan,Deep,val
+Sapangan|T3|24,Sapangan,Deep,val
+Sapangan|T3|25,Sapangan,Deep,train
+Sapangan|T3|26,Sapangan,Deep,val
+Sapangan|T3|27,Sapangan,Deep,train
+Sapangan|T3|28,Sapangan,Deep,train
+Sapangan|T3|29,Sapangan,Deep,train
+Sapangan|T3|3,Sapangan,Deep,train
+Sapangan|T3|30,Sapangan,Deep,val
+Sapangan|T3|32,Sapangan,Deep,train
+Sapangan|T3|34,Sapangan,Deep,train
+Sapangan|T3|36,Sapangan,Deep,train
+Sapangan|T3|37,Sapangan,Deep,train
+Sapangan|T3|38,Sapangan,Deep,train
+Sapangan|T3|39,Sapangan,Deep,train
+Sapangan|T3|4,Sapangan,Deep,train
+Sapangan|T3|41,Sapangan,Deep,train
+Sapangan|T3|42,Sapangan,Deep,train
+Sapangan|T3|43,Sapangan,Deep,train
+Sapangan|T3|44,Sapangan,Deep,train
+Sapangan|T3|45,Sapangan,Deep,train
+Sapangan|T3|48,Sapangan,Deep,train
+Sapangan|T3|49,Sapangan,Deep,val
+Sapangan|T3|5,Sapangan,Deep,train
+Sapangan|T3|6,Sapangan,Deep,train
+Sapangan|T3|8,Sapangan,Deep,train
+Sapangan|T3|9,Sapangan,Deep,train
+Coral Garden D|T1|31,Coral-Garden,Deep,val
+Coral Garden D|T1|33,Coral-Garden,Deep,train
+Coral Garden D|T1|36,Coral-Garden,Deep,train
+Coral Garden D|T1|40,Coral-Garden,Deep,train
+Coral Garden D|T1|42,Coral-Garden,Deep,train
+Coral Garden D|T1|46,Coral-Garden,Deep,train
+Coral Garden D|T1|47,Coral-Garden,Deep,train
+Coral Garden D|T1|7,Coral-Garden,Deep,train
+Coral Garden D|T1|8,Coral-Garden,Deep,train
+Coral Garden D|T2|14,Coral-Garden,Deep,train
+Coral Garden D|T2|27,Coral-Garden,Deep,train
+Coral Garden D|T2|28,Coral-Garden,Deep,train
+Coral Garden D|T2|29,Coral-Garden,Deep,val
+Coral Garden D|T2|31,Coral-Garden,Deep,train
+Coral Garden D|T2|40,Coral-Garden,Deep,val
+Coral Garden D|T2|41,Coral-Garden,Deep,train
+Coral Garden D|T2|44,Coral-Garden,Deep,train
+Coral Garden D|T2|46,Coral-Garden,Deep,val
+Coral Garden D|T2|7,Coral-Garden,Deep,train
+Coral Garden D|T3|14,Coral-Garden,Deep,train
+Coral Garden D|T3|19,Coral-Garden,Deep,train
+Coral Garden D|T3|20,Coral-Garden,Deep,train
+Coral Garden D|T3|33,Coral-Garden,Deep,val
+Coral Garden D|T3|40,Coral-Garden,Deep,train
+Coral Garden D|T3|7,Coral-Garden,Deep,train
+Coral Garden D|T3|8,Coral-Garden,Deep,train
+Coral Garden S|T1|14,Coral-Garden,Shallow,val
+Coral Garden S|T1|18,Coral-Garden,Shallow,val
+Coral Garden S|T1|19,Coral-Garden,Shallow,train
+Coral Garden S|T1|26,Coral-Garden,Shallow,train
+Coral Garden S|T1|31,Coral-Garden,Shallow,train
+Coral Garden S|T1|40,Coral-Garden,Shallow,train
+Coral Garden S|T1|7,Coral-Garden,Shallow,train
+Coral Garden S|T1|8,Coral-Garden,Shallow,train
+Coral Garden S|T2|14,Coral-Garden,Shallow,train
+Coral Garden S|T2|18,Coral-Garden,Shallow,train
+Coral Garden S|T2|24,Coral-Garden,Shallow,train
+Coral Garden S|T2|31,Coral-Garden,Shallow,train
+Coral Garden S|T2|33,Coral-Garden,Shallow,val
+Coral Garden S|T2|40,Coral-Garden,Shallow,val
+Coral Garden S|T2|46,Coral-Garden,Shallow,train
+Coral Garden S|T3|14,Coral-Garden,Shallow,train
+Coral Garden S|T3|18,Coral-Garden,Shallow,train
+Coral Garden S|T3|19,Coral-Garden,Shallow,train
+Coral Garden S|T3|20,Coral-Garden,Shallow,train
+Coral Garden S|T3|26,Coral-Garden,Shallow,val
+Coral Garden S|T3|31,Coral-Garden,Shallow,train
+Coral Garden S|T3|33,Coral-Garden,Shallow,train
+Coral Garden S|T3|40,Coral-Garden,Shallow,train
+Coral Garden S|T3|7,Coral-Garden,Shallow,train
+Coral Garden S|T3|8,Coral-Garden,Shallow,train
+Giant Clam|T1|14,Giant-Clam,Shallow,train
+Giant Clam|T1|30,Giant-Clam,Shallow,train
+Giant Clam|T1|31,Giant-Clam,Shallow,train
+Giant Clam|T1|39,Giant-Clam,Shallow,train
+Giant Clam|T1|40,Giant-Clam,Shallow,train
+Giant Clam|T1|46,Giant-Clam,Shallow,train
+Giant Clam|T1|50,Giant-Clam,Shallow,train
+Giant Clam|T2|14,Giant-Clam,Shallow,train
+Giant Clam|T2|18,Giant-Clam,Shallow,train
+Giant Clam|T2|31,Giant-Clam,Shallow,val
+Giant Clam|T2|33,Giant-Clam,Shallow,train
+Giant Clam|T2|4,Giant-Clam,Shallow,train
+Giant Clam|T2|40,Giant-Clam,Shallow,train
+Giant Clam|T2|46,Giant-Clam,Shallow,train
+Giant Clam|T2|7,Giant-Clam,Shallow,train
+Giant Clam|T3|14,Giant-Clam,Shallow,train
+Giant Clam|T3|18,Giant-Clam,Shallow,val
+Giant Clam|T3|19,Giant-Clam,Shallow,train
+Giant Clam|T3|31,Giant-Clam,Shallow,val
+Giant Clam|T3|40,Giant-Clam,Shallow,train
+Giant Clam|T3|46,Giant-Clam,Shallow,train
+Giant Clam|T3|8,Giant-Clam,Shallow,val
+Harka Piloto D|T1|14,Harka-Piloto,Deep,train
+Harka Piloto D|T1|18,Harka-Piloto,Deep,val
+Harka Piloto D|T1|31,Harka-Piloto,Deep,train
+Harka Piloto D|T1|40,Harka-Piloto,Deep,train
+Harka Piloto D|T1|46,Harka-Piloto,Deep,train
+Harka Piloto D|T2|18,Harka-Piloto,Deep,val
+Harka Piloto D|T2|31,Harka-Piloto,Deep,train
+Harka Piloto D|T2|40,Harka-Piloto,Deep,train
+Harka Piloto D|T2|46,Harka-Piloto,Deep,train
+Harka Piloto D|T2|7,Harka-Piloto,Deep,train
+Harka Piloto D|T3|18,Harka-Piloto,Deep,train
+Harka Piloto D|T3|31,Harka-Piloto,Deep,val
+Harka Piloto D|T3|33,Harka-Piloto,Deep,train
+Harka Piloto D|T3|40,Harka-Piloto,Deep,train
+Harka Piloto D|T3|46,Harka-Piloto,Deep,train
+Harka Piloto S|T1|11,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|14,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|18,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|31,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|33,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|37,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|38,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|40,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|46,Harka-Piloto,Shallow,train
+Harka Piloto S|T1|5,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|12,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|14,Harka-Piloto,Shallow,val
+Harka Piloto S|T2|18,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|20,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|31,Harka-Piloto,Shallow,train
+Harka Piloto S|T2|38,Harka-Piloto,Shallow,val
+Harka Piloto S|T2|40,Harka-Piloto,Shallow,val
+Harka Piloto S|T2|46,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|14,Harka-Piloto,Shallow,val
+Harka Piloto S|T3|18,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|31,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|34,Harka-Piloto,Shallow,train
+Harka Piloto S|T3|40,Harka-Piloto,Shallow,val
+Harka Piloto S|T3|46,Harka-Piloto,Shallow,train
+Sapangan|T1|14,Sapangan,Deep,train
+Sapangan|T1|18,Sapangan,Deep,train
+Sapangan|T1|31,Sapangan,Deep,train
+Sapangan|T1|40,Sapangan,Deep,train
+Sapangan|T1|46,Sapangan,Deep,train
+Sapangan|T1|49,Sapangan,Deep,val
+Sapangan|T2|14,Sapangan,Deep,val
+Sapangan|T2|18,Sapangan,Deep,train
+Sapangan|T2|31,Sapangan,Deep,train
+Sapangan|T2|40,Sapangan,Deep,train
+Sapangan|T2|46,Sapangan,Deep,train
+Sapangan|T2|48,Sapangan,Deep,train
+Sapangan|T3|14,Sapangan,Deep,train
+Sapangan|T3|18,Sapangan,Deep,train
+Sapangan|T3|31,Sapangan,Deep,val
+Sapangan|T3|35,Sapangan,Deep,train
+Sapangan|T3|40,Sapangan,Deep,train
+Sapangan|T3|46,Sapangan,Deep,val
+Sapangan|T3|47,Sapangan,Deep,train
+Sapangan|T3|50,Sapangan,Deep,train
+Sapangan|T3|7,Sapangan,Deep,train

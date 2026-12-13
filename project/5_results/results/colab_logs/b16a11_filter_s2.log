@@ -1,0 +1,19 @@
+[c689221eaf] epoch 1 loss 0.6347 val balanced_acc 0.7684
+[c689221eaf] epoch 2 loss 0.5129 val balanced_acc 0.7720
+[c689221eaf] epoch 3 loss 0.4470 val balanced_acc 0.7485
+[c689221eaf] epoch 4 loss 0.3774 val balanced_acc 0.7872
+[c689221eaf] epoch 5 loss 0.3389 val balanced_acc 0.8032
+[c689221eaf] epoch 6 loss 0.2889 val balanced_acc 0.7653
+[c689221eaf] epoch 7 loss 0.3016 val balanced_acc 0.7841
+[c689221eaf] epoch 8 loss 0.2713 val balanced_acc 0.7864
+[c689221eaf] epoch 9 loss 0.2427 val balanced_acc 0.7929
+[c689221eaf] epoch 10 loss 0.2231 val balanced_acc 0.8043
+[c689221eaf] epoch 11 loss 0.2194 val balanced_acc 0.7887
+[c689221eaf] epoch 12 loss 0.1926 val balanced_acc 0.7340
+[c689221eaf] epoch 13 loss 0.1798 val balanced_acc 0.7912
+[c689221eaf] epoch 14 loss 0.1637 val balanced_acc 0.7672
+[c689221eaf] epoch 15 loss 0.1641 val balanced_acc 0.7756
+[c689221eaf] epoch 16 loss 0.1364 val balanced_acc 0.7522
+[c689221eaf] epoch 17 loss 0.1172 val balanced_acc 0.7709
+[c689221eaf] epoch 18 loss 0.1435 val balanced_acc 0.7606
+[done] c689221eaf seed 2: val balanced_acc max 0.8043 last 0.7606 (best epoch 10)

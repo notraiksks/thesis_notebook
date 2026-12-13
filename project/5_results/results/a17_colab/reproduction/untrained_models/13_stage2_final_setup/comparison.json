@@ -1,0 +1,32 @@
+[
+ {
+  "step": "13",
+  "measure": "Stage 2 final setup: filter threshold (1,267 validation patches)",
+  "original": 0.736611,
+  "new": 0.810153
+ },
+ {
+  "step": "13",
+  "measure": "Stage 2 3 seeds x 8 versions (final): macro-F1 on the 1,267 validation patches (optimistic; the new models also stopped training on them)",
+  "original": null,
+  "new": 0.7366
+ },
+ {
+  "step": "13",
+  "measure": "Stage 2 seed 0 alone (original view): macro-F1 on the 1,267 validation patches (optimistic; the new models also stopped training on them)",
+  "original": null,
+  "new": 0.7125
+ },
+ {
+  "step": "13",
+  "measure": "Stage 2 seed 1 alone (original view): macro-F1 on the 1,267 validation patches (optimistic; the new models also stopped training on them)",
+  "original": null,
+  "new": 0.7185
+ },
+ {
+  "step": "13",
+  "measure": "Stage 2 seed 2 alone (original view): macro-F1 on the 1,267 validation patches (optimistic; the new models also stopped training on them)",
+  "original": null,
+  "new": 0.7108
+ }
+]

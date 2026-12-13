@@ -1,0 +1,29 @@
+{
+  "id": "A20",
+  "date": "2026-11-08T01:09",
+  "decided_by": "Rai approves proposed 9-run configuration; include isolated Batch 9 in both versions; optimize L4 usage",
+  "written_before_results": true,
+  "data": "b19_review20261107: 7599 train /1245 val; health 6578 train/1051 val; Batch8 1268 PB/DC/DCA and Batch9 732 LC/OTHERS physically disjoint. 13 reviewed UNSURE excluded. Validation labels model-assisted, not independent blind evidence.",
+  "models": "3 shared RGB filters (seeds0/1/2) +3 RGB health +3 background-gray health. Same labels, ImageNet starts, original fp32 base recipe/batch32/img224/AdamW/lr1e-4/patience8 for every relevant pair. All nine freshly trained; same shared filters in both branches.",
+  "preprocessing": "Same SAM2.1 base box prompt and <5% fallback. Exact lossless letterbox224 RGB/gray PNG caches, before unchanged stochastic augmentation; assert train/eval input parity. Reuse only hash/provenance-checked masks, generate missing masks. No changed colours inside masks.",
+  "efficiency": "Local Colab SSD data and PNG caches, no Drive reads during epochs; up to3 separate training jobs with2 data workers and1 CPU compute thread each, sized by a single fp32 batch32 CUDA memory probe with conservative margin. No AMP, batch/image changes, or silently retried OOM. Any failed job stops launch, preserves complete runs and ends runtime.",
+  "evaluation": "D8 probabilities for all9 on the same1245 val patches; each seed plus mean-softmax3-seed ensembles. Shared filter operating thresholds follow95%-CORAL-kept rule on the updated validation key, identical across RGB/gray. Macro-F1/precision/recall/confusions, paired photo bootstrap2000 and ensemble difference.",
+  "selection": "Grayscale eligible for Rai adoption only if unrounded ensemble cascade macro-F1 > RGB +0.02. Model-assisted validation exploratory; this rule does not establish independent generalization. G7 remains separate; no test set use.",
+  "resume": "Pin output identity to exact bundle/protocol/runtime. Verify checkpoints by hash; skip completed jobs only. An interrupted unfinished model restarts from its seed, not epoch-level resume. Persist finished weights/history/predictions and manifest, end runtime after success/failure.",
+  "budget": "Serial baseline estimate1.9-2.3 L4h; calibrated from prior health pair1128.3s at4956 vs6578 train, filters1719s at6867 vs7599, plus masks/inference/IO. Concurrent3 may shorten wall time; actual savings unverified until Colab.",
+  "labels_sha256": "646174cba3c900983caf4e54532915deefe72b7bd9c2cc50993d963970c8ed67",
+  "counts": {
+    "train": 7599,
+    "val": 1245,
+    "batch8": 1268,
+    "batch9": 732,
+    "reused_masks": 6844,
+    "new_masks": 2000
+  },
+  "trainer_sha256": "86fe69efbdb632bc15886896ef21b1b346390851e9ab2a28d8c495ef97a78c2d",
+  "cross_stage_overlap": {
+    "validation_patches": 46,
+    "photos": 10,
+    "note": "Existing detector A8 test photos also have Stage2 validation roles. No training overlap with any registered test photo; no frozen Stage2 test photo anywhere. Preserve approved historical split; this is not independent end-to-end test evidence."
+  }
+}

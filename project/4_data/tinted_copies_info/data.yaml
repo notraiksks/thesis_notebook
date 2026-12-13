@@ -1,0 +1,8 @@
+train:
+  - ../detector/images/train
+  - images/train
+val: ../detector/images/val
+test: ../detector/images/test
+nc: 1
+names:
+  0: coral

@@ -1,0 +1,37 @@
+{
+ "entry": "EX-0023",
+ "made_at": "2026-11-03T23:23:32",
+ "test_label": "re-used test, not held-out",
+ "config_sha256": "d7fce7d25438b837026a4597f63b037760c0d4b3b93b84ad2c22994166dd631e",
+ "raw_vs_saved": {
+  "boxes_max_abs": 0.0,
+  "conf_max_abs": 0.0,
+  "count_mismatch": 0,
+  "photos": 60
+ },
+ "threshold_recomputed": 0.51432,
+ "threshold_config": 0.51432,
+ "val30_loo_RPF1": [
+  0.7383,
+  0.6676,
+  0.7011
+ ],
+ "test_RPF1": [
+  0.7388,
+  0.6839,
+  0.7103
+ ],
+ "expected": {
+  "val30_loo": [
+   0.7383,
+   0.6676
+  ],
+  "test": [
+   0.7388,
+   0.6839
+  ],
+  "threshold": 0.5143
+ },
+ "reproduced": true,
+ "minutes": 7.9
+}

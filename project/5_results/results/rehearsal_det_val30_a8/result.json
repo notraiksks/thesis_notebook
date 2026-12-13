@@ -1,0 +1,699 @@
+{
+ "mode": "rehearsal",
+ "split": "det_val",
+ "finished_at": "2026-11-02T10:57:42",
+ "final_detector": "final_detector_a8.proposed.json",
+ "config_hash": "0fe2474ebc",
+ "n_images": {
+  "all": 30,
+  "Detector-Boxing det_val": 10,
+  "For_Boxing val": 20
+ },
+ "n_gt_weighted": 661.0,
+ "E3x": {
+  "per_seed": [
+   {
+    "run_id": "d4741280c7",
+    "threshold": 0.3948,
+    "all": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.3948,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6657,
+     "precision": 0.6313,
+     "f1": 0.648,
+     "ap50": 0.6735,
+     "n_images": 30,
+     "n_gt": 661.0,
+     "ci95": {
+      "recall": [
+       0.6069,
+       0.7138
+      ],
+      "precision": [
+       0.5552,
+       0.6946
+      ],
+      "f1": [
+       0.5848,
+       0.6954
+      ]
+     }
+    },
+    "Detector-Boxing det_val": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.3948,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6848,
+     "precision": 0.586,
+     "f1": 0.6316,
+     "ap50": 0.6496,
+     "n_images": 10,
+     "n_gt": 184.0,
+     "ci95": {
+      "recall": [
+       0.5478,
+       0.802
+      ],
+      "precision": [
+       0.4444,
+       0.7093
+      ],
+      "f1": [
+       0.4983,
+       0.7409
+      ]
+     }
+    },
+    "For_Boxing val": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.3948,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6583,
+     "precision": 0.6515,
+     "f1": 0.6548,
+     "ap50": 0.6855,
+     "n_images": 20,
+     "n_gt": 477.0,
+     "ci95": {
+      "recall": [
+       0.5953,
+       0.705
+      ],
+      "precision": [
+       0.5649,
+       0.7183
+      ],
+      "f1": [
+       0.5882,
+       0.7027
+      ]
+     }
+    }
+   },
+   {
+    "run_id": "1c09c8c53f",
+    "threshold": 0.39825,
+    "all": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.39825,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6399,
+     "precision": 0.7109,
+     "f1": 0.6736,
+     "ap50": 0.6929,
+     "n_images": 30,
+     "n_gt": 661.0,
+     "ci95": {
+      "recall": [
+       0.5871,
+       0.6825
+      ],
+      "precision": [
+       0.6376,
+       0.7685
+      ],
+      "f1": [
+       0.6181,
+       0.7145
+      ]
+     }
+    },
+    "Detector-Boxing det_val": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.39825,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6576,
+     "precision": 0.6541,
+     "f1": 0.6558,
+     "ap50": 0.6603,
+     "n_images": 10,
+     "n_gt": 184.0,
+     "ci95": {
+      "recall": [
+       0.5372,
+       0.7467
+      ],
+      "precision": [
+       0.5196,
+       0.7759
+      ],
+      "f1": [
+       0.5344,
+       0.7528
+      ]
+     }
+    },
+    "For_Boxing val": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.39825,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6331,
+     "precision": 0.7366,
+     "f1": 0.6809,
+     "ap50": 0.7104,
+     "n_images": 20,
+     "n_gt": 477.0,
+     "ci95": {
+      "recall": [
+       0.5746,
+       0.6802
+      ],
+      "precision": [
+       0.654,
+       0.7913
+      ],
+      "f1": [
+       0.6227,
+       0.7212
+      ]
+     }
+    }
+   },
+   {
+    "run_id": "8e2a325430",
+    "threshold": 0.4805,
+    "all": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.4805,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6369,
+     "precision": 0.6725,
+     "f1": 0.6542,
+     "ap50": 0.6662,
+     "n_images": 30,
+     "n_gt": 661.0,
+     "ci95": {
+      "recall": [
+       0.582,
+       0.6863
+      ],
+      "precision": [
+       0.6097,
+       0.7274
+      ],
+      "f1": [
+       0.6018,
+       0.6959
+      ]
+     }
+    },
+    "Detector-Boxing det_val": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.4805,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6685,
+     "precision": 0.6089,
+     "f1": 0.6373,
+     "ap50": 0.6498,
+     "n_images": 10,
+     "n_gt": 184.0,
+     "ci95": {
+      "recall": [
+       0.549,
+       0.7673
+      ],
+      "precision": [
+       0.4818,
+       0.6982
+      ],
+      "f1": [
+       0.5274,
+       0.7243
+      ]
+     }
+    },
+    "For_Boxing val": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.4805,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6247,
+     "precision": 0.7028,
+     "f1": 0.6615,
+     "ap50": 0.6791,
+     "n_images": 20,
+     "n_gt": 477.0,
+     "ci95": {
+      "recall": [
+       0.5674,
+       0.67
+      ],
+      "precision": [
+       0.6276,
+       0.7591
+      ],
+      "f1": [
+       0.6058,
+       0.7027
+      ]
+     }
+    }
+   }
+  ],
+  "mean": {
+   "all": {
+    "recall": {
+     "mean": 0.6475,
+     "ci95": [
+      0.5977,
+      0.6877
+     ]
+    },
+    "precision": {
+     "mean": 0.6716,
+     "ci95": [
+      0.6051,
+      0.7251
+     ]
+    },
+    "f1": {
+     "mean": 0.6586,
+     "ci95": [
+      0.6061,
+      0.6986
+     ]
+    },
+    "n_images": 30,
+    "n_seeds": 3,
+    "resamples": 2000,
+    "ap50_mean": 0.6775
+   },
+   "Detector-Boxing det_val": {
+    "recall": {
+     "mean": 0.6703,
+     "ci95": [
+      0.5468,
+      0.7636
+     ]
+    },
+    "precision": {
+     "mean": 0.6163,
+     "ci95": [
+      0.487,
+      0.7199
+     ]
+    },
+    "f1": {
+     "mean": 0.6416,
+     "ci95": [
+      0.5236,
+      0.7354
+     ]
+    },
+    "n_images": 10,
+    "n_seeds": 3,
+    "resamples": 2000,
+    "ap50_mean": 0.6532
+   },
+   "For_Boxing val": {
+    "recall": {
+     "mean": 0.6387,
+     "ci95": [
+      0.5868,
+      0.6751
+     ]
+    },
+    "precision": {
+     "mean": 0.697,
+     "ci95": [
+      0.6224,
+      0.7485
+     ]
+    },
+    "f1": {
+     "mean": 0.6658,
+     "ci95": [
+      0.6135,
+      0.7048
+     ]
+    },
+    "n_images": 20,
+    "n_seeds": 3,
+    "resamples": 2000,
+    "ap50_mean": 0.6917
+   }
+  }
+ },
+ "D3x": {
+  "per_seed": [
+   {
+    "run_id": "1a74128a7c",
+    "threshold": 0.44701,
+    "all": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.44701,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6944,
+     "precision": 0.7512,
+     "f1": 0.7217,
+     "ap50": 0.7259,
+     "n_images": 30,
+     "n_gt": 661.0,
+     "ci95": {
+      "recall": [
+       0.652,
+       0.7273
+      ],
+      "precision": [
+       0.6841,
+       0.8138
+      ],
+      "f1": [
+       0.6737,
+       0.7608
+      ]
+     }
+    },
+    "Detector-Boxing det_val": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.44701,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6576,
+     "precision": 0.6505,
+     "f1": 0.6541,
+     "ap50": 0.6501,
+     "n_images": 10,
+     "n_gt": 184.0,
+     "ci95": {
+      "recall": [
+       0.5652,
+       0.7317
+      ],
+      "precision": [
+       0.5573,
+       0.751
+      ],
+      "f1": [
+       0.5811,
+       0.7251
+      ]
+     }
+    },
+    "For_Boxing val": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.44701,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.7086,
+     "precision": 0.7953,
+     "f1": 0.7494,
+     "ap50": 0.7595,
+     "n_images": 20,
+     "n_gt": 477.0,
+     "ci95": {
+      "recall": [
+       0.665,
+       0.7393
+      ],
+      "precision": [
+       0.7186,
+       0.8501
+      ],
+      "f1": [
+       0.6983,
+       0.7848
+      ]
+     }
+    }
+   },
+   {
+    "run_id": "e835929ef5",
+    "threshold": 0.41334,
+    "all": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.41334,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.652,
+     "precision": 0.6442,
+     "f1": 0.6481,
+     "ap50": 0.6656,
+     "n_images": 30,
+     "n_gt": 661.0,
+     "ci95": {
+      "recall": [
+       0.5996,
+       0.6946
+      ],
+      "precision": [
+       0.584,
+       0.6996
+      ],
+      "f1": [
+       0.5975,
+       0.6886
+      ]
+     }
+    },
+    "Detector-Boxing det_val": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.41334,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6467,
+     "precision": 0.5833,
+     "f1": 0.6134,
+     "ap50": 0.5968,
+     "n_images": 10,
+     "n_gt": 184.0,
+     "ci95": {
+      "recall": [
+       0.5338,
+       0.7353
+      ],
+      "precision": [
+       0.4878,
+       0.6542
+      ],
+      "f1": [
+       0.5224,
+       0.6798
+      ]
+     }
+    },
+    "For_Boxing val": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.41334,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6541,
+     "precision": 0.671,
+     "f1": 0.6624,
+     "ap50": 0.7003,
+     "n_images": 20,
+     "n_gt": 477.0,
+     "ci95": {
+      "recall": [
+       0.5971,
+       0.6995
+      ],
+      "precision": [
+       0.5981,
+       0.7298
+      ],
+      "f1": [
+       0.6069,
+       0.7041
+      ]
+     }
+    }
+   },
+   {
+    "run_id": "d2bd330e83",
+    "threshold": 0.3452,
+    "all": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.3452,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.643,
+     "precision": 0.6641,
+     "f1": 0.6533,
+     "ap50": 0.6785,
+     "n_images": 30,
+     "n_gt": 661.0,
+     "ci95": {
+      "recall": [
+       0.5858,
+       0.6908
+      ],
+      "precision": [
+       0.6076,
+       0.7141
+      ],
+      "f1": [
+       0.6019,
+       0.6944
+      ]
+     }
+    },
+    "Detector-Boxing det_val": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.3452,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6793,
+     "precision": 0.6477,
+     "f1": 0.6631,
+     "ap50": 0.705,
+     "n_images": 10,
+     "n_gt": 184.0,
+     "ci95": {
+      "recall": [
+       0.5413,
+       0.776
+      ],
+      "precision": [
+       0.5472,
+       0.7236
+      ],
+      "f1": [
+       0.5597,
+       0.7332
+      ]
+     }
+    },
+    "For_Boxing val": {
+     "split": "det_val",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.3452,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6289,
+     "precision": 0.6711,
+     "f1": 0.6494,
+     "ap50": 0.6701,
+     "n_images": 20,
+     "n_gt": 477.0,
+     "ci95": {
+      "recall": [
+       0.5682,
+       0.6753
+      ],
+      "precision": [
+       0.5991,
+       0.7337
+      ],
+      "f1": [
+       0.5879,
+       0.6977
+      ]
+     }
+    }
+   }
+  ],
+  "mean": {
+   "all": {
+    "recall": {
+     "mean": 0.6631,
+     "ci95": [
+      0.6157,
+      0.6999
+     ]
+    },
+    "precision": {
+     "mean": 0.6865,
+     "ci95": [
+      0.6325,
+      0.7382
+     ]
+    },
+    "f1": {
+     "mean": 0.6744,
+     "ci95": [
+      0.6283,
+      0.711
+     ]
+    },
+    "n_images": 30,
+    "n_seeds": 3,
+    "resamples": 2000,
+    "ap50_mean": 0.69
+   },
+   "Detector-Boxing det_val": {
+    "recall": {
+     "mean": 0.6612,
+     "ci95": [
+      0.552,
+      0.7399
+     ]
+    },
+    "precision": {
+     "mean": 0.6272,
+     "ci95": [
+      0.5439,
+      0.6995
+     ]
+    },
+    "f1": {
+     "mean": 0.6435,
+     "ci95": [
+      0.5628,
+      0.707
+     ]
+    },
+    "n_images": 10,
+    "n_seeds": 3,
+    "resamples": 2000,
+    "ap50_mean": 0.6506
+   },
+   "For_Boxing val": {
+    "recall": {
+     "mean": 0.6639,
+     "ci95": [
+      0.6172,
+      0.6999
+     ]
+    },
+    "precision": {
+     "mean": 0.7125,
+     "ci95": [
+      0.6452,
+      0.7641
+     ]
+    },
+    "f1": {
+     "mean": 0.6871,
+     "ci95": [
+      0.6378,
+      0.7254
+     ]
+    },
+    "n_images": 20,
+    "n_seeds": 3,
+    "resamples": 2000,
+    "ap50_mean": 0.71
+   }
+  }
+ },
+ "success_target_recall": 0.6,
+ "target_met": true
+}

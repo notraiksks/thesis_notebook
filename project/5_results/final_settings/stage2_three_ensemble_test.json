@@ -1,0 +1,213 @@
+{
+  "status": "PROPOSED fixed comparison; execution requires exact G1 phrase for this file hash",
+  "scope": "Allthree Stage2 classifiers on identical stored PartA reference crops and PartB detector crops; no detector inference",
+  "test_reuse": "Exploratory comparison on spent test set. Ranking on this set is not unbiased final model selection.",
+  "models": {
+    "S100_filter_s0": {
+      "source": "D:\\Documents\\Pipeline-V2-Explore3\\reproduction\\untrained_models\\12_stage2_training\\runs\\stage2\\d7150cb5db\\best.pt",
+      "sha256": "9e9a0bb877e87ac97ddee0e9f3773806b4b8f82a9d63ca3eb4f858e8ef33c5ba",
+      "run_id": "d7150cb5db",
+      "task": "filter",
+      "seed": 0
+    },
+    "S100_health_s0": {
+      "source": "D:\\Documents\\Pipeline-V2-Explore3\\reproduction\\untrained_models\\12_stage2_training\\runs\\stage2\\1a94a61a0c\\best.pt",
+      "sha256": "7a004f41784ee391d56539d84d5056c5d9aa1db16da59616eff9d54572fcb9f5",
+      "run_id": "1a94a61a0c",
+      "task": "health",
+      "seed": 0
+    },
+    "S100_filter_s1": {
+      "source": "D:\\Documents\\Pipeline-V2-Explore3\\reproduction\\untrained_models\\12_stage2_training\\runs\\stage2\\361cf95731\\best.pt",
+      "sha256": "df34e71b45af4e54518151ab8e3896dd39f5b4124073be38b5887b10e6b173aa",
+      "run_id": "361cf95731",
+      "task": "filter",
+      "seed": 1
+    },
+    "S100_health_s1": {
+      "source": "D:\\Documents\\Pipeline-V2-Explore3\\reproduction\\untrained_models\\12_stage2_training\\runs\\stage2\\3e5f596572\\best.pt",
+      "sha256": "a3fdc34caa4806c4901411d4bbbb7ed3f17dbb3092e65fce2e63de9f9548d01b",
+      "run_id": "3e5f596572",
+      "task": "health",
+      "seed": 1
+    },
+    "S100_filter_s2": {
+      "source": "D:\\Documents\\Pipeline-V2-Explore3\\reproduction\\untrained_models\\12_stage2_training\\runs\\stage2\\178609bd9e\\best.pt",
+      "sha256": "aa9f82af93f02a8b26ec493ecc6c6e026bf01186907a9fc7a0710948753b717f",
+      "run_id": "178609bd9e",
+      "task": "filter",
+      "seed": 2
+    },
+    "S100_health_s2": {
+      "source": "D:\\Documents\\Pipeline-V2-Explore3\\reproduction\\untrained_models\\12_stage2_training\\runs\\stage2\\1759a5920c\\best.pt",
+      "sha256": "ea12299463d04d4310fc54137cd2aca471063798753deba261da9d7740b5cb44",
+      "run_id": "1759a5920c",
+      "task": "health",
+      "seed": 2
+    },
+    "filter_s0": {
+      "source": "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\filter_s0\\best.pt",
+      "sha256": "6451ceefb3e3a539b539af52fa00e833dac6f3a7be6d722542520fd2f73d7d2e",
+      "run_id": "c983eedfc0",
+      "task": "filter",
+      "seed": 0
+    },
+    "filter_s1": {
+      "source": "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\filter_s1\\best.pt",
+      "sha256": "35f5510eabcc1b8b6d3f8e779cfd089cb35ed6f444b8ee10bce4ac7c9dc880d4",
+      "run_id": "d7680fe660",
+      "task": "filter",
+      "seed": 1
+    },
+    "filter_s2": {
+      "source": "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\filter_s2\\best.pt",
+      "sha256": "844ef79cd13d95a7b2defa773af5c289e35cca3a81a1a1e30b679d7c43debdd5",
+      "run_id": "f1b348a803",
+      "task": "filter",
+      "seed": 2
+    },
+    "rgb_s0": {
+      "source": "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\rgb_s0\\best.pt",
+      "sha256": "5dd78987bb899fd7943670527e3816f55ce46fc2a06561f8cbf43f000d8719ec",
+      "run_id": "917da4421c",
+      "task": "health",
+      "seed": 0
+    },
+    "rgb_s1": {
+      "source": "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\rgb_s1\\best.pt",
+      "sha256": "b2f2886465492972db2f8dfb3a1846c9e955f9c9c029c62e5e181a9d2048137e",
+      "run_id": "56c8616980",
+      "task": "health",
+      "seed": 1
+    },
+    "rgb_s2": {
+      "source": "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\rgb_s2\\best.pt",
+      "sha256": "dbdfbccde6fc42a5f4cb8b28506ea237021c9d281495a91a8cdf712bc9e32c8e",
+      "run_id": "7e75413ee4",
+      "task": "health",
+      "seed": 2
+    },
+    "gray_s0": {
+      "source": "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\gray_s0\\best.pt",
+      "sha256": "c921df8fa0f68860ed036c2599f217b636043ad5486f1cb2d1226c56df80cae3",
+      "run_id": "e6eb92f761",
+      "task": "health",
+      "seed": 0
+    },
+    "gray_s1": {
+      "source": "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\gray_s1\\best.pt",
+      "sha256": "9bf980b2b308bcac2560e60a17dceb18a756f511b7dbc521ab75b7339048d6c3",
+      "run_id": "462b8c4329",
+      "task": "health",
+      "seed": 1
+    },
+    "gray_s2": {
+      "source": "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\gray_s2\\best.pt",
+      "sha256": "7086611da62edaff23e6bf4eb0ce7e58a7022605e3d4616d033c23592bcd3c11",
+      "run_id": "a9a21831ee",
+      "task": "health",
+      "seed": 2
+    }
+  },
+  "ensembles": {
+    "S100": {
+      "filter": [
+        "S100_filter_s0",
+        "S100_filter_s1",
+        "S100_filter_s2"
+      ],
+      "health": [
+        "S100_health_s0",
+        "S100_health_s1",
+        "S100_health_s2"
+      ],
+      "filter_threshold": 0.6191303730010986,
+      "health_input": "RGB",
+      "filter_input": "RGB"
+    },
+    "RGB": {
+      "filter": [
+        "filter_s0",
+        "filter_s1",
+        "filter_s2"
+      ],
+      "health": [
+        "rgb_s0",
+        "rgb_s1",
+        "rgb_s2"
+      ],
+      "filter_threshold": 0.7107463479042053,
+      "health_input": "RGB",
+      "filter_input": "RGB"
+    },
+    "Gray": {
+      "filter": [
+        "filter_s0",
+        "filter_s1",
+        "filter_s2"
+      ],
+      "health": [
+        "gray_s0",
+        "gray_s1",
+        "gray_s2"
+      ],
+      "filter_threshold": 0.7107463479042053,
+      "health_input": "background_gray",
+      "filter_input": "RGB"
+    }
+  },
+  "classes": {
+    "filter": [
+      "CORAL",
+      "OTHERS"
+    ],
+    "health": [
+      "LC",
+      "PB",
+      "DC",
+      "DCA"
+    ]
+  },
+  "input": {
+    "root": "ops/work/stage2_test_leakage_audit/stage2-crops/test",
+    "manifest_sha256": "b14bca649323f3f1338a7453e1c2d391fe91378c0764521b419101530b63a692",
+    "labels_sha256": "f522032ac5b93f8760d974e7d16854cddc47acc12e91dbc2123a508499b6db7e",
+    "boxes_sha256": "3d4a516de21568aa033f6248dbfb898577868ceb6b3c65ded4fb67acc616385d",
+    "total_stored": 1027,
+    "expected_eligible": 1025,
+    "eligibility": "status used and max(cw,ch)>=100",
+    "split": "test",
+    "part_b_key": "Matthew reviewed A16; original-key columns remain in audit metadata"
+  },
+  "inference": {
+    "device": "Google Colab L4",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "precision": "FP32",
+    "views": "D8",
+    "seed_ensemble": "mean softmax over3seeds x8views",
+    "resize": "same224 letterbox and normalization as training",
+    "sam": "sam2.1_b.pt",
+    "sam_sha256": "f1a9cf2dd69d84bb463b5ad98246d03e2d47a130a9295db0ec967e6cd95e2e47",
+    "sam_prompt": "crop-local detector/reference box; same box-prompt mask treatment as training",
+    "fallback": "mask area /box area <0.05 ->original RGB"
+  },
+  "validation": {
+    "source": "ops\\results\\stage2_s100_rgb_gray\\comparison.json",
+    "sha256": "8d8a294bdf795e135bfb6490be3a3e67ba65aa92d33bea66eeb99e6a8244e90c",
+    "threshold_policy": "95%-CORAL-kept on current1245 reviewed val, pinned before test. S100 uses reviewed-key recalibration0.6191303730010986, not historic0.688687."
+  },
+  "scoring": {
+    "primary": "macro-F1 across LC/PB/DC/DCA",
+    "secondary": [
+      "per-class F1/recall/precision",
+      "5x5 confusion",
+      "PartA/PartB separately",
+      "pooled"
+    ],
+    "bootstrap": "2000 paired photo draws; fixed thresholds",
+    "test_labels_uploaded": false
+  },
+  "runtime_note": "All checkpoints inferred on same current L4 runtime; S100 training used torch2.11, new models2.14. No retraining.",
+  "after_test": "Report allthree fixed results; do not alter thresholds, cherry-pick seeds or automatically adopt winner."
+}

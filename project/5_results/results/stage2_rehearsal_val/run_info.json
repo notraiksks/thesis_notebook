@@ -1,0 +1,20 @@
+{
+ "split": "stage2_val (rehearsal)",
+ "started_at": "2026-10-26T11:35:55",
+ "resumed_at": [
+  "2026-10-26T11:41:46"
+ ],
+ "cpu": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+ "rehearsal": true,
+ "config": "final_stage2.json",
+ "config_hash": "ec3a352fb8",
+ "views": "D8",
+ "classifier_device": "cpu",
+ "detector_device": "cpu",
+ "runner_sha256": "6c9a02047a2355d22ad87213bd10aab3720b1c160172bb26acf5c410832e9c7f",
+ "unit_b": 32,
+ "limit_images": 1,
+ "torch": "2.14.1+cu130",
+ "device_name": "cpu",
+ "answer_keys_sha256": null
+}

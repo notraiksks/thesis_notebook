@@ -1,0 +1,14 @@
+[d2c33f4c98] epoch 1 loss 0.9780 val macro_f1 0.6807
+[d2c33f4c98] epoch 2 loss 0.6735 val macro_f1 0.7187
+[d2c33f4c98] epoch 3 loss 0.5603 val macro_f1 0.7255
+[d2c33f4c98] epoch 4 loss 0.4854 val macro_f1 0.7145
+[d2c33f4c98] epoch 5 loss 0.4558 val macro_f1 0.7667
+[d2c33f4c98] epoch 6 loss 0.4125 val macro_f1 0.7600
+[d2c33f4c98] epoch 7 loss 0.3568 val macro_f1 0.7340
+[d2c33f4c98] epoch 8 loss 0.3487 val macro_f1 0.7418
+[d2c33f4c98] epoch 9 loss 0.3052 val macro_f1 0.7277
+[d2c33f4c98] epoch 10 loss 0.2921 val macro_f1 0.7297
+[d2c33f4c98] epoch 11 loss 0.2792 val macro_f1 0.7033
+[d2c33f4c98] epoch 12 loss 0.2534 val macro_f1 0.7448
+[d2c33f4c98] epoch 13 loss 0.2298 val macro_f1 0.7463
+[done] d2c33f4c98 seed 0: val macro_f1 max 0.7667 last 0.7463 (best epoch 5)

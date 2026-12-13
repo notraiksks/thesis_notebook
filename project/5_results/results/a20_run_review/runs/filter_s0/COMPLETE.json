@@ -1,0 +1,9 @@
+{
+  "identity": "8e576104227193d217c82b46e5f66576900c56fd6f0bf7805365ac29883143a1",
+  "files": {
+    "best.pt": "6451ceefb3e3a539b539af52fa00e833dac6f3a7be6d722542520fd2f73d7d2e",
+    "history.csv": "ce6d708e79264e6c9d04769bfed3676b358b9c32146d685c1bd1e0aba0ef11fd",
+    "predictions.npz": "a6242d9466e30993350efe773b2c255af49a20164ba451b64e5f0bf490129bf2",
+    "run.json": "07f7ce184e4f683603b5fcbcb5b3951f154159e1850df7f2b57393baececa72c"
+  }
+}

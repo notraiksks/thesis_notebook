@@ -1,0 +1,28 @@
+{
+ "photos": 1796,
+ "det_train": 150,
+ "det_val": 30,
+ "det_test": 30,
+ "s2_train": 1143,
+ "s2_val": 279,
+ "s2_test_partA": 20,
+ "s2_test_partB": 173,
+ "s2_a11": 43,
+ "unused": 169,
+ "any_test": 203,
+ "role_combinations": {
+  "s2_train": 1005,
+  "s2_val": 239,
+  "s2_test_partB": 173,
+  "unused": 169,
+  "det_train+s2_train": 97,
+  "det_train+s2_train+s2_a11": 31,
+  "det_val+s2_val": 20,
+  "det_test+s2_test_partA": 20,
+  "det_train": 10,
+  "det_train+s2_val": 10,
+  "det_val+s2_train+s2_a11": 10,
+  "det_test+s2_val": 10,
+  "det_train+s2_a11": 2
+ }
+}

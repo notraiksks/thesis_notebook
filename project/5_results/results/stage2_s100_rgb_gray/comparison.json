@@ -1,0 +1,1713 @@
+{
+  "n_val": 1245,
+  "photos": 278,
+  "historical_S100_original_key": 0.728656220322887,
+  "ensembles": {
+    "S100": {
+      "macro_f1": 0.7896715937905869,
+      "f1": {
+        "LC": 0.8306636155606407,
+        "PB": 0.7315315315315315,
+        "DC": 0.8333333333333334,
+        "DCA": 0.7631578947368421
+      },
+      "recall_matched": {
+        "LC": 0.8030973451327433,
+        "PB": 0.7689393939393939,
+        "DC": 0.8888888888888888,
+        "DCA": 0.7483870967741936,
+        "OTHERS": 0.654639175257732
+      },
+      "recall_end_to_end": {
+        "LC": 0.8030973451327433,
+        "PB": 0.7689393939393939,
+        "DC": 0.8888888888888888,
+        "DCA": 0.7483870967741936,
+        "OTHERS": 0.654639175257732
+      },
+      "coral_rejected": 0.049476688867745006,
+      "others_rejected": 0.654639175257732,
+      "n_ref": 1245,
+      "n_matched": 1245,
+      "confusion": [
+        [
+          363,
+          51,
+          7,
+          13,
+          18
+        ],
+        [
+          28,
+          203,
+          23,
+          2,
+          8
+        ],
+        [
+          2,
+          17,
+          160,
+          0,
+          1
+        ],
+        [
+          3,
+          8,
+          3,
+          116,
+          25
+        ],
+        [
+          26,
+          12,
+          11,
+          18,
+          127
+        ]
+      ],
+      "filter_threshold": 0.6191303730010986
+    },
+    "RGB": {
+      "macro_f1": 0.7908039065279389,
+      "f1": {
+        "LC": 0.8396946564885496,
+        "PB": 0.7161904761904762,
+        "DC": 0.8277777777777777,
+        "DCA": 0.7795527156549521
+      },
+      "recall_matched": {
+        "LC": 0.8517699115044248,
+        "PB": 0.7121212121212122,
+        "DC": 0.8277777777777777,
+        "DCA": 0.7870967741935484,
+        "OTHERS": 0.6649484536082474
+      },
+      "recall_end_to_end": {
+        "LC": 0.8517699115044248,
+        "PB": 0.7121212121212122,
+        "DC": 0.8277777777777777,
+        "DCA": 0.7870967741935484,
+        "OTHERS": 0.6649484536082474
+      },
+      "coral_rejected": 0.049476688867745006,
+      "others_rejected": 0.6649484536082474,
+      "n_ref": 1245,
+      "n_matched": 1245,
+      "confusion": [
+        [
+          385,
+          35,
+          1,
+          12,
+          19
+        ],
+        [
+          39,
+          188,
+          24,
+          3,
+          10
+        ],
+        [
+          0,
+          23,
+          149,
+          1,
+          7
+        ],
+        [
+          11,
+          5,
+          1,
+          122,
+          16
+        ],
+        [
+          30,
+          10,
+          5,
+          20,
+          129
+        ]
+      ],
+      "filter_threshold": 0.7107463479042053
+    },
+    "Gray": {
+      "macro_f1": 0.783114989033749,
+      "f1": {
+        "LC": 0.8291571753986332,
+        "PB": 0.7285714285714285,
+        "DC": 0.8146067415730337,
+        "DCA": 0.7601246105919003
+      },
+      "recall_matched": {
+        "LC": 0.8053097345132744,
+        "PB": 0.7727272727272727,
+        "DC": 0.8055555555555556,
+        "DCA": 0.7870967741935484,
+        "OTHERS": 0.6649484536082474
+      },
+      "recall_end_to_end": {
+        "LC": 0.8053097345132744,
+        "PB": 0.7727272727272727,
+        "DC": 0.8055555555555556,
+        "DCA": 0.7870967741935484,
+        "OTHERS": 0.6649484536082474
+      },
+      "coral_rejected": 0.049476688867745006,
+      "others_rejected": 0.6649484536082474,
+      "n_ref": 1245,
+      "n_matched": 1245,
+      "confusion": [
+        [
+          364,
+          42,
+          4,
+          23,
+          19
+        ],
+        [
+          31,
+          204,
+          17,
+          2,
+          10
+        ],
+        [
+          2,
+          26,
+          145,
+          0,
+          7
+        ],
+        [
+          6,
+          9,
+          2,
+          122,
+          16
+        ],
+        [
+          23,
+          15,
+          8,
+          19,
+          129
+        ]
+      ],
+      "filter_threshold": 0.7107463479042053
+    }
+  },
+  "per_seed": {
+    "S100": {
+      "0": {
+        "macro_f1": 0.7797203712724629,
+        "f1": {
+          "LC": 0.8212226066897347,
+          "PB": 0.7246891651865008,
+          "DC": 0.8351648351648352,
+          "DCA": 0.7378048780487805
+        },
+        "recall_matched": {
+          "LC": 0.7876106194690266,
+          "PB": 0.7727272727272727,
+          "DC": 0.8444444444444444,
+          "DCA": 0.7806451612903226,
+          "OTHERS": 0.6288659793814433
+        },
+        "recall_end_to_end": {
+          "LC": 0.7876106194690266,
+          "PB": 0.7727272727272727,
+          "DC": 0.8444444444444444,
+          "DCA": 0.7806451612903226,
+          "OTHERS": 0.6288659793814433
+        },
+        "coral_rejected": 0.049476688867745006,
+        "others_rejected": 0.6288659793814433,
+        "n_ref": 1245,
+        "n_matched": 1245,
+        "confusion": [
+          [
+            356,
+            49,
+            1,
+            22,
+            24
+          ],
+          [
+            22,
+            204,
+            20,
+            7,
+            11
+          ],
+          [
+            1,
+            21,
+            152,
+            0,
+            6
+          ],
+          [
+            12,
+            9,
+            2,
+            121,
+            11
+          ],
+          [
+            24,
+            16,
+            9,
+            23,
+            122
+          ]
+        ],
+        "filter_threshold": 0.7770517468452454
+      },
+      "1": {
+        "macro_f1": 0.7288630196578395,
+        "f1": {
+          "LC": 0.7764976958525346,
+          "PB": 0.6524822695035462,
+          "DC": 0.7959183673469388,
+          "DCA": 0.6905537459283387
+        },
+        "recall_matched": {
+          "LC": 0.745575221238938,
+          "PB": 0.696969696969697,
+          "DC": 0.8666666666666667,
+          "DCA": 0.6838709677419355,
+          "OTHERS": 0.5824742268041238
+        },
+        "recall_end_to_end": {
+          "LC": 0.745575221238938,
+          "PB": 0.696969696969697,
+          "DC": 0.8666666666666667,
+          "DCA": 0.6838709677419355,
+          "OTHERS": 0.5824742268041238
+        },
+        "coral_rejected": 0.049476688867745006,
+        "others_rejected": 0.5824742268041238,
+        "n_ref": 1245,
+        "n_matched": 1245,
+        "confusion": [
+          [
+            337,
+            73,
+            9,
+            16,
+            17
+          ],
+          [
+            34,
+            184,
+            32,
+            7,
+            7
+          ],
+          [
+            2,
+            15,
+            156,
+            0,
+            7
+          ],
+          [
+            12,
+            12,
+            4,
+            106,
+            21
+          ],
+          [
+            31,
+            16,
+            11,
+            23,
+            113
+          ]
+        ],
+        "filter_threshold": 0.6874958276748657
+      },
+      "2": {
+        "macro_f1": 0.749062912195848,
+        "f1": {
+          "LC": 0.8133640552995391,
+          "PB": 0.7192660550458716,
+          "DC": 0.801007556675063,
+          "DCA": 0.662613981762918
+        },
+        "recall_matched": {
+          "LC": 0.7809734513274337,
+          "PB": 0.7424242424242424,
+          "DC": 0.8833333333333333,
+          "DCA": 0.7032258064516129,
+          "OTHERS": 0.5412371134020618
+        },
+        "recall_end_to_end": {
+          "LC": 0.7809734513274337,
+          "PB": 0.7424242424242424,
+          "DC": 0.8833333333333333,
+          "DCA": 0.7032258064516129,
+          "OTHERS": 0.5412371134020618
+        },
+        "coral_rejected": 0.049476688867745006,
+        "others_rejected": 0.5412371134020618,
+        "n_ref": 1245,
+        "n_matched": 1245,
+        "confusion": [
+          [
+            353,
+            49,
+            7,
+            27,
+            16
+          ],
+          [
+            27,
+            196,
+            30,
+            7,
+            4
+          ],
+          [
+            2,
+            18,
+            159,
+            0,
+            1
+          ],
+          [
+            3,
+            7,
+            5,
+            109,
+            31
+          ],
+          [
+            31,
+            11,
+            16,
+            31,
+            105
+          ]
+        ],
+        "filter_threshold": 0.6368820071220398
+      }
+    },
+    "RGB": {
+      "0": {
+        "macro_f1": 0.75920919519791,
+        "f1": {
+          "LC": 0.8213166144200627,
+          "PB": 0.6639839034205232,
+          "DC": 0.8055555555555556,
+          "DCA": 0.7459807073954984
+        },
+        "recall_matched": {
+          "LC": 0.8694690265486725,
+          "PB": 0.625,
+          "DC": 0.8055555555555556,
+          "DCA": 0.7483870967741936,
+          "OTHERS": 0.6134020618556701
+        },
+        "recall_end_to_end": {
+          "LC": 0.8694690265486725,
+          "PB": 0.625,
+          "DC": 0.8055555555555556,
+          "DCA": 0.7483870967741936,
+          "OTHERS": 0.6134020618556701
+        },
+        "coral_rejected": 0.049476688867745006,
+        "others_rejected": 0.6134020618556701,
+        "n_ref": 1245,
+        "n_matched": 1245,
+        "confusion": [
+          [
+            393,
+            30,
+            2,
+            11,
+            16
+          ],
+          [
+            54,
+            165,
+            25,
+            6,
+            14
+          ],
+          [
+            0,
+            27,
+            145,
+            0,
+            8
+          ],
+          [
+            20,
+            4,
+            1,
+            116,
+            14
+          ],
+          [
+            38,
+            7,
+            7,
+            23,
+            119
+          ]
+        ],
+        "filter_threshold": 0.8143049478530884
+      },
+      "1": {
+        "macro_f1": 0.7730251024749364,
+        "f1": {
+          "LC": 0.8335146898803046,
+          "PB": 0.7164179104477612,
+          "DC": 0.8092485549132948,
+          "DCA": 0.7329192546583851
+        },
+        "recall_matched": {
+          "LC": 0.8473451327433629,
+          "PB": 0.7272727272727273,
+          "DC": 0.7777777777777778,
+          "DCA": 0.7612903225806451,
+          "OTHERS": 0.6237113402061856
+        },
+        "recall_end_to_end": {
+          "LC": 0.8473451327433629,
+          "PB": 0.7272727272727273,
+          "DC": 0.7777777777777778,
+          "DCA": 0.7612903225806451,
+          "OTHERS": 0.6237113402061856
+        },
+        "coral_rejected": 0.049476688867745006,
+        "others_rejected": 0.6237113402061856,
+        "n_ref": 1245,
+        "n_matched": 1245,
+        "confusion": [
+          [
+            383,
+            27,
+            3,
+            19,
+            20
+          ],
+          [
+            46,
+            192,
+            13,
+            4,
+            9
+          ],
+          [
+            1,
+            31,
+            140,
+            1,
+            7
+          ],
+          [
+            10,
+            7,
+            4,
+            118,
+            16
+          ],
+          [
+            27,
+            15,
+            6,
+            25,
+            121
+          ]
+        ],
+        "filter_threshold": 0.7389293313026428
+      },
+      "2": {
+        "macro_f1": 0.750885827914637,
+        "f1": {
+          "LC": 0.7968574635241302,
+          "PB": 0.6545454545454545,
+          "DC": 0.8225806451612904,
+          "DCA": 0.7295597484276729
+        },
+        "recall_matched": {
+          "LC": 0.7853982300884956,
+          "PB": 0.6818181818181818,
+          "DC": 0.85,
+          "DCA": 0.7483870967741936,
+          "OTHERS": 0.5824742268041238
+        },
+        "recall_end_to_end": {
+          "LC": 0.7853982300884956,
+          "PB": 0.6818181818181818,
+          "DC": 0.85,
+          "DCA": 0.7483870967741936,
+          "OTHERS": 0.5824742268041238
+        },
+        "coral_rejected": 0.049476688867745006,
+        "others_rejected": 0.5824742268041238,
+        "n_ref": 1245,
+        "n_matched": 1245,
+        "confusion": [
+          [
+            355,
+            61,
+            3,
+            15,
+            18
+          ],
+          [
+            39,
+            180,
+            28,
+            6,
+            11
+          ],
+          [
+            0,
+            19,
+            153,
+            1,
+            7
+          ],
+          [
+            14,
+            9,
+            0,
+            116,
+            16
+          ],
+          [
+            31,
+            17,
+            8,
+            25,
+            113
+          ]
+        ],
+        "filter_threshold": 0.7854034900665283
+      }
+    },
+    "Gray": {
+      "0": {
+        "macro_f1": 0.7533353389364111,
+        "f1": {
+          "LC": 0.810126582278481,
+          "PB": 0.6853146853146853,
+          "DC": 0.7988668555240793,
+          "DCA": 0.7190332326283988
+        },
+        "recall_matched": {
+          "LC": 0.7787610619469026,
+          "PB": 0.7424242424242424,
+          "DC": 0.7833333333333333,
+          "DCA": 0.7677419354838709,
+          "OTHERS": 0.6134020618556701
+        },
+        "recall_end_to_end": {
+          "LC": 0.7787610619469026,
+          "PB": 0.7424242424242424,
+          "DC": 0.7833333333333333,
+          "DCA": 0.7677419354838709,
+          "OTHERS": 0.6134020618556701
+        },
+        "coral_rejected": 0.049476688867745006,
+        "others_rejected": 0.6134020618556701,
+        "n_ref": 1245,
+        "n_matched": 1245,
+        "confusion": [
+          [
+            352,
+            53,
+            3,
+            28,
+            16
+          ],
+          [
+            32,
+            196,
+            16,
+            6,
+            14
+          ],
+          [
+            1,
+            30,
+            141,
+            0,
+            8
+          ],
+          [
+            7,
+            10,
+            5,
+            119,
+            14
+          ],
+          [
+            25,
+            19,
+            8,
+            23,
+            119
+          ]
+        ],
+        "filter_threshold": 0.8143049478530884
+      },
+      "1": {
+        "macro_f1": 0.7635227048896219,
+        "f1": {
+          "LC": 0.8278867102396514,
+          "PB": 0.717948717948718,
+          "DC": 0.7953216374269005,
+          "DCA": 0.7129337539432177
+        },
+        "recall_matched": {
+          "LC": 0.8407079646017699,
+          "PB": 0.7424242424242424,
+          "DC": 0.7555555555555555,
+          "DCA": 0.7290322580645161,
+          "OTHERS": 0.6237113402061856
+        },
+        "recall_end_to_end": {
+          "LC": 0.8407079646017699,
+          "PB": 0.7424242424242424,
+          "DC": 0.7555555555555555,
+          "DCA": 0.7290322580645161,
+          "OTHERS": 0.6237113402061856
+        },
+        "coral_rejected": 0.049476688867745006,
+        "others_rejected": 0.6237113402061856,
+        "n_ref": 1245,
+        "n_matched": 1245,
+        "confusion": [
+          [
+            380,
+            27,
+            5,
+            20,
+            20
+          ],
+          [
+            41,
+            196,
+            11,
+            7,
+            9
+          ],
+          [
+            3,
+            32,
+            136,
+            2,
+            7
+          ],
+          [
+            14,
+            9,
+            3,
+            113,
+            16
+          ],
+          [
+            28,
+            18,
+            7,
+            20,
+            121
+          ]
+        ],
+        "filter_threshold": 0.7389293313026428
+      },
+      "2": {
+        "macro_f1": 0.7659219860475162,
+        "f1": {
+          "LC": 0.8084606345475911,
+          "PB": 0.6936619718309859,
+          "DC": 0.8123393316195373,
+          "DCA": 0.7492260061919505
+        },
+        "recall_matched": {
+          "LC": 0.7610619469026548,
+          "PB": 0.7462121212121212,
+          "DC": 0.8777777777777778,
+          "DCA": 0.7806451612903226,
+          "OTHERS": 0.5824742268041238
+        },
+        "recall_end_to_end": {
+          "LC": 0.7610619469026548,
+          "PB": 0.7462121212121212,
+          "DC": 0.8777777777777778,
+          "DCA": 0.7806451612903226,
+          "OTHERS": 0.5824742268041238
+        },
+        "coral_rejected": 0.049476688867745006,
+        "others_rejected": 0.5824742268041238,
+        "n_ref": 1245,
+        "n_matched": 1245,
+        "confusion": [
+          [
+            344,
+            64,
+            3,
+            23,
+            18
+          ],
+          [
+            17,
+            197,
+            35,
+            4,
+            11
+          ],
+          [
+            1,
+            14,
+            158,
+            0,
+            7
+          ],
+          [
+            7,
+            9,
+            2,
+            121,
+            16
+          ],
+          [
+            30,
+            20,
+            11,
+            20,
+            113
+          ]
+        ],
+        "filter_threshold": 0.7854034900665283
+      }
+    }
+  },
+  "sources_sha256": {
+    "D:\\Documents\\Thesis\\Pipeline-V2\\data\\stage2-crops\\b17s100\\labels_consensus.csv": "ee02ed9caf0a55ccace023d7d454b69786fc67b2a317777e5422ade135296bee",
+    "D:\\Documents\\Thesis\\Pipeline-V2\\data\\stage2-crops\\b19_review20261107\\labels_consensus.csv": "646174cba3c900983caf4e54532915deefe72b7bd9c2cc50993d963970c8ed67",
+    "D:\\Documents\\Pipeline-V2-Explore3\\reproduction\\untrained_models\\13_stage2_final_setup\\model_outputs.npz": "2e871c5b81352c8dd68dd2f0c9998df8af3f0cb7aaf6e19184cd01cd51ee4006",
+    "D:\\Documents\\Pipeline-V2-Explore3\\reproduction\\untrained_models\\12_stage2_training\\new_stage2_runs.json": "45a3b87951591ae053d2e8bde36a3bb4ae811a200f9ffbbba05ba7f6fb8df494",
+    "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\filter_s0\\predictions.npz": "a6242d9466e30993350efe773b2c255af49a20164ba451b64e5f0bf490129bf2",
+    "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\rgb_s0\\predictions.npz": "5a322813c132ba8da306b5c228285a906ba7c6541e225256701d76f30e9c003f",
+    "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\gray_s0\\predictions.npz": "739520cf6ae4a0b6c640a94ee9ca0b3219fc35db936acce0f62fe13b5dcb9750",
+    "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\filter_s1\\predictions.npz": "b8af79e1bbbd27b7e7ab4ba6afa58b9b86c2364bfdb156f84d36bf9757a34952",
+    "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\rgb_s1\\predictions.npz": "d182d1938daf455b05d2cc31564c1a6666adaf3955119ea7c3f8b0a3a8f428c0",
+    "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\gray_s1\\predictions.npz": "5d85a86364204bdaf90acf323f857a9ab886d67f7a65380411ace64458e21adb",
+    "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\filter_s2\\predictions.npz": "261ec75bd9a86a0c7398a76522a566aab6176e9d2650ad782ab13d9bc3c52a2f",
+    "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\rgb_s2\\predictions.npz": "4cd35e58b5f719ae04a8d5bba1ce84bccc193fabe2488dabff0fbc5c377c31c3",
+    "G:\\My Drive\\Thesis\\V2-Colab\\v2_a20\\out_a20\\runs\\gray_s2\\predictions.npz": "d7285b8a907dcdb3a6fec82beed97113cda5d55b8ebff541af3f5de56f4f5b22"
+  },
+  "method": "Same1245 reviewed val; D8 x3seeds; each filter calibrated by same95%-CORAL rule. Model-assisted validation, not test.",
+  "interpretation": "S100 used old labels for early stopping; new models use reviewed labels and additional training data. Comparison does not isolate a causal training change. No automatic adoption.",
+  "s100_runs": [
+    {
+      "model": "filter",
+      "seed": 0,
+      "run": "d7150cb5db",
+      "weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/d7150cb5db/best.pt",
+      "weights_sha256": "9e9a0bb877e87ac97ddee0e9f3773806b4b8f82a9d63ca3eb4f858e8ef33c5ba"
+    },
+    {
+      "model": "health",
+      "seed": 0,
+      "run": "1a94a61a0c",
+      "weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/1a94a61a0c/best.pt",
+      "weights_sha256": "7a004f41784ee391d56539d84d5056c5d9aa1db16da59616eff9d54572fcb9f5"
+    },
+    {
+      "model": "filter",
+      "seed": 1,
+      "run": "361cf95731",
+      "weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/361cf95731/best.pt",
+      "weights_sha256": "df34e71b45af4e54518151ab8e3896dd39f5b4124073be38b5887b10e6b173aa"
+    },
+    {
+      "model": "health",
+      "seed": 1,
+      "run": "3e5f596572",
+      "weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/3e5f596572/best.pt",
+      "weights_sha256": "a3fdc34caa4806c4901411d4bbbb7ed3f17dbb3092e65fce2e63de9f9548d01b"
+    },
+    {
+      "model": "filter",
+      "seed": 2,
+      "run": "178609bd9e",
+      "weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/178609bd9e/best.pt",
+      "weights_sha256": "aa9f82af93f02a8b26ec493ecc6c6e026bf01186907a9fc7a0710948753b717f"
+    },
+    {
+      "model": "health",
+      "seed": 2,
+      "run": "1759a5920c",
+      "weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/1759a5920c/best.pt",
+      "weights_sha256": "ea12299463d04d4310fc54137cd2aca471063798753deba261da9d7740b5cb44"
+    }
+  ],
+  "current_runs": [
+    {
+      "run_id": "c983eedfc0",
+      "task": "filter",
+      "recipe": {
+        "arch": "resnet50",
+        "weights": "IMAGENET1K_V2",
+        "imgsz": 224,
+        "optimizer": "AdamW",
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "batch": 32,
+        "epochs": 40,
+        "patience": 8,
+        "class_weights": "inverse_frequency",
+        "aug": "flip+rot90+affine(0.05,0.9-1.1)+bc0.1"
+      },
+      "labels": "data/a20/rgb/labels.csv",
+      "labels_sha256": "48dabf43ce5a287df5d87e6cb28978e2843c30b5c61eb5d6879924c8b0ee1647",
+      "seed": 0,
+      "crops_csv_sha256": "aba116a2abc488d68260230e2bd770bdba7d19d2b905169fbcb2f294f81952a3",
+      "start_weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+      "variant": "base",
+      "classes": [
+        "CORAL",
+        "OTHERS"
+      ],
+      "n_train": 7599,
+      "n_val": 1245,
+      "train_counts": [
+        6703,
+        896
+      ],
+      "val_counts": [
+        1051,
+        194
+      ],
+      "epochs_run": 16,
+      "best_epoch": 8,
+      "val_metric": "balanced_acc",
+      "val_selected_max": 0.8265,
+      "val_last": 0.8104,
+      "val": {
+        "macro_f1": 0.7476195440644982,
+        "balanced_acc": 0.8265397706651496,
+        "acc": 0.8313253012048193,
+        "recall": [
+          0.8335,
+          0.8196
+        ],
+        "confusion": [
+          [
+            876,
+            175
+          ],
+          [
+            35,
+            159
+          ]
+        ]
+      },
+      "val_note": "val_selected_max is the maximum over epochs on the same val data used for early stopping: optimistic, not a generalisation estimate",
+      "device": "cuda:0",
+      "gpu": "NVIDIA L4",
+      "torchvision": "0.29.1+cu130",
+      "seconds": 2144.0,
+      "torch": "2.14.1+cu130",
+      "smoke": false,
+      "finished_at": "2026-11-07T21:42:47",
+      "best_weights": "runs/stage2/c983eedfc0/best.pt",
+      "mode": "filter",
+      "identity": "8e576104227193d217c82b46e5f66576900c56fd6f0bf7805365ac29883143a1",
+      "weights_sha256": "6451ceefb3e3a539b539af52fa00e833dac6f3a7be6d722542520fd2f73d7d2e"
+    },
+    {
+      "run_id": "917da4421c",
+      "task": "health",
+      "recipe": {
+        "arch": "resnet50",
+        "weights": "IMAGENET1K_V2",
+        "imgsz": 224,
+        "optimizer": "AdamW",
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "batch": 32,
+        "epochs": 40,
+        "patience": 8,
+        "class_weights": "inverse_frequency",
+        "aug": "flip+rot90+affine(0.05,0.9-1.1)+bc0.1"
+      },
+      "labels": "data/a20/rgb/labels.csv",
+      "labels_sha256": "48dabf43ce5a287df5d87e6cb28978e2843c30b5c61eb5d6879924c8b0ee1647",
+      "seed": 0,
+      "crops_csv_sha256": "aba116a2abc488d68260230e2bd770bdba7d19d2b905169fbcb2f294f81952a3",
+      "start_weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+      "variant": "base",
+      "classes": [
+        "LC",
+        "PB",
+        "DC",
+        "DCA"
+      ],
+      "n_train": 6703,
+      "n_val": 1051,
+      "train_counts": [
+        2324,
+        1735,
+        1603,
+        1041
+      ],
+      "val_counts": [
+        452,
+        264,
+        180,
+        155
+      ],
+      "epochs_run": 15,
+      "best_epoch": 7,
+      "val_metric": "macro_f1",
+      "val_selected_max": 0.825,
+      "val_last": 0.784,
+      "val": {
+        "macro_f1": 0.8249667084534439,
+        "balanced_acc": 0.8178956997897905,
+        "acc": 0.8287345385347288,
+        "recall": [
+          0.9049,
+          0.6742,
+          0.8667,
+          0.8258
+        ],
+        "confusion": [
+          [
+            409,
+            31,
+            1,
+            11
+          ],
+          [
+            57,
+            178,
+            23,
+            6
+          ],
+          [
+            2,
+            22,
+            156,
+            0
+          ],
+          [
+            21,
+            6,
+            0,
+            128
+          ]
+        ]
+      },
+      "val_note": "val_selected_max is the maximum over epochs on the same val data used for early stopping: optimistic, not a generalisation estimate",
+      "device": "cuda:0",
+      "gpu": "NVIDIA L4",
+      "torchvision": "0.29.1+cu130",
+      "seconds": 1786.6,
+      "torch": "2.14.1+cu130",
+      "smoke": false,
+      "finished_at": "2026-11-07T21:36:49",
+      "best_weights": "runs/stage2/917da4421c/best.pt",
+      "mode": "rgb",
+      "identity": "8e576104227193d217c82b46e5f66576900c56fd6f0bf7805365ac29883143a1",
+      "weights_sha256": "5dd78987bb899fd7943670527e3816f55ce46fc2a06561f8cbf43f000d8719ec"
+    },
+    {
+      "run_id": "e6eb92f761",
+      "task": "health",
+      "recipe": {
+        "arch": "resnet50",
+        "weights": "IMAGENET1K_V2",
+        "imgsz": 224,
+        "optimizer": "AdamW",
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "batch": 32,
+        "epochs": 40,
+        "patience": 8,
+        "class_weights": "inverse_frequency",
+        "aug": "flip+rot90+affine(0.05,0.9-1.1)+bc0.1"
+      },
+      "labels": "data/a20/gray/labels.csv",
+      "labels_sha256": "39a86b39f04aa8ceae96c45a78881f7a29e822167a1c37238240cb90e42b2343",
+      "seed": 0,
+      "crops_csv_sha256": "3dca7aa3da2d54c2707e0873ebc17d55bd684694c40d7789a504d53ddc28d849",
+      "start_weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+      "variant": "base",
+      "classes": [
+        "LC",
+        "PB",
+        "DC",
+        "DCA"
+      ],
+      "n_train": 6703,
+      "n_val": 1051,
+      "train_counts": [
+        2324,
+        1735,
+        1603,
+        1041
+      ],
+      "val_counts": [
+        452,
+        264,
+        180,
+        155
+      ],
+      "epochs_run": 18,
+      "best_epoch": 10,
+      "val_metric": "macro_f1",
+      "val_selected_max": 0.8092,
+      "val_last": 0.7747,
+      "val": {
+        "macro_f1": 0.8092439109909813,
+        "balanced_acc": 0.8166491852582346,
+        "acc": 0.8116079923882017,
+        "recall": [
+          0.8075,
+          0.7955,
+          0.8056,
+          0.8581
+        ],
+        "confusion": [
+          [
+            365,
+            56,
+            3,
+            28
+          ],
+          [
+            31,
+            210,
+            18,
+            5
+          ],
+          [
+            2,
+            33,
+            145,
+            0
+          ],
+          [
+            5,
+            10,
+            7,
+            133
+          ]
+        ]
+      },
+      "val_note": "val_selected_max is the maximum over epochs on the same val data used for early stopping: optimistic, not a generalisation estimate",
+      "device": "cuda:0",
+      "gpu": "NVIDIA L4",
+      "torchvision": "0.29.1+cu130",
+      "seconds": 2135.8,
+      "torch": "2.14.1+cu130",
+      "smoke": false,
+      "finished_at": "2026-11-07T21:42:39",
+      "best_weights": "runs/stage2/e6eb92f761/best.pt",
+      "mode": "gray",
+      "identity": "8e576104227193d217c82b46e5f66576900c56fd6f0bf7805365ac29883143a1",
+      "weights_sha256": "c921df8fa0f68860ed036c2599f217b636043ad5486f1cb2d1226c56df80cae3"
+    },
+    {
+      "run_id": "d7680fe660",
+      "task": "filter",
+      "recipe": {
+        "arch": "resnet50",
+        "weights": "IMAGENET1K_V2",
+        "imgsz": 224,
+        "optimizer": "AdamW",
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "batch": 32,
+        "epochs": 40,
+        "patience": 8,
+        "class_weights": "inverse_frequency",
+        "aug": "flip+rot90+affine(0.05,0.9-1.1)+bc0.1"
+      },
+      "labels": "data/a20/rgb/labels.csv",
+      "labels_sha256": "48dabf43ce5a287df5d87e6cb28978e2843c30b5c61eb5d6879924c8b0ee1647",
+      "seed": 1,
+      "crops_csv_sha256": "aba116a2abc488d68260230e2bd770bdba7d19d2b905169fbcb2f294f81952a3",
+      "start_weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+      "variant": "base",
+      "classes": [
+        "CORAL",
+        "OTHERS"
+      ],
+      "n_train": 7599,
+      "n_val": 1245,
+      "train_counts": [
+        6703,
+        896
+      ],
+      "val_counts": [
+        1051,
+        194
+      ],
+      "epochs_run": 11,
+      "best_epoch": 3,
+      "val_metric": "balanced_acc",
+      "val_selected_max": 0.826,
+      "val_last": 0.8045,
+      "val": {
+        "macro_f1": 0.7260462054367041,
+        "balanced_acc": 0.8260272494531472,
+        "acc": 0.8056224899598393,
+        "recall": [
+          0.7964,
+          0.8557
+        ],
+        "confusion": [
+          [
+            837,
+            214
+          ],
+          [
+            28,
+            166
+          ]
+        ]
+      },
+      "val_note": "val_selected_max is the maximum over epochs on the same val data used for early stopping: optimistic, not a generalisation estimate",
+      "device": "cuda:0",
+      "gpu": "NVIDIA L4",
+      "torchvision": "0.29.1+cu130",
+      "seconds": 1479.8,
+      "torch": "2.14.1+cu130",
+      "smoke": false,
+      "finished_at": "2026-11-07T22:08:24",
+      "best_weights": "runs/stage2/d7680fe660/best.pt",
+      "mode": "filter",
+      "identity": "8e576104227193d217c82b46e5f66576900c56fd6f0bf7805365ac29883143a1",
+      "weights_sha256": "35f5510eabcc1b8b6d3f8e779cfd089cb35ed6f444b8ee10bce4ac7c9dc880d4"
+    },
+    {
+      "run_id": "56c8616980",
+      "task": "health",
+      "recipe": {
+        "arch": "resnet50",
+        "weights": "IMAGENET1K_V2",
+        "imgsz": 224,
+        "optimizer": "AdamW",
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "batch": 32,
+        "epochs": 40,
+        "patience": 8,
+        "class_weights": "inverse_frequency",
+        "aug": "flip+rot90+affine(0.05,0.9-1.1)+bc0.1"
+      },
+      "labels": "data/a20/rgb/labels.csv",
+      "labels_sha256": "48dabf43ce5a287df5d87e6cb28978e2843c30b5c61eb5d6879924c8b0ee1647",
+      "seed": 1,
+      "crops_csv_sha256": "aba116a2abc488d68260230e2bd770bdba7d19d2b905169fbcb2f294f81952a3",
+      "start_weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+      "variant": "base",
+      "classes": [
+        "LC",
+        "PB",
+        "DC",
+        "DCA"
+      ],
+      "n_train": 6703,
+      "n_val": 1051,
+      "train_counts": [
+        2324,
+        1735,
+        1603,
+        1041
+      ],
+      "val_counts": [
+        452,
+        264,
+        180,
+        155
+      ],
+      "epochs_run": 16,
+      "best_epoch": 8,
+      "val_metric": "macro_f1",
+      "val_selected_max": 0.8218,
+      "val_last": 0.8044,
+      "val": {
+        "macro_f1": 0.8217804212806341,
+        "balanced_acc": 0.8199275080234258,
+        "acc": 0.8258801141769743,
+        "recall": [
+          0.8739,
+          0.7348,
+          0.8,
+          0.871
+        ],
+        "confusion": [
+          [
+            395,
+            30,
+            3,
+            24
+          ],
+          [
+            52,
+            194,
+            14,
+            4
+          ],
+          [
+            3,
+            32,
+            144,
+            1
+          ],
+          [
+            10,
+            8,
+            2,
+            135
+          ]
+        ]
+      },
+      "val_note": "val_selected_max is the maximum over epochs on the same val data used for early stopping: optimistic, not a generalisation estimate",
+      "device": "cuda:0",
+      "gpu": "NVIDIA L4",
+      "torchvision": "0.29.1+cu130",
+      "seconds": 1885.9,
+      "torch": "2.14.1+cu130",
+      "smoke": false,
+      "finished_at": "2026-11-07T22:15:18",
+      "best_weights": "runs/stage2/56c8616980/best.pt",
+      "mode": "rgb",
+      "identity": "8e576104227193d217c82b46e5f66576900c56fd6f0bf7805365ac29883143a1",
+      "weights_sha256": "b2f2886465492972db2f8dfb3a1846c9e955f9c9c029c62e5e181a9d2048137e"
+    },
+    {
+      "run_id": "462b8c4329",
+      "task": "health",
+      "recipe": {
+        "arch": "resnet50",
+        "weights": "IMAGENET1K_V2",
+        "imgsz": 224,
+        "optimizer": "AdamW",
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "batch": 32,
+        "epochs": 40,
+        "patience": 8,
+        "class_weights": "inverse_frequency",
+        "aug": "flip+rot90+affine(0.05,0.9-1.1)+bc0.1"
+      },
+      "labels": "data/a20/gray/labels.csv",
+      "labels_sha256": "39a86b39f04aa8ceae96c45a78881f7a29e822167a1c37238240cb90e42b2343",
+      "seed": 1,
+      "crops_csv_sha256": "3dca7aa3da2d54c2707e0873ebc17d55bd684694c40d7789a504d53ddc28d849",
+      "start_weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+      "variant": "base",
+      "classes": [
+        "LC",
+        "PB",
+        "DC",
+        "DCA"
+      ],
+      "n_train": 6703,
+      "n_val": 1051,
+      "train_counts": [
+        2324,
+        1735,
+        1603,
+        1041
+      ],
+      "val_counts": [
+        452,
+        264,
+        180,
+        155
+      ],
+      "epochs_run": 16,
+      "best_epoch": 8,
+      "val_metric": "macro_f1",
+      "val_selected_max": 0.8077,
+      "val_last": 0.7868,
+      "val": {
+        "macro_f1": 0.8076666090590225,
+        "balanced_acc": 0.8076427636340568,
+        "acc": 0.8144624167459562,
+        "recall": [
+          0.8429,
+          0.7803,
+          0.7944,
+          0.8129
+        ],
+        "confusion": [
+          [
+            381,
+            38,
+            5,
+            28
+          ],
+          [
+            39,
+            206,
+            16,
+            3
+          ],
+          [
+            3,
+            32,
+            143,
+            2
+          ],
+          [
+            15,
+            11,
+            3,
+            126
+          ]
+        ]
+      },
+      "val_note": "val_selected_max is the maximum over epochs on the same val data used for early stopping: optimistic, not a generalisation estimate",
+      "device": "cuda:0",
+      "gpu": "NVIDIA L4",
+      "torchvision": "0.29.1+cu130",
+      "seconds": 1880.9,
+      "torch": "2.14.1+cu130",
+      "smoke": false,
+      "finished_at": "2026-11-07T22:09:21",
+      "best_weights": "runs/stage2/462b8c4329/best.pt",
+      "mode": "gray",
+      "identity": "8e576104227193d217c82b46e5f66576900c56fd6f0bf7805365ac29883143a1",
+      "weights_sha256": "9bf980b2b308bcac2560e60a17dceb18a756f511b7dbc521ab75b7339048d6c3"
+    },
+    {
+      "run_id": "f1b348a803",
+      "task": "filter",
+      "recipe": {
+        "arch": "resnet50",
+        "weights": "IMAGENET1K_V2",
+        "imgsz": 224,
+        "optimizer": "AdamW",
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "batch": 32,
+        "epochs": 40,
+        "patience": 8,
+        "class_weights": "inverse_frequency",
+        "aug": "flip+rot90+affine(0.05,0.9-1.1)+bc0.1"
+      },
+      "labels": "data/a20/rgb/labels.csv",
+      "labels_sha256": "48dabf43ce5a287df5d87e6cb28978e2843c30b5c61eb5d6879924c8b0ee1647",
+      "seed": 2,
+      "crops_csv_sha256": "aba116a2abc488d68260230e2bd770bdba7d19d2b905169fbcb2f294f81952a3",
+      "start_weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+      "variant": "base",
+      "classes": [
+        "CORAL",
+        "OTHERS"
+      ],
+      "n_train": 7599,
+      "n_val": 1245,
+      "train_counts": [
+        6703,
+        896
+      ],
+      "val_counts": [
+        1051,
+        194
+      ],
+      "epochs_run": 13,
+      "best_epoch": 5,
+      "val_metric": "balanced_acc",
+      "val_selected_max": 0.8165,
+      "val_last": 0.7938,
+      "val": {
+        "macro_f1": 0.7301120767561085,
+        "balanced_acc": 0.8165492854130088,
+        "acc": 0.8144578313253013,
+        "recall": [
+          0.8135,
+          0.8196
+        ],
+        "confusion": [
+          [
+            855,
+            196
+          ],
+          [
+            35,
+            159
+          ]
+        ]
+      },
+      "val_note": "val_selected_max is the maximum over epochs on the same val data used for early stopping: optimistic, not a generalisation estimate",
+      "device": "cuda:0",
+      "gpu": "NVIDIA L4",
+      "torchvision": "0.29.1+cu130",
+      "seconds": 1743.3,
+      "torch": "2.14.1+cu130",
+      "smoke": false,
+      "finished_at": "2026-11-07T22:39:28",
+      "best_weights": "runs/stage2/f1b348a803/best.pt",
+      "mode": "filter",
+      "identity": "8e576104227193d217c82b46e5f66576900c56fd6f0bf7805365ac29883143a1",
+      "weights_sha256": "844ef79cd13d95a7b2defa773af5c289e35cca3a81a1a1e30b679d7c43debdd5"
+    },
+    {
+      "run_id": "7e75413ee4",
+      "task": "health",
+      "recipe": {
+        "arch": "resnet50",
+        "weights": "IMAGENET1K_V2",
+        "imgsz": 224,
+        "optimizer": "AdamW",
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "batch": 32,
+        "epochs": 40,
+        "patience": 8,
+        "class_weights": "inverse_frequency",
+        "aug": "flip+rot90+affine(0.05,0.9-1.1)+bc0.1"
+      },
+      "labels": "data/a20/rgb/labels.csv",
+      "labels_sha256": "48dabf43ce5a287df5d87e6cb28978e2843c30b5c61eb5d6879924c8b0ee1647",
+      "seed": 2,
+      "crops_csv_sha256": "aba116a2abc488d68260230e2bd770bdba7d19d2b905169fbcb2f294f81952a3",
+      "start_weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+      "variant": "base",
+      "classes": [
+        "LC",
+        "PB",
+        "DC",
+        "DCA"
+      ],
+      "n_train": 6703,
+      "n_val": 1051,
+      "train_counts": [
+        2324,
+        1735,
+        1603,
+        1041
+      ],
+      "val_counts": [
+        452,
+        264,
+        180,
+        155
+      ],
+      "epochs_run": 25,
+      "best_epoch": 17,
+      "val_metric": "macro_f1",
+      "val_selected_max": 0.8181,
+      "val_last": 0.7621,
+      "val": {
+        "macro_f1": 0.8181268700884432,
+        "balanced_acc": 0.8241031316591549,
+        "acc": 0.8125594671741199,
+        "recall": [
+          0.8119,
+          0.7311,
+          0.8889,
+          0.8645
+        ],
+        "confusion": [
+          [
+            367,
+            69,
+            3,
+            13
+          ],
+          [
+            37,
+            193,
+            28,
+            6
+          ],
+          [
+            0,
+            19,
+            160,
+            1
+          ],
+          [
+            13,
+            8,
+            0,
+            134
+          ]
+        ]
+      },
+      "val_note": "val_selected_max is the maximum over epochs on the same val data used for early stopping: optimistic, not a generalisation estimate",
+      "device": "cuda:0",
+      "gpu": "NVIDIA L4",
+      "torchvision": "0.29.1+cu130",
+      "seconds": 1919.8,
+      "torch": "2.14.1+cu130",
+      "smoke": false,
+      "finished_at": "2026-11-07T22:48:29",
+      "best_weights": "runs/stage2/7e75413ee4/best.pt",
+      "mode": "rgb",
+      "identity": "8e576104227193d217c82b46e5f66576900c56fd6f0bf7805365ac29883143a1",
+      "weights_sha256": "dbdfbccde6fc42a5f4cb8b28506ea237021c9d281495a91a8cdf712bc9e32c8e"
+    },
+    {
+      "run_id": "a9a21831ee",
+      "task": "health",
+      "recipe": {
+        "arch": "resnet50",
+        "weights": "IMAGENET1K_V2",
+        "imgsz": 224,
+        "optimizer": "AdamW",
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "batch": 32,
+        "epochs": 40,
+        "patience": 8,
+        "class_weights": "inverse_frequency",
+        "aug": "flip+rot90+affine(0.05,0.9-1.1)+bc0.1"
+      },
+      "labels": "data/a20/gray/labels.csv",
+      "labels_sha256": "39a86b39f04aa8ceae96c45a78881f7a29e822167a1c37238240cb90e42b2343",
+      "seed": 2,
+      "crops_csv_sha256": "3dca7aa3da2d54c2707e0873ebc17d55bd684694c40d7789a504d53ddc28d849",
+      "start_weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+      "variant": "base",
+      "classes": [
+        "LC",
+        "PB",
+        "DC",
+        "DCA"
+      ],
+      "n_train": 6703,
+      "n_val": 1051,
+      "train_counts": [
+        2324,
+        1735,
+        1603,
+        1041
+      ],
+      "val_counts": [
+        452,
+        264,
+        180,
+        155
+      ],
+      "epochs_run": 15,
+      "best_epoch": 7,
+      "val_metric": "macro_f1",
+      "val_selected_max": 0.815,
+      "val_last": 0.8031,
+      "val": {
+        "macro_f1": 0.8149693967255447,
+        "balanced_acc": 0.8268704205918737,
+        "acc": 0.8163653663177926,
+        "recall": [
+          0.7965,
+          0.7917,
+          0.9,
+          0.8194
+        ],
+        "confusion": [
+          [
+            360,
+            67,
+            5,
+            20
+          ],
+          [
+            16,
+            209,
+            36,
+            3
+          ],
+          [
+            2,
+            16,
+            162,
+            0
+          ],
+          [
+            11,
+            12,
+            5,
+            127
+          ]
+        ]
+      },
+      "val_note": "val_selected_max is the maximum over epochs on the same val data used for early stopping: optimistic, not a generalisation estimate",
+      "device": "cuda:0",
+      "gpu": "NVIDIA L4",
+      "torchvision": "0.29.1+cu130",
+      "seconds": 1767.2,
+      "torch": "2.14.1+cu130",
+      "smoke": false,
+      "finished_at": "2026-11-07T22:39:00",
+      "best_weights": "runs/stage2/a9a21831ee/best.pt",
+      "mode": "gray",
+      "identity": "8e576104227193d217c82b46e5f66576900c56fd6f0bf7805365ac29883143a1",
+      "weights_sha256": "7086611da62edaff23e6bf4eb0ce7e58a7022605e3d4616d033c23592bcd3c11"
+    }
+  ],
+  "adopted": false,
+  "bootstrap": {
+    "seed": 20261108,
+    "requested": 2000,
+    "valid": 2000,
+    "unit": "photo",
+    "threshold_refitted_in_resamples": false,
+    "ci95": {
+      "S100": [
+        0.7629370629649683,
+        0.8140752457775817
+      ],
+      "RGB": [
+        0.7639036557633382,
+        0.8149834676686472
+      ],
+      "Gray": [
+        0.7566889709577852,
+        0.808698428353119
+      ],
+      "RGB_minus_S100": [
+        -0.01810477265681142,
+        0.0212636978996322
+      ],
+      "Gray_minus_S100": [
+        -0.027121058326419083,
+        0.01423733648545936
+      ],
+      "Gray_minus_RGB": [
+        -0.02536333891813331,
+        0.010156988417240909
+      ]
+    }
+  },
+  "differences": {
+    "RGB_minus_S100": 0.001132312737351926,
+    "Gray_minus_S100": -0.006556604756837947
+  },
+  "runtime_comparison": {
+    "S100": {
+      "gpu": "NVIDIA L4",
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130"
+    },
+    "new_models": {
+      "torch": "2.14.1+cu130",
+      "torchvision": "0.29.1+cu130",
+      "pillow": "11.3.0",
+      "numpy": "2.4.6",
+      "gpu": "NVIDIA L4"
+    },
+    "note": "Same L4 model, different library versions; this is a saved-model validation comparison, not a matched-runtime causal experiment."
+  },
+  "recommendation": "Retain currently adopted S100. RGB gain +0.113 percentage points and gray change -0.656 points do not justify replacement; paired intervals include zero. No G7 action performed."
+}

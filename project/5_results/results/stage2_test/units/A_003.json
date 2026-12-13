@@ -1,0 +1,115 @@
+{
+ "kind": "A",
+ "key": "DB004_GOPR4624.JPG",
+ "n_ref": 2,
+ "n_det": 1,
+ "n_matched": 1,
+ "rows": {
+  "0": [
+   {
+    "image": "DB004_GOPR4624.JPG",
+    "label": "DCA",
+    "pred": "OTHERS",
+    "part": "A",
+    "long_side": 285.0
+   },
+   {
+    "image": "DB004_GOPR4624.JPG",
+    "label": "OTHERS",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ],
+  "1": [
+   {
+    "image": "DB004_GOPR4624.JPG",
+    "label": "DCA",
+    "pred": "OTHERS",
+    "part": "A",
+    "long_side": 285.0
+   },
+   {
+    "image": "DB004_GOPR4624.JPG",
+    "label": "OTHERS",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ],
+  "2": [
+   {
+    "image": "DB004_GOPR4624.JPG",
+    "label": "DCA",
+    "pred": "LC",
+    "part": "A",
+    "long_side": 285.0
+   },
+   {
+    "image": "DB004_GOPR4624.JPG",
+    "label": "OTHERS",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ]
+ },
+ "probs": {
+  "0": [
+   [
+    0.952581524848938,
+    0.9172324538230896,
+    0.021131830289959908,
+    0.00022626457212027162,
+    0.061409443616867065
+   ],
+   null
+  ],
+  "1": [
+   [
+    0.9618334174156189,
+    0.9778029918670654,
+    0.016653867438435555,
+    4.285947397875134e-06,
+    0.0055388486944139
+   ],
+   null
+  ],
+  "2": [
+   [
+    0.7823830842971802,
+    0.8928835391998291,
+    0.023535579442977905,
+    0.0003892059321515262,
+    0.08319161832332611
+   ],
+   null
+  ]
+ },
+ "ens_rows": [
+  {
+   "image": "DB004_GOPR4624.JPG",
+   "label": "DCA",
+   "pred": "OTHERS",
+   "part": "A",
+   "long_side": 285.0
+  },
+  {
+   "image": "DB004_GOPR4624.JPG",
+   "label": "OTHERS",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  }
+ ],
+ "ens_probs": [
+  [
+   0.7820069193840027,
+   0.8304316997528076,
+   0.08021683245897293,
+   0.0008490851032547653,
+   0.08850238472223282
+  ],
+  null
+ ]
+}

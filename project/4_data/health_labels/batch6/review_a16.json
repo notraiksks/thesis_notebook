@@ -1,0 +1,30 @@
+{
+ "batch": "batch6",
+ "part": "train",
+ "n": 1000,
+ "saved": 46,
+ "changed": 42,
+ "kept": 954,
+ "review_mode": "earlier label shown and pre-selected; a label saved only where Raiken changed or re-pressed it; the rest kept, by his statement that the batch is validated (Rai, V2-0251/V2-0256): a reconfirmation, not an independent second label",
+ "earlier_to_saved": {
+  "DC": {
+   "DC": 1,
+   "OTHERS": 5
+  },
+  "DCA": {
+   "LC": 2,
+   "OTHERS": 13
+  },
+  "LC": {
+   "OTHERS": 14
+  },
+  "OTHERS": {
+   "OTHERS": 3
+  },
+  "PB": {
+   "DC": 1,
+   "DCA": 2,
+   "OTHERS": 5
+  }
+ }
+}

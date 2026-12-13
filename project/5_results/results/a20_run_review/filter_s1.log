@@ -1,0 +1,12 @@
+[d7680fe660] epoch 1 loss 0.6079 val balanced_acc 0.7621
+[d7680fe660] epoch 2 loss 0.5067 val balanced_acc 0.7735
+[d7680fe660] epoch 3 loss 0.4451 val balanced_acc 0.8260
+[d7680fe660] epoch 4 loss 0.4065 val balanced_acc 0.7954
+[d7680fe660] epoch 5 loss 0.3704 val balanced_acc 0.7863
+[d7680fe660] epoch 6 loss 0.3306 val balanced_acc 0.7865
+[d7680fe660] epoch 7 loss 0.3097 val balanced_acc 0.8083
+[d7680fe660] epoch 8 loss 0.2971 val balanced_acc 0.8012
+[d7680fe660] epoch 9 loss 0.2875 val balanced_acc 0.8095
+[d7680fe660] epoch 10 loss 0.2511 val balanced_acc 0.8087
+[d7680fe660] epoch 11 loss 0.2361 val balanced_acc 0.8045
+SAVED filter 1 d7680fe660

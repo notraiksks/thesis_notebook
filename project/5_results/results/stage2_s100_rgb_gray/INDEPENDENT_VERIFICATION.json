@@ -1,0 +1,15 @@
+{
+  "verified": true,
+  "raw_sources_reloaded": true,
+  "producer_code_imported": false,
+  "rows": 1245,
+  "photos": 278,
+  "ensembles": {
+    "S100": 0.7896715937905869,
+    "RGB": 0.7908039065279389,
+    "Gray": 0.783114989033749
+  },
+  "all_confusions_and_class_f1_match": true,
+  "paired_bootstrap_intervals_match": true,
+  "draws": 2000
+}

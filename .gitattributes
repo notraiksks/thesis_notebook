@@ -1,0 +1,2 @@
+# Keep the copied records byte for byte
+project/** -text

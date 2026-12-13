@@ -1,0 +1,59 @@
+{
+ "kind": "A",
+ "key": "DB002_GOPR2998.JPG",
+ "n_ref": 1,
+ "n_det": 0,
+ "n_matched": 0,
+ "rows": {
+  "0": [
+   {
+    "image": "DB002_GOPR2998.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ],
+  "1": [
+   {
+    "image": "DB002_GOPR2998.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ],
+  "2": [
+   {
+    "image": "DB002_GOPR2998.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ]
+ },
+ "probs": {
+  "0": [
+   null
+  ],
+  "1": [
+   null
+  ],
+  "2": [
+   null
+  ]
+ },
+ "ens_rows": [
+  {
+   "image": "DB002_GOPR2998.JPG",
+   "label": "LC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  }
+ ],
+ "ens_probs": [
+  null
+ ]
+}

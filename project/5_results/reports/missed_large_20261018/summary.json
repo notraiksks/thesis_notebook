@@ -1,0 +1,19 @@
+{
+ "n_photos": 300,
+ "threshold": 0.44701,
+ "lo": 0.15,
+ "min_area": 0.05,
+ "n_regions": 183,
+ "n_photos_with_region": 125,
+ "n_regions_area_ge_0_10": 87,
+ "n_regions_area_ge_0_20": 39,
+ "regions_by_site_depth": {
+  "Coral-Garden|Deep": 15,
+  "Sapangan|Deep": 33,
+  "Coral-Garden|Shallow": 28,
+  "Giant-Clam|Shallow": 22,
+  "Harka-Piloto|Deep": 48,
+  "Harka-Piloto|Shallow": 37
+ },
+ "preds": "ops\\results\\batch1_lowconf\\preds.json"
+}

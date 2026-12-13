@@ -1,0 +1,40 @@
+{
+ "batch3": {
+  "DCA_present": 116,
+  "DC_present": 177,
+  "LC_present": 326,
+  "PB_present": 209,
+  "already_present": 487,
+  "copied": 341,
+  "skip_OTHERS": 172
+ },
+ "batch4": {
+  "DCA_present": 141,
+  "DC_present": 212,
+  "LC_present": 317,
+  "PB_present": 228,
+  "copied": 898,
+  "skip_OTHERS": 102
+ },
+ "batch5": {
+  "DCA_present": 135,
+  "DC_present": 209,
+  "LC_present": 348,
+  "PB_present": 209,
+  "copied": 901,
+  "skip_OTHERS": 99
+ },
+ "batch6": {
+  "DCA_present": 143,
+  "DC_present": 181,
+  "LC_present": 359,
+  "PB_present": 207,
+  "copied": 890,
+  "skip_OTHERS": 110
+ },
+ "batch3_repeats_report_only": {
+  "in_newer_label_folder": 40,
+  "in_other_folder": 4,
+  "newer_OTHERS": 16
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "score": {
+  "split": "det_val",
+  "mode": "whole",
+  "protocol": false,
+  "conf": 0.24361,
+  "threshold_rule": "max pooled F1 on this split",
+  "recall": 0.3261,
+  "precision": 0.6522,
+  "f1": 0.4348,
+  "ap50": 0.3443,
+  "n_images": 10,
+  "n_gt": 184.0,
+  "ci95": {
+   "recall": [
+    0.2435,
+    0.4385
+   ],
+   "precision": [
+    0.5172,
+    0.7711
+   ],
+   "f1": [
+    0.3481,
+    0.5203
+   ]
+  }
+ },
+ "protocol": {
+  "split": "det_val",
+  "mode": "whole",
+  "protocol": true,
+  "conf": 0.24361,
+  "threshold_rule": "max pooled F1 on this split",
+  "recall": 0.3261,
+  "precision": 0.6522,
+  "f1": 0.4348,
+  "ap50": 0.3443,
+  "n_images": 10,
+  "n_gt": 184.0,
+  "ci95": {
+   "recall": [
+    0.2435,
+    0.4385
+   ],
+   "precision": [
+    0.5172,
+    0.7711
+   ],
+   "f1": [
+    0.3481,
+    0.5203
+   ]
+  }
+ }
+}

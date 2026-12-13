@@ -1,0 +1,9 @@
+{
+  "point_scores": "MATCH",
+  "confusions": "MATCH",
+  "per_class_f1": "MATCH",
+  "paired_photo_cis": "MATCH",
+  "applied_rows": "MATCH",
+  "raw_predictions_used": true,
+  "producer_not_imported": true
+}

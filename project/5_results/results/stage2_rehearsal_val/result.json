@@ -1,0 +1,819 @@
+{
+ "split": "stage2_val (rehearsal)",
+ "started_at": "2026-10-26T11:35:55",
+ "resumed_at": [
+  "2026-10-26T11:41:46"
+ ],
+ "cpu": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+ "rehearsal": true,
+ "config": "final_stage2.json",
+ "config_hash": "ec3a352fb8",
+ "views": "D8",
+ "classifier_device": "cpu",
+ "detector_device": "cpu",
+ "runner_sha256": "6c9a02047a2355d22ad87213bd10aab3720b1c160172bb26acf5c410832e9c7f",
+ "unit_b": 32,
+ "limit_images": 1,
+ "torch": "2.14.1+cu130",
+ "device_name": "cpu",
+ "answer_keys_sha256": null,
+ "finished_at": "2026-10-26T11:42:51",
+ "n_unmatched_detections": 5,
+ "part_a": {
+  "per_seed": {
+   "0": {
+    "macro_f1": 0.35,
+    "f1": {
+     "LC": 0.4,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.0
+    },
+    "recall_matched": {
+     "LC": 1.0,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.0,
+     "OTHERS": NaN
+    },
+    "recall_end_to_end": {
+     "LC": 1.0,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.0,
+     "OTHERS": NaN
+    },
+    "coral_rejected": 0.0,
+    "others_rejected": NaN,
+    "n_ref": 5,
+    "n_matched": 5,
+    "confusion": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "1": {
+    "macro_f1": 0.5,
+    "f1": {
+     "LC": 0.6666666666666666,
+     "PB": 0.6666666666666666,
+     "DC": 0.0,
+     "DCA": 0.6666666666666666
+    },
+    "recall_matched": {
+     "LC": 1.0,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.5,
+     "OTHERS": NaN
+    },
+    "recall_end_to_end": {
+     "LC": 1.0,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.5,
+     "OTHERS": NaN
+    },
+    "coral_rejected": 0.0,
+    "others_rejected": NaN,
+    "n_ref": 5,
+    "n_matched": 5,
+    "confusion": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "2": {
+    "macro_f1": 0.29166666666666663,
+    "f1": {
+     "LC": 0.5,
+     "PB": 0.6666666666666666,
+     "DC": 0.0,
+     "DCA": 0.0
+    },
+    "recall_matched": {
+     "LC": 1.0,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.0,
+     "OTHERS": NaN
+    },
+    "recall_end_to_end": {
+     "LC": 1.0,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.0,
+     "OTHERS": NaN
+    },
+    "coral_rejected": 0.0,
+    "others_rejected": NaN,
+    "n_ref": 5,
+    "n_matched": 5,
+    "confusion": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "mean": {
+   "macro_f1": 0.3806,
+   "macro_f1_sd": 0.1075,
+   "e2e_mean_recall_health": 0.5417
+  },
+  "ci95": {
+   "macro_f1": [
+    0.3806,
+    0.3806
+   ],
+   "e2e_mean_recall_health": [
+    0.5417,
+    0.5417
+   ]
+  },
+  "n_reference": 5,
+  "n_scored": 5,
+  "ensemble": {
+   "scores": {
+    "macro_f1": 0.29166666666666663,
+    "f1": {
+     "LC": 0.5,
+     "PB": 0.6666666666666666,
+     "DC": 0.0,
+     "DCA": 0.0
+    },
+    "recall_matched": {
+     "LC": 1.0,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.0,
+     "OTHERS": NaN
+    },
+    "recall_end_to_end": {
+     "LC": 1.0,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.0,
+     "OTHERS": NaN
+    },
+    "coral_rejected": 0.0,
+    "others_rejected": NaN,
+    "n_ref": 5,
+    "n_matched": 5,
+    "confusion": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ci95": {
+    "macro_f1": [
+     0.2917,
+     0.2917
+    ],
+    "e2e_mean_recall_health": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "part_b": {
+  "per_seed": {
+   "0": {
+    "macro_f1": 0.35,
+    "f1": {
+     "LC": 0.4,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.0
+    },
+    "recall_matched": {
+     "LC": 1.0,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.0,
+     "OTHERS": NaN
+    },
+    "recall_end_to_end": {
+     "LC": 1.0,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.0,
+     "OTHERS": NaN
+    },
+    "coral_rejected": 0.0,
+    "others_rejected": NaN,
+    "n_ref": 5,
+    "n_matched": 5,
+    "confusion": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "1": {
+    "macro_f1": 0.5,
+    "f1": {
+     "LC": 0.6666666666666666,
+     "PB": 0.6666666666666666,
+     "DC": 0.0,
+     "DCA": 0.6666666666666666
+    },
+    "recall_matched": {
+     "LC": 1.0,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.5,
+     "OTHERS": NaN
+    },
+    "recall_end_to_end": {
+     "LC": 1.0,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.5,
+     "OTHERS": NaN
+    },
+    "coral_rejected": 0.0,
+    "others_rejected": NaN,
+    "n_ref": 5,
+    "n_matched": 5,
+    "confusion": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "2": {
+    "macro_f1": 0.29166666666666663,
+    "f1": {
+     "LC": 0.5,
+     "PB": 0.6666666666666666,
+     "DC": 0.0,
+     "DCA": 0.0
+    },
+    "recall_matched": {
+     "LC": 1.0,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.0,
+     "OTHERS": NaN
+    },
+    "recall_end_to_end": {
+     "LC": 1.0,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.0,
+     "OTHERS": NaN
+    },
+    "coral_rejected": 0.0,
+    "others_rejected": NaN,
+    "n_ref": 5,
+    "n_matched": 5,
+    "confusion": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "mean": {
+   "macro_f1": 0.3806,
+   "macro_f1_sd": 0.1075,
+   "e2e_mean_recall_health": 0.5417
+  },
+  "ci95": {
+   "macro_f1": [
+    0.3806,
+    0.3806
+   ],
+   "e2e_mean_recall_health": [
+    0.5417,
+    0.5417
+   ]
+  },
+  "n_reference": 5,
+  "n_scored": 5,
+  "ensemble": {
+   "scores": {
+    "macro_f1": 0.29166666666666663,
+    "f1": {
+     "LC": 0.5,
+     "PB": 0.6666666666666666,
+     "DC": 0.0,
+     "DCA": 0.0
+    },
+    "recall_matched": {
+     "LC": 1.0,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.0,
+     "OTHERS": NaN
+    },
+    "recall_end_to_end": {
+     "LC": 1.0,
+     "PB": 1.0,
+     "DC": 0.0,
+     "DCA": 0.0,
+     "OTHERS": NaN
+    },
+    "coral_rejected": 0.0,
+    "others_rejected": NaN,
+    "n_ref": 5,
+    "n_matched": 5,
+    "confusion": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ci95": {
+    "macro_f1": [
+     0.2917,
+     0.2917
+    ],
+    "e2e_mean_recall_health": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "per_seed": {
+  "0": {
+   "macro_f1": 0.35,
+   "f1": {
+    "LC": 0.4,
+    "PB": 1.0,
+    "DC": 0.0,
+    "DCA": 0.0
+   },
+   "recall_matched": {
+    "LC": 1.0,
+    "PB": 1.0,
+    "DC": 0.0,
+    "DCA": 0.0,
+    "OTHERS": NaN
+   },
+   "recall_end_to_end": {
+    "LC": 1.0,
+    "PB": 1.0,
+    "DC": 0.0,
+    "DCA": 0.0,
+    "OTHERS": NaN
+   },
+   "coral_rejected": 0.0,
+   "others_rejected": NaN,
+   "n_ref": 5,
+   "n_matched": 5,
+   "confusion": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "1": {
+   "macro_f1": 0.5,
+   "f1": {
+    "LC": 0.6666666666666666,
+    "PB": 0.6666666666666666,
+    "DC": 0.0,
+    "DCA": 0.6666666666666666
+   },
+   "recall_matched": {
+    "LC": 1.0,
+    "PB": 1.0,
+    "DC": 0.0,
+    "DCA": 0.5,
+    "OTHERS": NaN
+   },
+   "recall_end_to_end": {
+    "LC": 1.0,
+    "PB": 1.0,
+    "DC": 0.0,
+    "DCA": 0.5,
+    "OTHERS": NaN
+   },
+   "coral_rejected": 0.0,
+   "others_rejected": NaN,
+   "n_ref": 5,
+   "n_matched": 5,
+   "confusion": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "2": {
+   "macro_f1": 0.29166666666666663,
+   "f1": {
+    "LC": 0.5,
+    "PB": 0.6666666666666666,
+    "DC": 0.0,
+    "DCA": 0.0
+   },
+   "recall_matched": {
+    "LC": 1.0,
+    "PB": 1.0,
+    "DC": 0.0,
+    "DCA": 0.0,
+    "OTHERS": NaN
+   },
+   "recall_end_to_end": {
+    "LC": 1.0,
+    "PB": 1.0,
+    "DC": 0.0,
+    "DCA": 0.0,
+    "OTHERS": NaN
+   },
+   "coral_rejected": 0.0,
+   "others_rejected": NaN,
+   "n_ref": 5,
+   "n_matched": 5,
+   "confusion": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ "mean": {
+  "macro_f1": 0.3806,
+  "macro_f1_sd": 0.1075,
+  "e2e_mean_recall_health": 0.5417
+ },
+ "ci95": {
+  "macro_f1": [
+   0.3806,
+   0.3806
+  ],
+  "e2e_mean_recall_health": [
+   0.5417,
+   0.5417
+  ]
+ },
+ "n_reference": 5,
+ "n_matched": 5,
+ "headline_macro_f1": 0.2917,
+ "parity": {
+  "n_boxes": 5,
+  "max_abs_diff_p_others": 0.0,
+  "max_abs_diff_health": 0.0,
+  "same_prediction_share": 1.0,
+  "note": "ensemble probabilities of the same labelled boxes via the photo (detector, re-crop) and via the stored crop"
+ }
+}

@@ -1,0 +1,52 @@
+[1/40] DB001_GOPR2952.JPG: 22 reference boxes, 15 detections, 8 matched | 0.1 min, ~3 min left (+ scoring)
+[2/40] DB002_GOPR2998.JPG: 1 reference boxes, 0 detections, 0 matched | 0.1 min, ~4 min left (+ scoring)
+[3/40] DB003_GOPR4577.JPG: 1 reference boxes, 0 detections, 0 matched | 0.1 min, ~4 min left (+ scoring)
+[4/40] DB004_GOPR4624.JPG: 2 reference boxes, 1 detections, 1 matched | 0.1 min, ~5 min left (+ scoring)
+[5/40] DB005_GOPR3426.JPG: 24 reference boxes, 25 detections, 15 matched | 0.2 min, ~3 min left (+ scoring)
+[6/40] DB006_GOPR3469.JPG: 24 reference boxes, 16 detections, 11 matched | 0.2 min, ~2 min left (+ scoring)
+[7/40] DB007_GOPR3493.JPG: 7 reference boxes, 5 detections, 2 matched | 0.2 min, ~2 min left (+ scoring)
+[8/40] DB008_GOPR4395.JPG: 7 reference boxes, 12 detections, 7 matched | 0.2 min, ~2 min left (+ scoring)
+[9/40] DB009_GOPR4424.JPG: 16 reference boxes, 19 detections, 10 matched | 0.2 min, ~2 min left (+ scoring)
+[10/40] DB010_GOPR4491.JPG: 11 reference boxes, 8 detections, 5 matched | 0.3 min, ~2 min left (+ scoring)
+[11/40] DB011_GOPR3702.JPG: 43 reference boxes, 35 detections, 27 matched | 0.3 min, ~2 min left (+ scoring)
+[12/40] DB012_GOPR3760.JPG: 33 reference boxes, 26 detections, 17 matched | 0.4 min, ~2 min left (+ scoring)
+[13/40] DB013_GOPR3829.JPG: 32 reference boxes, 33 detections, 22 matched | 0.4 min, ~1 min left (+ scoring)
+[14/40] DB014_GOPR5511.JPG: 47 reference boxes, 38 detections, 32 matched | 0.5 min, ~1 min left (+ scoring)
+[15/40] DB015_GOPR5568.JPG: 46 reference boxes, 38 detections, 30 matched | 0.5 min, ~1 min left (+ scoring)
+[16/40] DB016_GOPR3312.JPG: 10 reference boxes, 18 detections, 4 matched | 0.5 min, ~1 min left (+ scoring)
+[17/40] DB017_GOPR3325.JPG: 13 reference boxes, 15 detections, 6 matched | 0.5 min, ~1 min left (+ scoring)
+[18/40] DB018_P7031680.JPG: 15 reference boxes, 5 detections, 3 matched | 0.6 min, ~1 min left (+ scoring)
+[19/40] DB019_GOPR4791.JPG: 7 reference boxes, 6 detections, 4 matched | 0.6 min, ~1 min left (+ scoring)
+[20/40] DB020_GOPR5085.JPG: 30 reference boxes, 18 detections, 13 matched | 0.6 min, ~1 min left (+ scoring)
+[21/40] Part B crops 1-32 of 636 | 0.7 min, ~1 min left (+ scoring)
+[22/40] Part B crops 33-64 of 636 | 0.7 min, ~1 min left (+ scoring)
+[23/40] Part B crops 65-96 of 636 | 0.7 min, ~1 min left (+ scoring)
+[24/40] Part B crops 97-128 of 636 | 0.8 min, ~1 min left (+ scoring)
+[25/40] Part B crops 129-160 of 636 | 0.8 min, ~1 min left (+ scoring)
+[26/40] Part B crops 161-192 of 636 | 0.8 min, ~1 min left (+ scoring)
+[27/40] Part B crops 193-224 of 636 | 0.9 min, ~1 min left (+ scoring)
+[28/40] Part B crops 225-256 of 636 | 0.9 min, ~1 min left (+ scoring)
+[29/40] Part B crops 257-288 of 636 | 1.0 min, ~0 min left (+ scoring)
+[30/40] Part B crops 289-320 of 636 | 1.0 min, ~0 min left (+ scoring)
+[31/40] Part B crops 321-352 of 636 | 1.0 min, ~0 min left (+ scoring)
+[32/40] Part B crops 353-384 of 636 | 1.1 min, ~0 min left (+ scoring)
+[33/40] Part B crops 385-416 of 636 | 1.1 min, ~0 min left (+ scoring)
+[34/40] Part B crops 417-448 of 636 | 1.1 min, ~0 min left (+ scoring)
+[35/40] Part B crops 449-480 of 636 | 1.2 min, ~0 min left (+ scoring)
+[36/40] Part B crops 481-512 of 636 | 1.2 min, ~0 min left (+ scoring)
+[37/40] Part B crops 513-544 of 636 | 1.2 min, ~0 min left (+ scoring)
+[38/40] Part B crops 545-576 of 636 | 1.3 min, ~0 min left (+ scoring)
+[39/40] Part B crops 577-608 of 636 | 1.3 min, ~0 min left (+ scoring)
+[40/40] Part B crops 609-636 of 636 | 1.4 min, ~0 min left (+ scoring)
+predictions saved; scoring (bootstrap) ...
+{
+ "split": "Stage 2 test: Part A det_test (20 images) + Part B (A10)",
+ "views": "D8",
+ "n_reference": 391,
+ "n_matched": 217,
+ "headline_macro_f1": 0.724,
+ "a10_verdict": "PASS",
+ "n_lt224": 138
+}
+
+[watchdog] job ended rc=0 after 735 s; releasing the runtime

@@ -1,0 +1,9 @@
+{
+  "completed_runs_verified": 9,
+  "all_completed_file_hashes_match": true,
+  "actual_zip_hash_verified": "53a7b3db5f59569316fa81b0512c1d30fbb3463b868f07da63e25a6368423f62",
+  "changed_members_verified": 372,
+  "all_actual_zip_member_hashes_verified": 8857,
+  "actual_test_image_bytes_in_previously_inspected_archive": 370,
+  "chronology_proves_training_use": false
+}

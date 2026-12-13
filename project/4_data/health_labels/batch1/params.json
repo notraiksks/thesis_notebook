@@ -1,0 +1,21 @@
+{
+ "run_id": "1a74128a7c",
+ "conf": 0.44701,
+ "pad": 0.1,
+ "view_pad": 0.75,
+ "per_cell": 25,
+ "per_image": 4,
+ "shared_each": 50,
+ "seed": 20261018,
+ "inference": {
+  "mode": "whole",
+  "imgsz": 1280,
+  "tta": false,
+  "device": "cpu",
+  "why_cpu": "det_test images stay on the laptop (never packed to Drive); thresholds re-derived on CPU det_val predictions by the same max pooled F1 rule; CPU and GPU det_val recall identical for all 3 seeds"
+ },
+ "final_detector_sha256": "5f0dbadf735c7c2b9bee497661265e58ce24771811bd93fc0ffaec32d735e800",
+ "n_images": 300,
+ "n_boxes": 5637,
+ "n_selected": 1049
+}

@@ -1,0 +1,14 @@
+{
+ "amendment": "A11",
+ "detector_run": "1a74128a7c",
+ "conf": 0.44701,
+ "device": "cpu",
+ "pad": 0.1,
+ "seed": 20261024,
+ "per_photo": "all",
+ "labeller": "Matthew (A), blind, mixed with the other part",
+ "n_photos": 43,
+ "n_boxes": 848,
+ "n_selected": 848,
+ "photos_with_boxes": 41
+}

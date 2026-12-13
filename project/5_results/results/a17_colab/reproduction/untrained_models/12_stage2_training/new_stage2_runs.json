@@ -1,0 +1,44 @@
+[
+ {
+  "model": "filter",
+  "seed": 0,
+  "run": "9c2953e9d1",
+  "weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/9c2953e9d1/best.pt",
+  "weights_sha256": "4b1c081e6fe70bdeaa1b03e97871fe2a8f980e1676c985930d48f55e779c65bf"
+ },
+ {
+  "model": "health",
+  "seed": 0,
+  "run": "4362365154",
+  "weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/4362365154/best.pt",
+  "weights_sha256": "8e7ff6caf42258510a15e273dca6d1e3042abd057c42f730fc6e1f050f1b6e48"
+ },
+ {
+  "model": "filter",
+  "seed": 1,
+  "run": "b294629edf",
+  "weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/b294629edf/best.pt",
+  "weights_sha256": "f1a63b6d0df56ef3d44d00de8a389224bd370b753e5f24e62e073d0b53f467bb"
+ },
+ {
+  "model": "health",
+  "seed": 1,
+  "run": "5b55ca5642",
+  "weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/5b55ca5642/best.pt",
+  "weights_sha256": "2f38e97f0b260dc687c14119dc1d059498696910c6087fd9bda366851068ea4d"
+ },
+ {
+  "model": "filter",
+  "seed": 2,
+  "run": "8611b794bb",
+  "weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/8611b794bb/best.pt",
+  "weights_sha256": "ff74ec1ef531a59da4b53e00c741d9b5e6482dec5909572e063d59182742dcd9"
+ },
+ {
+  "model": "health",
+  "seed": 2,
+  "run": "c01524d035",
+  "weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/c01524d035/best.pt",
+  "weights_sha256": "33cc957dcff86eab9bf93f417b542a127d119c23aea0753bed23e847c5765d5a"
+ }
+]

@@ -1,0 +1,7 @@
+run_id,task,seed,labels,labels_sha256,n_train,n_val,epochs_run,best_epoch,val_metric,val_selected_max,val_last,seconds,device,finished_at,variant
+9c2953e9d1,filter,0,data/stage2-crops/b18/labels_consensus.csv,4806ab42637bb85ad9b8ea576ee09f42b8fd0125b4cbf68e63fe2db219ffefb8,6867,1258,14,6,balanced_acc,0.8057,0.7843,573.9,cuda:0,2026-11-07T06:01:00,base
+4362365154,health,0,data/stage2-crops/b18/labels_consensus.csv,4806ab42637bb85ad9b8ea576ee09f42b8fd0125b4cbf68e63fe2db219ffefb8,6165,1090,12,4,macro_f1,0.7612,0.7434,443.1,cuda:0,2026-11-07T06:08:25,base
+b294629edf,filter,1,data/stage2-crops/b18/labels_consensus.csv,4806ab42637bb85ad9b8ea576ee09f42b8fd0125b4cbf68e63fe2db219ffefb8,6867,1258,14,6,balanced_acc,0.8179,0.7959,572.9,cuda:0,2026-11-07T06:17:59,base
+5b55ca5642,health,1,data/stage2-crops/b18/labels_consensus.csv,4806ab42637bb85ad9b8ea576ee09f42b8fd0125b4cbf68e63fe2db219ffefb8,6165,1090,13,5,macro_f1,0.7663,0.7353,480.7,cuda:0,2026-11-07T06:26:01,base
+8611b794bb,filter,2,data/stage2-crops/b18/labels_consensus.csv,4806ab42637bb85ad9b8ea576ee09f42b8fd0125b4cbf68e63fe2db219ffefb8,6867,1258,14,6,balanced_acc,0.8041,0.7643,572.2,cuda:0,2026-11-07T06:35:35,base
+c01524d035,health,2,data/stage2-crops/b18/labels_consensus.csv,4806ab42637bb85ad9b8ea576ee09f42b8fd0125b4cbf68e63fe2db219ffefb8,6165,1090,13,5,macro_f1,0.7719,0.7534,480.6,cuda:0,2026-11-07T06:43:37,base

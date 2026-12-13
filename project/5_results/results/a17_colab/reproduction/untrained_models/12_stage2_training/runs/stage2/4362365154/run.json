@@ -1,0 +1,94 @@
+{
+ "run_id": "4362365154",
+ "task": "health",
+ "recipe": {
+  "arch": "resnet50",
+  "weights": "IMAGENET1K_V2",
+  "imgsz": 224,
+  "optimizer": "AdamW",
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "batch": 32,
+  "epochs": 40,
+  "patience": 8,
+  "class_weights": "inverse_frequency",
+  "aug": "flip+rot90+affine(0.05,0.9-1.1)+bc0.1"
+ },
+ "labels": "data/stage2-crops/b18/labels_consensus.csv",
+ "labels_sha256": "4806ab42637bb85ad9b8ea576ee09f42b8fd0125b4cbf68e63fe2db219ffefb8",
+ "seed": 0,
+ "crops_csv_sha256": null,
+ "start_weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+ "variant": "base",
+ "classes": [
+  "LC",
+  "PB",
+  "DC",
+  "DCA"
+ ],
+ "n_train": 6165,
+ "n_val": 1090,
+ "train_counts": [
+  2136,
+  1610,
+  1503,
+  916
+ ],
+ "val_counts": [
+  456,
+  277,
+  198,
+  159
+ ],
+ "epochs_run": 12,
+ "best_epoch": 4,
+ "val_metric": "macro_f1",
+ "val_selected_max": 0.7612,
+ "val_last": 0.7434,
+ "val": {
+  "macro_f1": 0.7612372396042734,
+  "balanced_acc": 0.7733563158028722,
+  "acc": 0.7651376146788991,
+  "recall": [
+   0.7895,
+   0.6354,
+   0.8384,
+   0.8302
+  ],
+  "confusion": [
+   [
+    360,
+    47,
+    6,
+    43
+   ],
+   [
+    58,
+    176,
+    30,
+    13
+   ],
+   [
+    2,
+    26,
+    166,
+    4
+   ],
+   [
+    19,
+    7,
+    1,
+    132
+   ]
+  ]
+ },
+ "val_note": "val_selected_max is the maximum over epochs on the same val data used for early stopping: optimistic, not a generalisation estimate",
+ "device": "cuda:0",
+ "gpu": "NVIDIA L4",
+ "torchvision": "0.29.1+cu130",
+ "seconds": 443.1,
+ "torch": "2.14.1+cu130",
+ "smoke": false,
+ "finished_at": "2026-11-07T06:08:25",
+ "best_weights": "runs/stage2/4362365154/best.pt"
+}

@@ -1,0 +1,43 @@
+{
+  "log_entry": "V2-0290",
+  "amendment": "A20",
+  "offline_tests": 12,
+  "offline_tests_passed": true,
+  "regressions": [
+    "batch9",
+    "apply_matthew_review",
+    "environment10",
+    "synthetic_stage2_e2e3"
+  ],
+  "independent": {
+    "train": {
+      "DC": 1503,
+      "DCA": 916,
+      "LC": 2549,
+      "OTHERS": 1021,
+      "PB": 1610
+    },
+    "val": {
+      "DC": 180,
+      "DCA": 155,
+      "LC": 452,
+      "OTHERS": 194,
+      "PB": 264
+    },
+    "used": 8844,
+    "validation_photos": 278,
+    "stage2_test_overlap": 0,
+    "training_any_test_overlap": 0,
+    "detector_A8_test_validation_overlap": 46,
+    "fully_decoded_jpegs": 8844
+  },
+  "zip_sha256": "39b44a6f4e5e958b9ddc7cff2848b1df6c12f11feeef451fdcdec1bb5c78386f",
+  "zip_bytes": 1198860004,
+  "notebook_sha256": "cc0e53ebc434764f371718c27257091e231c1160d42fa0fe998a5191b3addb9b",
+  "gpu_integration_run": false,
+  "uploaded_to_drive": false,
+  "estimate_serial_l4_hours": [
+    1.9,
+    2.3
+  ]
+}

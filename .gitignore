@@ -1,4 +1,4 @@
-# The Stage 2 test answer key (a label for every test patch) stays on the project laptop and is never pushed.
+# Test predictions of an earlier setup that the final notebooks do not use. The test answer keys are in project/ (private repository).
 records/results/stage2_test/predictions_*.csv
 # Python and Jupyter leftovers
 __pycache__/

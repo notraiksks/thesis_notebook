@@ -1,0 +1,8 @@
+[
+  {
+    "AllowedOrigins": ["https://coral-dac.vercel.app", "http://localhost:3000"],
+    "AllowedMethods": ["PUT"],
+    "AllowedHeaders": ["Content-Type"],
+    "MaxAgeSeconds": 3600
+  }
+]

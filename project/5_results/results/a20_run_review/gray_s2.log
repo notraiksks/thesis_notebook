@@ -1,0 +1,16 @@
+[a9a21831ee] epoch 1 loss 0.8732 val macro_f1 0.7363
+[a9a21831ee] epoch 2 loss 0.6163 val macro_f1 0.7755
+[a9a21831ee] epoch 3 loss 0.5518 val macro_f1 0.7832
+[a9a21831ee] epoch 4 loss 0.5003 val macro_f1 0.7823
+[a9a21831ee] epoch 5 loss 0.4489 val macro_f1 0.8088
+[a9a21831ee] epoch 6 loss 0.4275 val macro_f1 0.7963
+[a9a21831ee] epoch 7 loss 0.3803 val macro_f1 0.8150
+[a9a21831ee] epoch 8 loss 0.3503 val macro_f1 0.8081
+[a9a21831ee] epoch 9 loss 0.3140 val macro_f1 0.7572
+[a9a21831ee] epoch 10 loss 0.3011 val macro_f1 0.7987
+[a9a21831ee] epoch 11 loss 0.2680 val macro_f1 0.8059
+[a9a21831ee] epoch 12 loss 0.2515 val macro_f1 0.8012
+[a9a21831ee] epoch 13 loss 0.2439 val macro_f1 0.7884
+[a9a21831ee] epoch 14 loss 0.2090 val macro_f1 0.7945
+[a9a21831ee] epoch 15 loss 0.1909 val macro_f1 0.8031
+SAVED gray 2 a9a21831ee

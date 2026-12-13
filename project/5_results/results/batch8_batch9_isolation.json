@@ -1,0 +1,15 @@
+{
+  "batch8": 1268,
+  "batch8_labels": {
+    "DC": 535,
+    "PB": 487,
+    "DCA": 246
+  },
+  "batch9": 732,
+  "batch9_labels": {
+    "LC": 413,
+    "OTHERS": 319
+  },
+  "crop_overlap": 0,
+  "mixed_batch8_archive_created": false
+}

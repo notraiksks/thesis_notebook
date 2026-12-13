@@ -1,0 +1,44 @@
+{
+ "n": 100,
+ "raw_agreement": 0.83,
+ "kappa_6": 0.7788,
+ "n_both_health": 86,
+ "kappa_health": 0.7893,
+ "confusion": {
+  "DC": {
+   "DC": 15,
+   "DCA": 0,
+   "LC": 0,
+   "OTHERS": 1,
+   "PB": 1
+  },
+  "DCA": {
+   "DC": 1,
+   "DCA": 11,
+   "LC": 2,
+   "OTHERS": 1,
+   "PB": 0
+  },
+  "LC": {
+   "DC": 0,
+   "DCA": 2,
+   "LC": 31,
+   "OTHERS": 1,
+   "PB": 2
+  },
+  "OTHERS": {
+   "DC": 0,
+   "DCA": 1,
+   "LC": 0,
+   "OTHERS": 10,
+   "PB": 0
+  },
+  "PB": {
+   "DC": 3,
+   "DCA": 1,
+   "LC": 1,
+   "OTHERS": 0,
+   "PB": 16
+  }
+ }
+}

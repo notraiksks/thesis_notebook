@@ -1,0 +1,59 @@
+{
+ "_status": "FROZEN 2026-10-18 (G7 approved by Rai in chat: 'Freeze it'; V2-0042). Its sha256[:10] is the config_hash for APPROVE V2 TEST <config_hash>. Never edited after the freeze.",
+ "selected_by": "preregistration_v2.json selection rule + amendments A1-A7 on det_val (quadrat val tie-break); A7 result V2-0040",
+ "preregistration_sha256": "eba64770a57416153be1e07f40b68a11fd8e709bcf0c6b64ad9d39c28ae1fd09",
+ "model": "yolov8m.pt (COCO-pretrained, Ultralytics 8.4.173)",
+ "recipe": "ops/configs/detector/baseline_1280_m.json",
+ "recipe_sha256": "f466f82fd93365fc1169804fde81f1266064c03007dcf21b70e1217bf2244104",
+ "training_data": "data/detector-armD3x/data.yaml = data/detector + data/detector-tint + (data/detector-armC + data/detector-armD) x3",
+ "training_data_manifest_sha256": "23b6a75d964bf748f5a29959ac65145fb5556b75bff7024072e9d80f3defa185",
+ "train_imgsz": 1280,
+ "trained_on": "colab_l4",
+ "inference": {
+  "mode": "whole",
+  "imgsz": 1280,
+  "tta": false,
+  "device": "cpu",
+  "why_cpu": "det_test images stay on the laptop (never packed to Drive); thresholds re-derived on CPU det_val predictions by the same max pooled F1 rule; CPU and GPU det_val recall identical for all 3 seeds"
+ },
+ "threshold_rule": "per seed, the confidence that maximises pooled F1 on det_val (CPU predictions); applied unchanged to det_test",
+ "seeds": [
+  {
+   "run_id": "1a74128a7c",
+   "seed": 0,
+   "weights": "runs/detector/1a74128a7c/weights/best.pt",
+   "weights_sha256": "a9d2ce5fc57d442b659fad2b04d153b35113aceccc4c7b1306253f76fab176d5",
+   "det_val_threshold": 0.44701,
+   "det_val_threshold_gpu": 0.44718,
+   "resumed": false
+  },
+  {
+   "run_id": "e835929ef5",
+   "seed": 1,
+   "weights": "runs/detector/e835929ef5/weights/best.pt",
+   "weights_sha256": "f042c1f3f2cf0aaccf7acaf040677b2146db4cf12e430f34c9211dbfd77345b8",
+   "det_val_threshold": 0.41334,
+   "det_val_threshold_gpu": 0.4127,
+   "resumed": false
+  },
+  {
+   "run_id": "d2bd330e83",
+   "seed": 2,
+   "weights": "runs/detector/d2bd330e83/weights/best.pt",
+   "weights_sha256": "f8111910997fef29b51f6a95b6a4faf785e9dcb687b5b673bc7596b6b024f397",
+   "det_val_threshold": 0.3452,
+   "det_val_threshold_gpu": 0.34456,
+   "resumed": true
+  }
+ ],
+ "det_val_cpu": {
+  "recall": [
+   0.6576,
+   0.6467,
+   0.6793
+  ],
+  "recall_mean": 0.6612
+ },
+ "success_target_recall": 0.6,
+ "headline": "mean det_test recall over the 3 seeds, 95% image-bootstrap CI (2,000 resamples), each seed reported"
+}

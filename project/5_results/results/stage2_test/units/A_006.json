@@ -1,0 +1,299 @@
+{
+ "kind": "A",
+ "key": "DB007_GOPR3493.JPG",
+ "n_ref": 7,
+ "n_det": 5,
+ "n_matched": 2,
+ "rows": {
+  "0": [
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "LC",
+    "pred": "PB",
+    "part": "A",
+    "long_side": 394.0
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "DC",
+    "pred": "PB",
+    "part": "A",
+    "long_side": 331.0
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ],
+  "1": [
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "LC",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 394.0
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "DC",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 331.0
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ],
+  "2": [
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "LC",
+    "pred": "DC",
+    "part": "A",
+    "long_side": 394.0
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "DC",
+    "pred": "PB",
+    "part": "A",
+    "long_side": 331.0
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB007_GOPR3493.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ]
+ },
+ "probs": {
+  "0": [
+   [
+    0.0022419162560254335,
+    0.06331169605255127,
+    0.6836277842521667,
+    0.20003940165042877,
+    0.053021177649497986
+   ],
+   null,
+   null,
+   null,
+   [
+    0.0002952430222649127,
+    0.01823301985859871,
+    0.666792094707489,
+    0.30470797419548035,
+    0.01026686280965805
+   ],
+   null,
+   null
+  ],
+  "1": [
+   [
+    0.010656693018972874,
+    0.013309469446539879,
+    0.10895749181509018,
+    0.7359004020690918,
+    0.1418326050043106
+   ],
+   null,
+   null,
+   null,
+   [
+    6.896493141539395e-05,
+    0.007203400135040283,
+    0.08445490151643753,
+    0.9061105251312256,
+    0.0022311231587082148
+   ],
+   null,
+   null
+  ],
+  "2": [
+   [
+    1.5626445019734092e-05,
+    0.04940181225538254,
+    0.3596052825450897,
+    0.5851260423660278,
+    0.00586688844487071
+   ],
+   null,
+   null,
+   null,
+   [
+    2.594906254671514e-05,
+    0.21396222710609436,
+    0.47268491983413696,
+    0.27821165323257446,
+    0.035141199827194214
+   ],
+   null,
+   null
+  ]
+ },
+ "ens_rows": [
+  {
+   "image": "DB007_GOPR3493.JPG",
+   "label": "LC",
+   "pred": "PB",
+   "part": "A",
+   "long_side": 394.0
+  },
+  {
+   "image": "DB007_GOPR3493.JPG",
+   "label": "PB",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB007_GOPR3493.JPG",
+   "label": "DCA",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB007_GOPR3493.JPG",
+   "label": "DCA",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB007_GOPR3493.JPG",
+   "label": "DC",
+   "pred": "PB",
+   "part": "A",
+   "long_side": 331.0
+  },
+  {
+   "image": "DB007_GOPR3493.JPG",
+   "label": "DC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB007_GOPR3493.JPG",
+   "label": "PB",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  }
+ ],
+ "ens_probs": [
+  [
+   0.0029679236467927694,
+   0.059398192912340164,
+   0.42723214626312256,
+   0.3766445219516754,
+   0.13672508299350739
+  ],
+  null,
+  null,
+  null,
+  [
+   0.0011729139368981123,
+   0.09573886543512344,
+   0.44325530529022217,
+   0.44121310114860535,
+   0.019792689010500908
+  ],
+  null,
+  null
+ ]
+}

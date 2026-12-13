@@ -1,0 +1,76 @@
+{
+ "_status": "ADOPTED 2026-11-03 by Rai as the A8 detector claim ('Let's adopt that workflow in our A8'; ops/LOG.md V2-0221). E3x combined = the 3 frozen A8 detectors (final_detector_a8.json, unchanged) combined into one. It was added AFTER the single A8 test (V2-0203) and scored on the same 30 test photos in the exploration branch (EX-0021..EX-0024; branch deleted afterwards; its evidence is in ops/results/detector_e3x_combined/branch/). Written once; renamed from final_detector_e3x_combined.json ('E3x combined') to this name on 2026-11-04 at Rai's request (V2-0225), wording only; settings and numbers unchanged.",
+ "made_at": "2026-11-03T23:50:15",
+ "detectors": [
+  {
+   "run_id": "d4741280c7",
+   "seed": 0,
+   "weights": "runs/detector/d4741280c7/weights/best.pt",
+   "weights_sha256": "b4b6060964aa02b7eef0c5c1aa9b3062d756eca5aac7b6d73e7cd9dd742de745"
+  },
+  {
+   "run_id": "1c09c8c53f",
+   "seed": 1,
+   "weights": "runs/detector/1c09c8c53f/weights/best.pt",
+   "weights_sha256": "cf3d7c7276cd38c244003f6203213ec43d46b2370bd7663dd6b41c8e5c5fbc39"
+  },
+  {
+   "run_id": "8e2a325430",
+   "seed": 2,
+   "weights": "runs/detector/8e2a325430/weights/best.pt",
+   "weights_sha256": "2b955ed12127ad28d2d5d4b4ef5d991dc60ff101a3f2a3d4ddca263bdf93ece9"
+  }
+ ],
+ "detectors_from": "ops/configs/final_detector_a8.json (sha256 e07132f31ff6...; frozen, no retraining)",
+ "inference": {
+  "mode": "whole",
+  "imgsz": 1280,
+  "device": "cpu",
+  "tta": false,
+  "conf_min": 0.01,
+  "nms_iou": 0.6,
+  "max_det": 1000,
+  "rounding": "boxes 2 decimals, conf 5 decimals (as eval_coralnet.predict)",
+  "code": "eval_coralnet.ultralytics_predict_fn + predict_image (combined_detector.CombinedDetector)"
+ },
+ "combine": {
+  "box_iou": 0.5,
+  "box": "confidence-weighted mean of the members (boxes taken high -> low confidence; first group whose current box has IoU >= box_iou)",
+  "confidence": "max",
+  "confidence_formula": "highest member confidence x min(detectors that found it, 3) / 3",
+  "min_detectors": 3,
+  "code": "combined_detector.combine"
+ },
+ "threshold": 0.51432,
+ "threshold_floor": 0.67,
+ "threshold_rule": "highest pooled recall with precision >= 0.67 on the 30 det_val30 photos (saved CPU predictions)",
+ "how_chosen": "exploration branch: 45 ways of combining the 3 detectors, winner by det_val30 leave-one-photo-out F1 (rule fixed before results, EX-0021/0022: box IoU 0.50, highest confidence, all 3 agree); Rai then chose the operating point 'B' = precision >= 0.67 from options A (max-F1) / B / C (precision >= 0.70) after seeing validation and test numbers",
+ "evidence": {
+  "det_val30": {
+   "leave_one_photo_out_RPF1": [
+    0.7383,
+    0.6676,
+    0.7011
+   ],
+   "pooled_RPF1": [
+    0.7428,
+    0.6708,
+    0.705
+   ]
+  },
+  "a8_test_30_photos": {
+   "RPF1": [
+    0.7388,
+    0.6839,
+    0.7103
+   ],
+   "label": "the 30 A8 test photos (20 det_test + 10 For_Boxing test), scored after the single A8 test of the frozen single detectors; E3x combined was chosen after these photos had been scored",
+   "source": "ops/results/detector_e3x_combined/branch/verify.json (re-made from scratch, equal to the saved predictions)"
+  },
+  "single_detector_a8_test": {
+   "mean_recall_3_seeds": 0.6575,
+   "source": "V2-0203, verified V2-0204"
+  },
+  "verified": "numbers-checker in the branch (EX-0022, EX-0024): all match"
+ }
+}

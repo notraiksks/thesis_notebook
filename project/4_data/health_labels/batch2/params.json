@@ -1,0 +1,16 @@
+{
+ "detector_run": "1a74128a7c",
+ "conf": 0.44701,
+ "pad": 0.1,
+ "per_cell": 21,
+ "n_random": 500,
+ "n_enriched": 500,
+ "cap_per_image": 8,
+ "seed": 20261021,
+ "cascade": "final_stage2.proposed.json",
+ "cascade_sha256": "7c14a58e12526752c328d76e36d7533a2a6c2b50889e1d5bd4de66af98be4385",
+ "mean_threshold": 0.6496596666666666,
+ "n_images": 252,
+ "n_boxes": 5047,
+ "n_selected": 1000
+}

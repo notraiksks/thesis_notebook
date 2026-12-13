@@ -1,0 +1,97 @@
+{
+  "run_id": "7e75413ee4",
+  "task": "health",
+  "recipe": {
+    "arch": "resnet50",
+    "weights": "IMAGENET1K_V2",
+    "imgsz": 224,
+    "optimizer": "AdamW",
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "batch": 32,
+    "epochs": 40,
+    "patience": 8,
+    "class_weights": "inverse_frequency",
+    "aug": "flip+rot90+affine(0.05,0.9-1.1)+bc0.1"
+  },
+  "labels": "data/a20/rgb/labels.csv",
+  "labels_sha256": "48dabf43ce5a287df5d87e6cb28978e2843c30b5c61eb5d6879924c8b0ee1647",
+  "seed": 2,
+  "crops_csv_sha256": "aba116a2abc488d68260230e2bd770bdba7d19d2b905169fbcb2f294f81952a3",
+  "start_weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+  "variant": "base",
+  "classes": [
+    "LC",
+    "PB",
+    "DC",
+    "DCA"
+  ],
+  "n_train": 6703,
+  "n_val": 1051,
+  "train_counts": [
+    2324,
+    1735,
+    1603,
+    1041
+  ],
+  "val_counts": [
+    452,
+    264,
+    180,
+    155
+  ],
+  "epochs_run": 25,
+  "best_epoch": 17,
+  "val_metric": "macro_f1",
+  "val_selected_max": 0.8181,
+  "val_last": 0.7621,
+  "val": {
+    "macro_f1": 0.8181268700884432,
+    "balanced_acc": 0.8241031316591549,
+    "acc": 0.8125594671741199,
+    "recall": [
+      0.8119,
+      0.7311,
+      0.8889,
+      0.8645
+    ],
+    "confusion": [
+      [
+        367,
+        69,
+        3,
+        13
+      ],
+      [
+        37,
+        193,
+        28,
+        6
+      ],
+      [
+        0,
+        19,
+        160,
+        1
+      ],
+      [
+        13,
+        8,
+        0,
+        134
+      ]
+    ]
+  },
+  "val_note": "val_selected_max is the maximum over epochs on the same val data used for early stopping: optimistic, not a generalisation estimate",
+  "device": "cuda:0",
+  "gpu": "NVIDIA L4",
+  "torchvision": "0.29.1+cu130",
+  "seconds": 1919.8,
+  "torch": "2.14.1+cu130",
+  "smoke": false,
+  "finished_at": "2026-11-07T22:48:29",
+  "best_weights": "runs/stage2/7e75413ee4/best.pt",
+  "mode": "rgb",
+  "identity": "8e576104227193d217c82b46e5f66576900c56fd6f0bf7805365ac29883143a1",
+  "weights_sha256": "dbdfbccde6fc42a5f4cb8b28506ea237021c9d281495a91a8cdf712bc9e32c8e"
+}

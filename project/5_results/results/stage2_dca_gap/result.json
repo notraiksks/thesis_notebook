@@ -1,0 +1,105 @@
+{
+ "entry": "V2-0228",
+ "threshold": 0.51432,
+ "split": "Stage 2 val + holdout (validation)",
+ "missed_by_reason": {
+  "LC": {
+   "one box for two patches": 2,
+   "boxed differently": 11,
+   "low score": 40,
+   "1-2 detectors only": 27,
+   "weak trace": 2,
+   "not detected": 2
+  },
+  "PB": {
+   "one box for two patches": 1,
+   "boxed differently": 13,
+   "low score": 16,
+   "1-2 detectors only": 18,
+   "weak trace": 1,
+   "not detected": 1
+  },
+  "DC": {
+   "one box for two patches": 0,
+   "boxed differently": 6,
+   "low score": 13,
+   "1-2 detectors only": 14,
+   "weak trace": 0,
+   "not detected": 0
+  },
+  "DCA": {
+   "one box for two patches": 0,
+   "boxed differently": 5,
+   "low score": 32,
+   "1-2 detectors only": 16,
+   "weak trace": 6,
+   "not detected": 1
+  },
+  "OTHERS": {
+   "one box for two patches": 1,
+   "boxed differently": 4,
+   "low score": 36,
+   "1-2 detectors only": 39,
+   "weak trace": 2,
+   "not detected": 3
+  }
+ },
+ "n": {
+  "LC": 468,
+  "PB": 282,
+  "DC": 207,
+  "DCA": 161,
+  "OTHERS": 149
+ },
+ "n_missed": {
+  "LC": 84,
+  "PB": 50,
+  "DC": 33,
+  "DCA": 60,
+  "OTHERS": 85
+ },
+ "old_conf_median": {
+  "LC": {
+   "matched": 0.785,
+   "missed": 0.562
+  },
+  "PB": {
+   "matched": 0.783,
+   "missed": 0.563
+  },
+  "DC": {
+   "matched": 0.784,
+   "missed": 0.625
+  },
+  "DCA": {
+   "matched": 0.736,
+   "missed": 0.56
+  },
+  "OTHERS": {
+   "matched": 0.721,
+   "missed": 0.54
+  }
+ },
+ "patch_long_side_median": {
+  "LC": {
+   "matched": 402.5,
+   "missed": 349.5
+  },
+  "PB": {
+   "matched": 446.0,
+   "missed": 435.5
+  },
+  "DC": {
+   "matched": 345.0,
+   "missed": 383.0
+  },
+  "DCA": {
+   "matched": 435.0,
+   "missed": 368.5
+  },
+  "OTHERS": {
+   "matched": 378.0,
+   "missed": 331.0
+  }
+ }
+}

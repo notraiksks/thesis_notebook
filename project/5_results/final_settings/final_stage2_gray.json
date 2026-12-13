@@ -1,0 +1,93 @@
+{
+ "_status": "FROZEN 2026-11-09 (G7, Rai in chat: 'Gray.', V2-0312). Its sha256[:10] is the config_hash. Never edited after the freeze.",
+ "name": "Stage 2 background-gray ensemble (A20 Gray)",
+ "replaces": "S100 as Rai's adopted Stage 2 (final_stage2.json ec3a352fb8 stays as the record of the first frozen/tested config)",
+ "detector": {
+  "config": "ops/configs/final_detector_e3x_combined.json",
+  "sha256": "a2b8b365bfc255490f624368c599a2490a9a1002e04feff03f0f88e0b5653ead"
+ },
+ "crop": {
+  "pad": 0.1,
+  "min_long_side_px": 100,
+  "classifier_input": "letterbox 224, ImageNet normalisation (ops/tools/stage2_gray/train_stage2.py)"
+ },
+ "cascade": "mean p(OTHERS) over 3 filter seeds x 8 D8 views >= filter_threshold -> OTHERS; else argmax of mean health softmax (3 gray seeds x 8 views) over LC/PB/DC/DCA",
+ "filter_input": "RGB crop",
+ "health_input": "background_gray: SAM 2.1 box-prompt mask, pixels outside the mask converted to grayscale",
+ "filter_threshold_p_others": 0.7107463479042053,
+ "filter_threshold_rule": "95% of CORAL kept on the reviewed validation key (1,245 patches), fixed before any test scoring",
+ "sam": {
+  "weights": "models/pretrained/sam2.1_b.pt",
+  "sha256": "f1a9cf2dd69d84bb463b5ad98246d03e2d47a130a9295db0ec967e6cd95e2e47",
+  "prompt": "crop-local detector/reference box; same box-prompt mask treatment as training",
+  "fallback": "mask area /box area <0.05 ->original RGB"
+ },
+ "inference": {
+  "views": "D8",
+  "precision": "FP32",
+  "source": {
+   "ops/tools/stage2_gray/bggray_core.py": "1afdee72aca815b3af581ac0637e37be9854b822b55b5cdef652c379a07672cf",
+   "ops/tools/stage2_gray/test_inference.py": "f5c9ca1080644e74e43a17e21cdfbf75f1849ecd3bd68bf5d23a3d2ef501d30c",
+   "ops/tools/stage2_gray/train_stage2.py": "86fe69efbdb632bc15886896ef21b1b346390851e9ab2a28d8c495ef97a78c2d"
+  }
+ },
+ "seeds": [
+  {
+   "seed": 0,
+   "filter_run": "c983eedfc0",
+   "filter_weights": "runs/stage2/c983eedfc0/best.pt",
+   "filter_weights_sha256": "6451ceefb3e3a539b539af52fa00e833dac6f3a7be6d722542520fd2f73d7d2e",
+   "health_run": "e6eb92f761",
+   "health_weights": "runs/stage2/e6eb92f761/best.pt",
+   "health_weights_sha256": "c921df8fa0f68860ed036c2599f217b636043ad5486f1cb2d1226c56df80cae3"
+  },
+  {
+   "seed": 1,
+   "filter_run": "d7680fe660",
+   "filter_weights": "runs/stage2/d7680fe660/best.pt",
+   "filter_weights_sha256": "35f5510eabcc1b8b6d3f8e779cfd089cb35ed6f444b8ee10bce4ac7c9dc880d4",
+   "health_run": "462b8c4329",
+   "health_weights": "runs/stage2/462b8c4329/best.pt",
+   "health_weights_sha256": "9bf980b2b308bcac2560e60a17dceb18a756f511b7dbc521ab75b7339048d6c3"
+  },
+  {
+   "seed": 2,
+   "filter_run": "f1b348a803",
+   "filter_weights": "runs/stage2/f1b348a803/best.pt",
+   "filter_weights_sha256": "844ef79cd13d95a7b2defa773af5c289e35cca3a81a1a1e30b679d7c43debdd5",
+   "health_run": "a9a21831ee",
+   "health_weights": "runs/stage2/a9a21831ee/best.pt",
+   "health_weights_sha256": "7086611da62edaff23e6bf4eb0ce7e58a7022605e3d4616d033c23592bcd3c11"
+  }
+ ],
+ "training": {
+  "amendment": "A20 (V2-0290)",
+  "recipe": "resnet50 IMAGENET1K_V2, AdamW lr 1e-4 wd 1e-4, batch 32, 224 px, <=40 epochs, patience 8, inverse-frequency class weights",
+  "filter_n_train": 7599,
+  "health_n_train_recorded": 6703,
+  "health_n_train_planned_clean": 6578,
+  "note": "The scored health checkpoints record n_train 6703 vs the clean plan 6578 (V2-0295/0311). Rai states no test leakage occurred (strict anti-leakage rule in the Colab runs) and closed the question (V2-0311). Report this fact with the result."
+ },
+ "selection_evidence": {
+  "validation": {
+   "key": "data/stage2-crops/validation_review20261107/labels.csv (1,245 scored, model-assisted review)",
+   "source": "ops/results/stage2_s100_rgb_gray/comparison.json",
+   "source_sha256": "8d8a294bdf795e135bfb6490be3a3e67ba65aa92d33bea66eeb99e6a8244e90c",
+   "macro_f1": {
+    "Gray": 0.783114989033749,
+    "RGB": 0.7908039065279389,
+    "S100": 0.7896715937905869
+   },
+   "Gray_minus_S100": -0.006556604756837947,
+   "rule": "A20 eligibility: > +0.02 over S100 -> NOT met; selected by Rai's decision (G4 override, DEVIATIONS)"
+  },
+  "test_reuse": {
+   "source": "ops/results/stage2_three_ensemble_test_hybrid/result.json",
+   "source_sha256": "c76390b67dad82638e60e958fc80a60898718379c50fea87d00bcdc70aabff2e",
+   "config": "ops/configs/stage2_three_ensemble_test.json (e03c3f355f run)",
+   "gray_macro_f1_pooled": 0.8059,
+   "status": "Exploratory re-use of the spent Stage 2 test, classifier on stored crops only; Gray was chosen AFTER these scores were seen, so it is not an unbiased estimate"
+  }
+ },
+ "reporting_rule": "State: chosen by Rai after validation tie and re-used test seen; +0.02 rule not met; test score exploratory; n_train 6703 note. No further test use without a new APPROVE V2 TEST phrase."
+}

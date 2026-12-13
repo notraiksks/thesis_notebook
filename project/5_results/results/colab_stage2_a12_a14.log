@@ -1,0 +1,51 @@
+[preflight] A8 runs and weights present; label files present
+[train] ['data/stage2-crops/b16a11/labels_consensus.csv']: 6 runs, 4 at a time (12 CPUs)
+[start] b16a11 health seed 0 (1 running, 0 s)
+[start] b16a11 health seed 1 (2 running, 0 s)
+[start] b16a11 health seed 2 (3 running, 0 s)
+[start] b16a11 filter seed 0 (4 running, 0 s)
+[done] b16a11_health_s0 rc 0 (1560 s)
+[start] b16a11 filter seed 1 (4 running, 1560 s)
+[done] b16a11_health_s2 rc 0 (1905 s)
+[start] b16a11 filter seed 2 (4 running, 1905 s)
+[done] b16a11_filter_s0 rc 0 (2110 s)
+[done] b16a11_health_s1 rc 0 (2310 s)
+[done] b16a11_filter_s1 rc 0 (2695 s)
+[done] b16a11_filter_s2 rc 0 (2985 s)
+a12 {"b1-6 (reference, re-scored)": {"labels": "data/stage2-crops/b16/labels_consensus.csv", "runs": {"0": "266638b880+8192cbfa2c", "1": "00e56e4d5e+4fb1e84a99", "2": "4b35ec5398+13de0a676f"}, "per_seed": {"0": {"macro_f1": 0.664, "f1": {"LC": 0.6754, "PB": 0.6468, "DC": 0.72, "DCA": 0.6139}, "coral_rejected": 0.0479, "others_rejected": 0.5682, "threshold": 0.845913}, "1": {"macro_f1": 0.6837, "f1": {"LC": 0.7089, "PB": 0.6509, "DC": 0.6593, "DCA": 0.7158}, "coral_rejected": 0.0479, "others_rejected": 0.4545, "threshold": 0.951456}, "2": {"macro_f1": 0.6754, "f1": {"LC": 0.7407, "PB": 0.6445, "DC"
+[train] ['data/stage2-crops/b16/labels_consensus.csv', 'data/stage2-crops/b16_s224/labels_consensus.csv']: 14 runs, 4 at a time (12 CPUs)
+[start] b16 health seed 3 (1 running, 0 s)
+[start] b16 health seed 4 (2 running, 0 s)
+[start] b16 filter seed 3 (3 running, 0 s)
+[start] b16 filter seed 4 (4 running, 0 s)
+[done] b16_health_s3 rc 0 (1320 s)
+[start] b16_s224 health seed 0 (4 running, 1320 s)
+[done] b16_filter_s3 rc 0 (1590 s)
+[start] b16_s224 health seed 1 (4 running, 1590 s)
+[done] b16_filter_s4 rc 0 (1815 s)
+[start] b16_s224 health seed 2 (4 running, 1815 s)
+[done] b16_health_s4 rc 0 (2120 s)
+[start] b16_s224 health seed 3 (4 running, 2120 s)
+[done] b16_s224_health_s0 rc 0 (2665 s)
+[start] b16_s224 health seed 4 (4 running, 2665 s)
+[done] b16_s224_health_s1 rc 0 (2685 s)
+[start] b16_s224 filter seed 0 (4 running, 2685 s)
+[done] b16_s224_health_s3 rc 0 (3295 s)
+[start] b16_s224 filter seed 1 (4 running, 3295 s)
+[done] b16_s224_health_s4 rc 0 (3597 s)
+[start] b16_s224 filter seed 2 (4 running, 3597 s)
+[done] b16_s224_filter_s0 rc 0 (3997 s)
+[start] b16_s224 filter seed 3 (4 running, 3997 s)
+[done] b16_s224_health_s2 rc 0 (4322 s)
+[start] b16_s224 filter seed 4 (4 running, 4322 s)
+[done] b16_s224_filter_s2 rc 0 (4722 s)
+[done] b16_s224_filter_s1 rc 0 (4842 s)
+[done] b16_s224_filter_s3 rc 0 (4962 s)
+[done] b16_s224_filter_s4 rc 0 (5122 s)
+a14 {"kept_labels": "data/stage2-crops/b16/labels_consensus.csv", "holdout": {"n": 357, "a_ensemble3_L3": {"macro_f1": 0.714, "f1": {"LC": 0.7414, "PB": 0.7042, "DC": 0.7292, "DCA": 0.6813}, "coral_rejected": 0.0479, "others_rejected": 0.5227, "threshold": 0.812375}, "a_ensemble3_D8": {"macro_f1": 0.7321, "f1": {"LC": 0.7712, "PB": 0.7184, "DC": 0.7423, "DCA": 0.6966}, "coral_rejected": 0.0479, "others_rejected": 0.6136, "threshold": 0.775944}, "views": "D8", "b_ensemble3": {"macro_f1": 0.7321, "f1": {"LC": 0.7712, "PB": 0.7184, "DC": 0.7423, "DCA": 0.6966}, "coral_rejected": 0.0479, "others_rejec
+a14_s224 {"kept_labels": "data/stage2-crops/b16_s224/labels_consensus.csv", "holdout": {"n": 288, "a_ensemble3_L3": {"macro_f1": 0.7079, "f1": {"LC": 0.7579, "PB": 0.7176, "DC": 0.6571, "DCA": 0.6988}, "coral_rejected": 0.0469, "others_rejected": 0.5938, "threshold": 0.685798}, "a_ensemble3_D8": {"macro_f1": 0.717, "f1": {"LC": 0.7553, "PB": 0.7356, "DC": 0.6866, "DCA": 0.6905}, "coral_rejected": 0.0469, "others_rejected": 0.5938, "threshold": 0.667774}, "views": "D8", "b_ensemble3": {"macro_f1": 0.717, "f1": {"LC": 0.7553, "PB": 0.7356, "DC": 0.6866, "DCA": 0.6905}, "coral_rejected": 0.0469, "others_r
+a15 {"n_holdout_ge_224": 288, "normal": {"macro_f1": 0.7136, "f1": {"LC": 0.765, "PB": 0.7391, "DC": 0.6667, "DCA": 0.6835}, "coral_rejected": 0.0469, "others_rejected": 0.625, "threshold": 0.723566}, "s224": {"macro_f1": 0.7179, "f1": {"LC": 0.7676, "PB": 0.7232, "DC": 0.6667, "DCA": 0.7143}, "coral_rejected": 0.0469, "others_rejected": 0.625, "threshold": 0.639978}, "rule": "S224 0.7179 > normal 0.7136 + 0.02: False (same 288 holdout crops >= 224 px; unrounded)", "adopted": false, "final_labels": "data/stage2-crops/b16/labels_consensus.csv", "final_key": "a14", "device": "cuda:0"}
+session {"finished_at": "2026-10-25T19:15:00", "seconds": 8536, "gpu": "NVIDIA L4", "torch": "2.11.0+cu130", "cpus": 12}
+ALL DONE
+
+[watchdog] job ended rc=0 after 8550 s

@@ -1,0 +1,27 @@
+{
+  "amendment": "A19",
+  "updated": "2026-11-11",
+  "method": "model-assisted validation revision",
+  "adopted_base": {
+    "path": "data/stage2-crops/b17s100_review20261107/labels_consensus.csv",
+    "sha256": "679493ddaf1a0b15fa70dcd0d25f897889732c2bddd0323a202a805140bd2b3a"
+  },
+  "latest_training_data": {
+    "path": "data/stage2-crops/b19_review20261107/labels_consensus.csv",
+    "sha256": "646174cba3c900983caf4e54532915deefe72b7bd9c2cc50993d963970c8ed67"
+  },
+  "validation_key": "data/stage2-crops/validation_review20261107/labels.csv",
+  "validation_key_sha256": "78f475000e375ec9b908bab06666e96b634687b12917087cdd72dc1c30fd98e3",
+  "historical_sources_preserved": true,
+  "training_rows_unchanged": true,
+  "scored_validation": 1245,
+  "total_validation": 1258,
+  "unsure_excluded": 13,
+  "test_labels_changed": false,
+  "note": "Current labels for subsequent work; old frozen configs/results remain historical. Future Colab packages must explicitly use these paths.",
+  "final_training_data": {
+    "path": "data/stage2-crops/b20/labels_consensus.csv",
+    "sha256": "f766b512b5943d57215a12cf59ccc957a73bd087d4c2909c74be62a5c4ae755a",
+    "note": "V2-0338/V2-0354: b19 + Matthew's 370 Batch 9 corrections; training labels of the final Stage 2 final_stage2_gray_b20.json"
+  }
+}

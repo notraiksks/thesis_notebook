@@ -1,0 +1,23 @@
+{
+ "machine": "colab_l4",
+ "measured_at": "2026-10-16T20:19:51",
+ "device": "0",
+ "model": "yolov8s.yaml",
+ "imgsz": 640,
+ "batch": 16,
+ "n_images": 96,
+ "epoch_seconds": [
+  2.98,
+  0.65,
+  0.65
+ ],
+ "train_img_per_s": 147.8,
+ "versions": {
+  "python": "3.13.15",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "ultralytics": "8.4.173",
+  "gpu": "NVIDIA L4"
+ },
+ "note": "training throughput on synthetic images; estimates add 25% for validation and overhead"
+}

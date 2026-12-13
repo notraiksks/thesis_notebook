@@ -1,0 +1,55 @@
+{
+ "images": 1796,
+ "tape_found": 504,
+ "tape_x_hist_10pct_bins": [
+  8,
+  25,
+  41,
+  44,
+  72,
+  73,
+  76,
+  82,
+  69,
+  14
+ ],
+ "tape_left_of_50pct": 190,
+ "tape_right_of_50pct": 314,
+ "share_tape_outside_centred_square": 0.139,
+ "centred_square_x": [
+  0.202,
+  0.798
+ ],
+ "diagonal_tape_share": 0.849,
+ "sharpness_rows_top_to_bottom": [
+  0.74,
+  0.86,
+  0.98,
+  1.07,
+  1.15,
+  1.17,
+  1.17,
+  1.14,
+  1.08,
+  0.99
+ ],
+ "sharpness_cols_left_to_right": [
+  0.48,
+  0.74,
+  1.01,
+  1.23,
+  1.4,
+  1.45,
+  1.37,
+  1.17,
+  0.9,
+  0.59
+ ],
+ "sharpness_corners": {
+  "top_left": 0.47,
+  "top_right": 0.55,
+  "bottom_left": 0.61,
+  "bottom_right": 0.79,
+  "centre": 1.61
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "size_mismatch": 0,
+ "raw_vs_patch_mad_n": 60,
+ "raw_vs_patch_mad_max": 1.809,
+ "raw_vs_patch_mad_mean": 1.415,
+ "patches": 5376,
+ "cnn_patches": 1550,
+ "minutes": 23.27
+}

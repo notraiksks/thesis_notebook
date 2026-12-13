@@ -1,0 +1,699 @@
+{
+ "mode": "test",
+ "split": "det_test_a8",
+ "finished_at": "2026-11-02T11:12:29",
+ "final_detector": "final_detector_a8.json",
+ "config_hash": "e07132f31f",
+ "n_images": {
+  "all": 30,
+  "det_test (20, frozen scoring)": 20,
+  "For_Boxing test (10, Matthew)": 10
+ },
+ "n_gt_weighted": 616.5,
+ "E3x": {
+  "per_seed": [
+   {
+    "run_id": "d4741280c7",
+    "threshold": 0.3948,
+    "all": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.3948,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.691,
+     "precision": 0.6445,
+     "f1": 0.6669,
+     "ap50": 0.7106,
+     "n_images": 30,
+     "n_gt": 616.5,
+     "ci95": {
+      "recall": [
+       0.6078,
+       0.7752
+      ],
+      "precision": [
+       0.5653,
+       0.7135
+      ],
+      "f1": [
+       0.5948,
+       0.7357
+      ]
+     }
+    },
+    "det_test (20, frozen scoring)": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.3948,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6468,
+     "precision": 0.6234,
+     "f1": 0.6349,
+     "ap50": 0.6618,
+     "n_images": 20,
+     "n_gt": 386.5,
+     "ci95": {
+      "recall": [
+       0.5522,
+       0.7506
+      ],
+      "precision": [
+       0.5302,
+       0.7012
+      ],
+      "f1": [
+       0.5538,
+       0.7163
+      ]
+     }
+    },
+    "For_Boxing test (10, Matthew)": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.3948,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.7652,
+     "precision": 0.6769,
+     "f1": 0.7184,
+     "ap50": 0.7946,
+     "n_images": 10,
+     "n_gt": 230.0,
+     "ci95": {
+      "recall": [
+       0.619,
+       0.8813
+      ],
+      "precision": [
+       0.507,
+       0.7851
+      ],
+      "f1": [
+       0.5684,
+       0.8193
+      ]
+     }
+    }
+   },
+   {
+    "run_id": "1c09c8c53f",
+    "threshold": 0.39825,
+    "all": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.39825,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.635,
+     "precision": 0.7486,
+     "f1": 0.6871,
+     "ap50": 0.7312,
+     "n_images": 30,
+     "n_gt": 616.5,
+     "ci95": {
+      "recall": [
+       0.5493,
+       0.7194
+      ],
+      "precision": [
+       0.6781,
+       0.809
+      ],
+      "f1": [
+       0.6128,
+       0.7535
+      ]
+     }
+    },
+    "det_test (20, frozen scoring)": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.39825,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6067,
+     "precision": 0.7238,
+     "f1": 0.6601,
+     "ap50": 0.6958,
+     "n_images": 20,
+     "n_gt": 386.5,
+     "ci95": {
+      "recall": [
+       0.5199,
+       0.6886
+      ],
+      "precision": [
+       0.6262,
+       0.7991
+      ],
+      "f1": [
+       0.5791,
+       0.7227
+      ]
+     }
+    },
+    "For_Boxing test (10, Matthew)": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.39825,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6826,
+     "precision": 0.7889,
+     "f1": 0.7319,
+     "ap50": 0.7879,
+     "n_images": 10,
+     "n_gt": 230.0,
+     "ci95": {
+      "recall": [
+       0.4784,
+       0.8589
+      ],
+      "precision": [
+       0.6638,
+       0.8709
+      ],
+      "f1": [
+       0.559,
+       0.8604
+      ]
+     }
+    }
+   },
+   {
+    "run_id": "8e2a325430",
+    "threshold": 0.4805,
+    "all": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.4805,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6464,
+     "precision": 0.6642,
+     "f1": 0.6552,
+     "ap50": 0.6868,
+     "n_images": 30,
+     "n_gt": 616.5,
+     "ci95": {
+      "recall": [
+       0.5613,
+       0.7325
+      ],
+      "precision": [
+       0.5877,
+       0.7258
+      ],
+      "f1": [
+       0.5808,
+       0.7238
+      ]
+     }
+    },
+    "det_test (20, frozen scoring)": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.4805,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6041,
+     "precision": 0.638,
+     "f1": 0.6206,
+     "ap50": 0.6516,
+     "n_images": 20,
+     "n_gt": 386.5,
+     "ci95": {
+      "recall": [
+       0.5222,
+       0.6795
+      ],
+      "precision": [
+       0.5387,
+       0.7215
+      ],
+      "f1": [
+       0.5363,
+       0.6908
+      ]
+     }
+    },
+    "For_Boxing test (10, Matthew)": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.4805,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.7174,
+     "precision": 0.7051,
+     "f1": 0.7112,
+     "ap50": 0.7462,
+     "n_images": 10,
+     "n_gt": 230.0,
+     "ci95": {
+      "recall": [
+       0.5247,
+       0.8778
+      ],
+      "precision": [
+       0.5641,
+       0.7812
+      ],
+      "f1": [
+       0.5527,
+       0.8163
+      ]
+     }
+    }
+   }
+  ],
+  "mean": {
+   "all": {
+    "recall": {
+     "mean": 0.6575,
+     "ci95": [
+      0.5775,
+      0.7409
+     ]
+    },
+    "precision": {
+     "mean": 0.6857,
+     "ci95": [
+      0.6152,
+      0.7441
+     ]
+    },
+    "f1": {
+     "mean": 0.6697,
+     "ci95": [
+      0.598,
+      0.736
+     ]
+    },
+    "n_images": 30,
+    "n_seeds": 3,
+    "resamples": 2000,
+    "ap50_mean": 0.7095
+   },
+   "det_test (20, frozen scoring)": {
+    "recall": {
+     "mean": 0.6192,
+     "ci95": [
+      0.5395,
+      0.7041
+     ]
+    },
+    "precision": {
+     "mean": 0.6617,
+     "ci95": [
+      0.5697,
+      0.7344
+     ]
+    },
+    "f1": {
+     "mean": 0.6385,
+     "ci95": [
+      0.5591,
+      0.7071
+     ]
+    },
+    "n_images": 20,
+    "n_seeds": 3,
+    "resamples": 2000,
+    "ap50_mean": 0.6697
+   },
+   "For_Boxing test (10, Matthew)": {
+    "recall": {
+     "mean": 0.7217,
+     "ci95": [
+      0.5456,
+      0.8696
+     ]
+    },
+    "precision": {
+     "mean": 0.7237,
+     "ci95": [
+      0.5825,
+      0.8062
+     ]
+    },
+    "f1": {
+     "mean": 0.7205,
+     "ci95": [
+      0.5632,
+      0.8287
+     ]
+    },
+    "n_images": 10,
+    "n_seeds": 3,
+    "resamples": 2000,
+    "ap50_mean": 0.7762
+   }
+  }
+ },
+ "D3x": {
+  "per_seed": [
+   {
+    "run_id": "1a74128a7c",
+    "threshold": 0.44701,
+    "all": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.44701,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6156,
+     "precision": 0.6989,
+     "f1": 0.6546,
+     "ap50": 0.678,
+     "n_images": 30,
+     "n_gt": 616.5,
+     "ci95": {
+      "recall": [
+       0.5491,
+       0.6696
+      ],
+      "precision": [
+       0.6219,
+       0.757
+      ],
+      "f1": [
+       0.5882,
+       0.7053
+      ]
+     }
+    },
+    "det_test (20, frozen scoring)": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.44701,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.5576,
+     "precision": 0.6471,
+     "f1": 0.599,
+     "ap50": 0.6156,
+     "n_images": 20,
+     "n_gt": 386.5,
+     "ci95": {
+      "recall": [
+       0.487,
+       0.6143
+      ],
+      "precision": [
+       0.5591,
+       0.7176
+      ],
+      "f1": [
+       0.5295,
+       0.6527
+      ]
+     }
+    },
+    "For_Boxing test (10, Matthew)": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.44701,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.713,
+     "precision": 0.781,
+     "f1": 0.7455,
+     "ap50": 0.7885,
+     "n_images": 10,
+     "n_gt": 230.0,
+     "ci95": {
+      "recall": [
+       0.6042,
+       0.7857
+      ],
+      "precision": [
+       0.6493,
+       0.8452
+      ],
+      "f1": [
+       0.6454,
+       0.8043
+      ]
+     }
+    }
+   },
+   {
+    "run_id": "e835929ef5",
+    "threshold": 0.41334,
+    "all": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.41334,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.5653,
+     "precision": 0.6336,
+     "f1": 0.5975,
+     "ap50": 0.6232,
+     "n_images": 30,
+     "n_gt": 616.5,
+     "ci95": {
+      "recall": [
+       0.4905,
+       0.6274
+      ],
+      "precision": [
+       0.5647,
+       0.6873
+      ],
+      "f1": [
+       0.5318,
+       0.6479
+      ]
+     }
+    },
+    "det_test (20, frozen scoring)": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.41334,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.5498,
+     "precision": 0.625,
+     "f1": 0.585,
+     "ap50": 0.5957,
+     "n_images": 20,
+     "n_gt": 386.5,
+     "ci95": {
+      "recall": [
+       0.4643,
+       0.6199
+      ],
+      "precision": [
+       0.5268,
+       0.7012
+      ],
+      "f1": [
+       0.5024,
+       0.6469
+      ]
+     }
+    },
+    "For_Boxing test (10, Matthew)": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.41334,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.5913,
+     "precision": 0.6476,
+     "f1": 0.6182,
+     "ap50": 0.6701,
+     "n_images": 10,
+     "n_gt": 230.0,
+     "ci95": {
+      "recall": [
+       0.4347,
+       0.7048
+      ],
+      "precision": [
+       0.5294,
+       0.7103
+      ],
+      "f1": [
+       0.4829,
+       0.6972
+      ]
+     }
+    }
+   },
+   {
+    "run_id": "d2bd330e83",
+    "threshold": 0.3452,
+    "all": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.3452,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.5994,
+     "precision": 0.6598,
+     "f1": 0.6281,
+     "ap50": 0.6466,
+     "n_images": 30,
+     "n_gt": 616.5,
+     "ci95": {
+      "recall": [
+       0.5429,
+       0.6476
+      ],
+      "precision": [
+       0.5994,
+       0.708
+      ],
+      "f1": [
+       0.5777,
+       0.6676
+      ]
+     }
+    },
+    "det_test (20, frozen scoring)": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.3452,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.5679,
+     "precision": 0.6218,
+     "f1": 0.5936,
+     "ap50": 0.6029,
+     "n_images": 20,
+     "n_gt": 386.5,
+     "ci95": {
+      "recall": [
+       0.5063,
+       0.6185
+      ],
+      "precision": [
+       0.5466,
+       0.6796
+      ],
+      "f1": [
+       0.5352,
+       0.6388
+      ]
+     }
+    },
+    "For_Boxing test (10, Matthew)": {
+     "split": "det_test_a8",
+     "mode": "whole",
+     "protocol": false,
+     "conf": 0.3452,
+     "threshold_rule": "given (from det_val)",
+     "recall": 0.6522,
+     "precision": 0.7246,
+     "f1": 0.6865,
+     "ap50": 0.7225,
+     "n_images": 10,
+     "n_gt": 230.0,
+     "ci95": {
+      "recall": [
+       0.5388,
+       0.7246
+      ],
+      "precision": [
+       0.6363,
+       0.7808
+      ],
+      "f1": [
+       0.6073,
+       0.7276
+      ]
+     }
+    }
+   }
+  ],
+  "mean": {
+   "all": {
+    "recall": {
+     "mean": 0.5934,
+     "ci95": [
+      0.5305,
+      0.6459
+     ]
+    },
+    "precision": {
+     "mean": 0.6641,
+     "ci95": [
+      0.6024,
+      0.7111
+     ]
+    },
+    "f1": {
+     "mean": 0.6267,
+     "ci95": [
+      0.57,
+      0.669
+     ]
+    },
+    "n_images": 30,
+    "n_seeds": 3,
+    "resamples": 2000,
+    "ap50_mean": 0.6493
+   },
+   "det_test (20, frozen scoring)": {
+    "recall": {
+     "mean": 0.5584,
+     "ci95": [
+      0.4903,
+      0.6137
+     ]
+    },
+    "precision": {
+     "mean": 0.6313,
+     "ci95": [
+      0.5505,
+      0.6924
+     ]
+    },
+    "f1": {
+     "mean": 0.5926,
+     "ci95": [
+      0.5258,
+      0.6421
+     ]
+    },
+    "n_images": 20,
+    "n_seeds": 3,
+    "resamples": 2000,
+    "ap50_mean": 0.6047
+   },
+   "For_Boxing test (10, Matthew)": {
+    "recall": {
+     "mean": 0.6522,
+     "ci95": [
+      0.5306,
+      0.7345
+     ]
+    },
+    "precision": {
+     "mean": 0.7177,
+     "ci95": [
+      0.6162,
+      0.7731
+     ]
+    },
+    "f1": {
+     "mean": 0.6834,
+     "ci95": [
+      0.5817,
+      0.7403
+     ]
+    },
+    "n_images": 10,
+    "n_seeds": 3,
+    "resamples": 2000,
+    "ap50_mean": 0.727
+   }
+  }
+ },
+ "success_target_recall": 0.6,
+ "target_met": true
+}

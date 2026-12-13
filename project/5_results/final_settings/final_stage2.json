@@ -1,0 +1,78 @@
+{
+ "_status": "FROZEN 2026-10-26 (G7 approved by Rai in chat: 'I'm comfortable with your decision', V2-0140; proposal from stage2_select.py --propose-a14, V2-0138). Its sha256[:10] is the config_hash for APPROVE V2 TEST <config_hash>. Never edited after the freeze.",
+ "preregistration_stage2_sha256": "8c677eb12826389f450ad3e98f0297c6f84c3134057647912116672a89775c59",
+ "final_detector_sha256": "5f0dbadf735c7c2b9bee497661265e58ce24771811bd93fc0ffaec32d735e800",
+ "detector": {
+  "run_id": "1a74128a7c",
+  "weights": "runs/detector/1a74128a7c/weights/best.pt",
+  "weights_sha256": "a9d2ce5fc57d442b659fad2b04d153b35113aceccc4c7b1306253f76fab176d5",
+  "threshold": 0.44701,
+  "inference": {
+   "mode": "whole",
+   "imgsz": 1280,
+   "tta": false,
+   "device": "cpu",
+   "why_cpu": "det_test images stay on the laptop (never packed to Drive); thresholds re-derived on CPU det_val predictions by the same max pooled F1 rule; CPU and GPU det_val recall identical for all 3 seeds"
+  }
+ },
+ "crop": {
+  "pad": 0.1,
+  "jpeg_quality": 95,
+  "classifier_input": "letterbox 224 (train_stage2.transforms(train=False))"
+ },
+ "cascade": "p(OTHERS) >= filter threshold -> OTHERS, else the health model's argmax over LC/PB/DC/DCA",
+ "seeds": [
+  {
+   "seed": 0,
+   "filter_run": "266638b880",
+   "filter_weights": "runs/stage2/266638b880/best.pt",
+   "filter_weights_sha256": "76e6f3ac9fb00b54e5a2b2ff651d494c3a6d057d9b5ebf820f04f717f45d3961",
+   "filter_threshold_p_others": 0.824126,
+   "health_run": "8192cbfa2c",
+   "health_weights": "runs/stage2/8192cbfa2c/best.pt",
+   "health_weights_sha256": "11534fcd7f319eb42c00e7c465a096097a235c277fd3b795a147db6816a787d5"
+  },
+  {
+   "seed": 1,
+   "filter_run": "00e56e4d5e",
+   "filter_weights": "runs/stage2/00e56e4d5e/best.pt",
+   "filter_weights_sha256": "4800e7c72a2242b2cc7823d59c3fc3b5254c52ae55f0a373b01307a52f79718e",
+   "filter_threshold_p_others": 0.929115,
+   "health_run": "4fb1e84a99",
+   "health_weights": "runs/stage2/4fb1e84a99/best.pt",
+   "health_weights_sha256": "ddd6f462085adaa193da01b2432605c9678dc02ae6a51d196ad7d43bcb70e065"
+  },
+  {
+   "seed": 2,
+   "filter_run": "4b35ec5398",
+   "filter_weights": "runs/stage2/4b35ec5398/best.pt",
+   "filter_weights_sha256": "4695e5d25f901e679b0d44926c9b3c67b54c7fecd7e155bb15f116c6228ca106",
+   "filter_threshold_p_others": 0.954888,
+   "health_run": "13de0a676f",
+   "health_weights": "runs/stage2/13de0a676f/best.pt",
+   "health_weights_sha256": "79b73c0a1013173627513fdedf7c297b9a19e7b3ad5294628bdbe5ca24b3d051"
+  }
+ ],
+ "ensemble": {
+  "views": "D8",
+  "tta": "D8 = the 8 rotations/flips",
+  "combine": "mean of softmax over the 3 seeds x the 8 views, filter and health separately",
+  "filter_threshold_p_others": 0.736611,
+  "headline": true,
+  "selected_by": "A14 on the holdout (357): (a) D8 (3-seed L3 0.714 vs D8 0.7321); (b) 3 seeds (3: 0.7321, 5: 0.7264)"
+ },
+ "selected_by": "A12: b1-6+A11 holdout mean 0.6902 > 0.6744 + 0.02 = 0.6944: False -> b1-6 kept; A15: S224 0.7179 > normal 0.7136 + 0.02: False (same 288 holdout crops >= 224 px; unrounded) -> normal kept (stage2_a12_a14.json, V2-0136; re-derived V2-0137)",
+ "labels": {
+  "train": "data/stage2-crops/b16/labels_consensus.csv",
+  "labels_sha256": "888b2681115f9474f7c4d0189972dc9e4bd4f6de92f83f29cf996b386e0164fd"
+ },
+ "test_labels": "data/stage2-crops/test/labels.csv",
+ "part_b": {
+  "labels": "data/stage2-crops/test/part_b/labels.csv",
+  "crops_csv": "data/stage2-crops/test/part_b/crops.csv",
+  "crops_dir": "data/stage2-crops/test/part_b/crops",
+  "amendment": "A10"
+ },
+ "headline": "A10: the ensemble cascade's macro-F1 over LC/PB/DC/DCA on Part A (matched test boxes) + Part B scored as one set; PASS if >= 0.60 (point estimate); 95% image-clustered bootstrap CI (2,000); Part A and Part B and each seed reported; A15: the same score on patches whose crop long side >= 224 px and the number below, reported beside it",
+ "thresholds_note": "per-seed (identity view) and ensemble (D8) filter thresholds by the 95%-CORAL-kept rule on all 1267 b16 val crops (val + holdout, A8 rule), from GPU (L4) predictions (A12 device check: CPU and GPU holdout macro-F1 identical)"
+}

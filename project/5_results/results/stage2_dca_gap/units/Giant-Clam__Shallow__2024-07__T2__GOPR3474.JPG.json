@@ -1,0 +1,1 @@
+[{"crop_id": "GOPR3474_2024-07_010", "why": "1-2 detectors only", "iou_kept": 0.086, "iou_all3": 0.102, "score_all3": 0.37872, "iou_any": 0.794, "score_any": 0.04028, "iou_raw": 0.815}, {"crop_id": "GOPR3474_2024-07_009", "why": "low score", "iou_kept": 0.005, "iou_all3": 0.656, "score_all3": 0.22948, "iou_any": 0.656, "score_any": 0.22948, "iou_raw": 0.801}]

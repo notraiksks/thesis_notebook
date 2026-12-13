@@ -1,0 +1,267 @@
+{
+ "created": "2026-10-16T19:38:18",
+ "downloads": [
+  {
+   "dataset": "coral-quadrat-2",
+   "version": 1,
+   "zip_sha256": "fe855ea1f5dc288d34a29727557a8f31e174e6e776b63957c8c25d7411e1e088",
+   "augmentation": {}
+  },
+  {
+   "dataset": "coral-quadrat-md",
+   "version": 1,
+   "zip_sha256": "9ed98dc66b28a9d623e4ea0ad5ae4341142857a33d88bce284787f38a07eb0ee",
+   "augmentation": {}
+  }
+ ],
+ "images_read": 469,
+ "images_by_dataset_and_upstream_split": {
+  "coral-quadrat-2|test": 29,
+  "coral-quadrat-2|train": 136,
+  "coral-quadrat-2|valid": 29,
+  "coral-quadrat-md|test": 55,
+  "coral-quadrat-md|train": 165,
+  "coral-quadrat-md|valid": 55
+ },
+ "label_stats": {
+  "coral-quadrat-2|box": 2398,
+  "coral-quadrat-2|class|acropora branching": 233,
+  "coral-quadrat-2|class|acropora tabulate": 105,
+  "coral-quadrat-2|class|encrusting": 693,
+  "coral-quadrat-2|class|foliose": 150,
+  "coral-quadrat-2|class|massive": 273,
+  "coral-quadrat-2|class|mushroom": 219,
+  "coral-quadrat-2|class|non acropora branching": 502,
+  "coral-quadrat-2|class|submassive": 223,
+  "coral-quadrat-2|dropped_class": 219,
+  "coral-quadrat-2|dropped_whole_frame": 12,
+  "coral-quadrat-md|box": 3954,
+  "coral-quadrat-md|class|acropora branching": 342,
+  "coral-quadrat-md|class|acropora tabulate": 133,
+  "coral-quadrat-md|class|encrusting": 913,
+  "coral-quadrat-md|class|foliose": 201,
+  "coral-quadrat-md|class|massive": 812,
+  "coral-quadrat-md|class|mushroom": 314,
+  "coral-quadrat-md|class|non acropora branching": 989,
+  "coral-quadrat-md|class|submassive": 250,
+  "coral-quadrat-md|dropped_class": 314,
+  "coral-quadrat-md|dropped_whole_frame": 11
+ },
+ "dedup": {
+  "copy_by_stem_cross_dataset": 188,
+  "copy_by_stem_same_dataset": 2,
+  "same_stem_but_dissimilar(review)": 2,
+  "same_stem_cross_dataset_NOT_linked(different picture)": 2,
+  "copy_by_identical_bytes": 188,
+  "copy_by_dhash": 1
+ },
+ "excluded": {
+  "copy_of_kept_image": 190
+ },
+ "coralnet_lookalikes": [
+  {
+   "dataset": "coral-quadrat-2",
+   "file": "PC020131_JPG.rf.16f7dd6b8f2c1494eaf70875fa9c4bad.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Phase_2\\CoralNet-Test-Images\\Coral Garden\\2024_AUG_CG_S\\2024_AUG_CG_S_T3\\GOPR4977.JPG",
+   "distance": 10,
+   "reviewed_not_coralnet": true
+  },
+  {
+   "dataset": "coral-quadrat-2",
+   "file": "PC030010_JPG.rf.e90336ed8e0c644c99ddb4d35a89caae.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Improvement\\Detector-Boxing\\images\\DB027_GOPR3751.JPG",
+   "distance": 10,
+   "reviewed_not_coralnet": true
+  },
+  {
+   "dataset": "coral-quadrat-2",
+   "file": "PC030044_JPG.rf.d21dfb011d19e88cf6b1ed2b5f2cb00f.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Phase_2\\CoralNet-Test-Images\\Sapangan (Deep Only)\\2024_AUG_SAP_D\\2024_AUG_S_T1\\GOPR4724.JPG",
+   "distance": 9,
+   "reviewed_not_coralnet": true
+  },
+  {
+   "dataset": "coral-quadrat-2",
+   "file": "PC030040_JPG.rf.24c2d1804579b1dcbf335665e209b709.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Improvement\\Detector-Boxing\\images\\DB045_GOPR4809.JPG",
+   "distance": 10,
+   "reviewed_not_coralnet": true
+  },
+  {
+   "dataset": "coral-quadrat-md",
+   "file": "P3150036_JPG.rf.2f69b1367ab855d506a4e437caa4f000.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Phase_2\\CoralNet-Test-Images\\Coral Garden\\2024_AUG_CG_S\\2024_AUG_CG_S_T2\\GOPR4927.JPG",
+   "distance": 9,
+   "reviewed_not_coralnet": true
+  },
+  {
+   "dataset": "coral-quadrat-md",
+   "file": "P3160027_JPG.rf.9e472792a210a2e2b24ccc27ac8060ab.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Phase_2\\CoralNet-Test-Images\\Coral Garden\\2024_AUG_CG_S\\2024_AUG_CG_S_T1\\GOPR4831.JPG",
+   "distance": 10,
+   "reviewed_not_coralnet": true
+  },
+  {
+   "dataset": "coral-quadrat-md",
+   "file": "P3150136_JPG.rf.938e8b820101817e9916bad69bac18b7.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Improvement\\Detector-Boxing\\images\\DB007_GOPR3493.JPG",
+   "distance": 9,
+   "reviewed_not_coralnet": true
+  },
+  {
+   "dataset": "coral-quadrat-md",
+   "file": "PC020131_JPG.rf.d1623868d25d3b13066810c0fdc35333.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Phase_2\\CoralNet-Test-Images\\Coral Garden\\2024_AUG_CG_S\\2024_AUG_CG_S_T3\\GOPR4977.JPG",
+   "distance": 10,
+   "reviewed_not_coralnet": true
+  },
+  {
+   "dataset": "coral-quadrat-md",
+   "file": "PC030010_JPG.rf.862cd6d405ad9d3b4f9b51e11ef4e0df.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Improvement\\Detector-Boxing\\images\\DB027_GOPR3751.JPG",
+   "distance": 10,
+   "reviewed_not_coralnet": true
+  },
+  {
+   "dataset": "coral-quadrat-md",
+   "file": "PC030044_JPG.rf.df37a22880aa6bba39c7b2bbab48d0d3.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Phase_2\\CoralNet-Test-Images\\Sapangan (Deep Only)\\2024_AUG_SAP_D\\2024_AUG_S_T1\\GOPR4724.JPG",
+   "distance": 9,
+   "reviewed_not_coralnet": true
+  },
+  {
+   "dataset": "coral-quadrat-md",
+   "file": "PC030040_JPG.rf.834755c5438c377d7195f300670b0bef.jpg",
+   "coralnet_image": "D:\\Documents\\Thesis\\Improvement\\Detector-Boxing\\images\\DB045_GOPR4809.JPG",
+   "distance": 10,
+   "reviewed_not_coralnet": true
+  }
+ ],
+ "kept_images": 279,
+ "kept_by_split": {
+  "train": 223,
+  "val": 28,
+  "test": 28
+ },
+ "kept_by_split_and_dataset": {
+  "test|coral-quadrat-2": 1,
+  "test|coral-quadrat-md": 27,
+  "train|coral-quadrat-2": 7,
+  "train|coral-quadrat-md": 216,
+  "val|coral-quadrat-2": 1,
+  "val|coral-quadrat-md": 27
+ },
+ "empty_images_by_split": {
+  "train": 9,
+  "val": 1,
+  "test": 1
+ },
+ "boxes_by_split": {
+  "train": {
+   "n_boxes": 2879,
+   "median_w": 0.149,
+   "median_h": 0.154,
+   "share_w_below_1pct": 0.001
+  },
+  "val": {
+   "n_boxes": 401,
+   "median_w": 0.131,
+   "median_h": 0.126,
+   "share_w_below_1pct": 0.0
+  },
+  "test": {
+   "n_boxes": 322,
+   "median_w": 0.157,
+   "median_h": 0.152,
+   "share_w_below_1pct": 0.0
+  }
+ },
+ "groups": {
+  "n": 277,
+  "largest": 2
+ },
+ "config": {
+  "_comment": "Detector training data for Pipeline-V2 (Rai, 2026-10-16: XD38M abandoned; Coral Quadrat 2 + Coral Quadrat MD; mushroom removed; one class 'coral'). Versions are filled in after download_roboflow.py lists them; prepare_detector_data.py reads the versions actually downloaded (data/raw/<name>/v<version>/download_info.json).",
+  "datasets": [
+   {
+    "name": "coral-quadrat-2",
+    "short": "cq2",
+    "workspace": "coral-bleaching-detection-z4ti3",
+    "project": "coral-quadrat-2-9ec4z",
+    "version": 1,
+    "note": "The adopted V1 detector (V7) was fine-tuned on version 9 of this project (Phase 1 log, section 2.2). Used: Rai's fork, version 1 = Auto-Orient only, no resize, no augmentation (V2-D010). The augmented Universe download (v9 / v7) is kept in data/raw as provenance, not used.",
+    "forked_from": "lifeformannotation/coral-quadrat-2 (Roboflow Universe, CC BY 4.0)",
+    "download": "fork-v1"
+   },
+   {
+    "name": "coral-quadrat-md",
+    "short": "cqmd",
+    "workspace": "coral-bleaching-detection-z4ti3",
+    "project": "coral-quadrat-md-6yuq1",
+    "version": 1,
+    "note": "Same owner and class list as coral-quadrat-2; expected to share images with it (duplicates are detected and removed). Used: Rai's fork, version 1 = Auto-Orient only, no resize, no augmentation (V2-D010). The augmented Universe download (v9 / v7) is kept in data/raw as provenance, not used.",
+    "forked_from": "lifeformannotation/coral-quadrat-md (Roboflow Universe, CC BY 4.0)",
+    "download": "fork-v1"
+   }
+  ],
+  "export_format": "yolov8",
+  "expected_classes": [
+   "acropora branching",
+   "acropora tabulate",
+   "encrusting",
+   "foliose",
+   "massive",
+   "non acropora branching",
+   "submassive",
+   "mushroom"
+  ],
+  "drop_classes": [
+   "mushroom"
+  ],
+  "target_class": "coral",
+  "remove_whole_frame_boxes": {
+   "enabled": true,
+   "min_w": 0.85,
+   "min_h": 0.85,
+   "why": "A box covering most of the frame marks a habitat or quadrat, not a colony (Phase 1 removed 52 such boxes from coral-quadrat-2). Training on them would teach the detector to merge colonies, the main failure of V1."
+  },
+  "dedup": {
+   "copy_dhash_max": 2,
+   "group_dhash_max": 6,
+   "why": "copy = same picture (same original file stem, same bytes, or dHash distance <= 2): one copy is kept. group = near-duplicates under flips/rotations (dHash distance <= 6): kept, but always in the same split."
+  },
+  "dataset_priority": [
+   "coral-quadrat-md",
+   "coral-quadrat-2"
+  ],
+  "split": {
+   "train": 0.8,
+   "val": 0.1,
+   "test": 0.1,
+   "seed": 20261016
+  },
+  "coralnet_leak_check": {
+   "dhash_max": 10,
+   "why": "CoralNet is public; flag any Roboflow image that resembles a CoralNet test-cohort or Detector-Boxing image for manual review.",
+   "reviewed_not_coralnet": {
+    "stems": [
+     "p3150036",
+     "p3150136",
+     "p3160027",
+     "pb280017",
+     "pb280020",
+     "pb280021",
+     "pb280041",
+     "pc020131",
+     "pc030010",
+     "pc030040",
+     "pc030044",
+     "pc030047",
+     "pc060100"
+    ],
+    "evidence": "ops/reports/prep_review_20261016/ (lookalikes_1-3.jpg, lookalikes.json): all 11 flagged pairs (10 pictures) are different scenes - Roboflow images show a PVC quadrat frame and Olympus-style file names (P315..., PB28..., PC0...), CoralNet images show a measuring tape and GoPro names; 0 file names in common out of 280 Roboflow pictures and 1,796 CoralNet images. Reviewed by Claude 2026-10-16 (V2-0003); Rai may re-check the sheets. Fork v1 (full-size pictures) flagged 3 more: pc020131, pc030010, pc030040 - also different scenes (ops/reports/prep_review_20261016/fork_v1/lookalikes_1-3.jpg), reviewed 2026-10-16 (V2-0005).",
+    "reviewed": "2026-10-16"
+   }
+  }
+ }
+}

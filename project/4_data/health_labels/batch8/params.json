@@ -1,0 +1,12 @@
+{
+  "amendment": "A20",
+  "batch": "batch8",
+  "n_new": 1268,
+  "labels": {
+    "DC": 535,
+    "PB": 487,
+    "DCA": 246
+  },
+  "isolation": "LC/OTHERS patches and records belong only to batch9; no mixed Batch 8 copy archived.",
+  "unclear_task": "Batch-8U remains separate; its key is data/Stage2-Labelling/Batch-8U/key.csv"
+}

@@ -1,0 +1,126 @@
+{
+ "time": "2026-12-05T01:20:25",
+ "machine": "auto_mx150",
+ "checks": [
+  {
+   "check": "machine profile",
+   "status": "OK",
+   "detail": "auto_mx150 (NVIDIA GeForce MX150)"
+  },
+  {
+   "check": "root path",
+   "status": "OK",
+   "detail": "D:\\Documents\\Thesis\\Pipeline-V2"
+  },
+  {
+   "check": "python",
+   "status": "OK",
+   "detail": "D:\\Documents\\Thesis\\Pipeline-V2\\.venv\\Scripts\\python.exe (3.12.0)"
+  },
+  {
+   "check": "torch",
+   "status": "OK",
+   "detail": "2.14.1+cu130 (expected 2.14.1+cu130)"
+  },
+  {
+   "check": "CUDA",
+   "status": "WARN",
+   "detail": "not available (CPU-only machine: no training here)"
+  },
+  {
+   "check": "ultralytics",
+   "status": "OK",
+   "detail": "8.4.173"
+  },
+  {
+   "check": "sahi",
+   "status": "OK",
+   "detail": "0.12.8"
+  },
+  {
+   "check": "cv2",
+   "status": "OK",
+   "detail": "5.0.0"
+  },
+  {
+   "check": "PIL",
+   "status": "OK",
+   "detail": "12.3.0"
+  },
+  {
+   "check": "numpy",
+   "status": "OK",
+   "detail": "2.5.2"
+  },
+  {
+   "check": "pandas",
+   "status": "OK",
+   "detail": "3.0.6"
+  },
+  {
+   "check": "yaml",
+   "status": "OK",
+   "detail": "6.0.3"
+  },
+  {
+   "check": "requests",
+   "status": "OK",
+   "detail": "2.34.2"
+  },
+  {
+   "check": "disk free",
+   "status": "OK",
+   "detail": "50.2 GB on D:\\"
+  },
+  {
+   "check": "RAM available",
+   "status": "WARN",
+   "detail": "2.8 GB"
+  },
+  {
+   "check": "GPU processes",
+   "status": "OK",
+   "detail": "none"
+  },
+  {
+   "check": "raw cq2",
+   "status": "OK",
+   "detail": "v9"
+  },
+  {
+   "check": "raw cqmd",
+   "status": "OK",
+   "detail": "v7"
+  },
+  {
+   "check": "detector dataset",
+   "status": "OK",
+   "detail": "{'train': 223, 'val': 28, 'test': 28}"
+  },
+  {
+   "check": "pre-registration",
+   "status": "OK",
+   "detail": "FROZEN 2026-10-17 (detector section; approved and signed by ... sha256 a2bfd8780915"
+  },
+  {
+   "check": "calibration",
+   "status": "WARN",
+   "detail": "none for this machine: train_detector.py --calibrate (GPU machine) before estimating GPU-hours"
+  },
+  {
+   "check": "Detector-Boxing",
+   "status": "OK",
+   "detail": "80/80 images; boxes present"
+  },
+  {
+   "check": "version 1 frozen config",
+   "status": "OK",
+   "detail": "no version 1 folder next to Pipeline-V2 (standalone since 2026-12-04)"
+  },
+  {
+   "check": "credentials scan",
+   "status": "OK",
+   "detail": "no credential-like files in Pipeline-V2"
+  }
+ ]
+}

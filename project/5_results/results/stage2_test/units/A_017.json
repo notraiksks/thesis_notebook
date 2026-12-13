@@ -1,0 +1,579 @@
+{
+ "kind": "A",
+ "key": "DB018_P7031680.JPG",
+ "n_ref": 15,
+ "n_det": 5,
+ "n_matched": 3,
+ "rows": {
+  "0": [
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "DCA",
+    "part": "A",
+    "long_side": 866.0
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "DCA",
+    "pred": "OTHERS",
+    "part": "A",
+    "long_side": 129.0
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "OTHERS",
+    "part": "A",
+    "long_side": 592.0
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ],
+  "1": [
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "DCA",
+    "part": "A",
+    "long_side": 866.0
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "DCA",
+    "pred": "DCA",
+    "part": "A",
+    "long_side": 129.0
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "OTHERS",
+    "part": "A",
+    "long_side": 592.0
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ],
+  "2": [
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "DCA",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "DCA",
+    "part": "A",
+    "long_side": 866.0
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "DC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "DCA",
+    "pred": "DCA",
+    "part": "A",
+    "long_side": 129.0
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "LC",
+    "part": "A",
+    "long_side": 592.0
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "LC",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   },
+   {
+    "image": "DB018_P7031680.JPG",
+    "label": "PB",
+    "pred": "",
+    "part": "A",
+    "long_side": NaN
+   }
+  ]
+ },
+ "probs": {
+  "0": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   [
+    0.6839867830276489,
+    0.02369401417672634,
+    0.0015452776569873095,
+    0.00013373326510190964,
+    0.9746270179748535
+   ],
+   null,
+   null,
+   null,
+   null,
+   [
+    0.9864941835403442,
+    0.37931838631629944,
+    0.20563219487667084,
+    0.07348813861608505,
+    0.34156131744384766
+   ],
+   [
+    0.9621749520301819,
+    0.4444165527820587,
+    0.2964404225349426,
+    0.03446687385439873,
+    0.22467610239982605
+   ],
+   null,
+   null
+  ],
+  "1": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   [
+    0.0770493596792221,
+    0.38974156975746155,
+    0.017354819923639297,
+    0.0026377523317933083,
+    0.5902659296989441
+   ],
+   null,
+   null,
+   null,
+   null,
+   [
+    0.30473825335502625,
+    0.01359619852155447,
+    0.02588694728910923,
+    0.00033462358987890184,
+    0.960182249546051
+   ],
+   [
+    0.9957476258277893,
+    0.328193336725235,
+    0.02433077245950699,
+    0.0027543380856513977,
+    0.644721508026123
+   ],
+   null,
+   null
+  ],
+  "2": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   [
+    0.06484074890613556,
+    0.04881671071052551,
+    0.0029044493567198515,
+    0.0011986145982518792,
+    0.947080135345459
+   ],
+   null,
+   null,
+   null,
+   null,
+   [
+    0.839264988899231,
+    0.01346737053245306,
+    0.009229998104274273,
+    0.0009672552114352584,
+    0.976335346698761
+   ],
+   [
+    0.9264430403709412,
+    0.8292679786682129,
+    0.10973231494426727,
+    0.0005733927828259766,
+    0.06042637303471565
+   ],
+   null,
+   null
+  ]
+ },
+ "ens_rows": [
+  {
+   "image": "DB018_P7031680.JPG",
+   "label": "LC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB018_P7031680.JPG",
+   "label": "DC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB018_P7031680.JPG",
+   "label": "PB",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB018_P7031680.JPG",
+   "label": "DCA",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB018_P7031680.JPG",
+   "label": "LC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB018_P7031680.JPG",
+   "label": "DC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB018_P7031680.JPG",
+   "label": "LC",
+   "pred": "DCA",
+   "part": "A",
+   "long_side": 866.0
+  },
+  {
+   "image": "DB018_P7031680.JPG",
+   "label": "DC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB018_P7031680.JPG",
+   "label": "LC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB018_P7031680.JPG",
+   "label": "LC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB018_P7031680.JPG",
+   "label": "LC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB018_P7031680.JPG",
+   "label": "DCA",
+   "pred": "DCA",
+   "part": "A",
+   "long_side": 129.0
+  },
+  {
+   "image": "DB018_P7031680.JPG",
+   "label": "LC",
+   "pred": "OTHERS",
+   "part": "A",
+   "long_side": 592.0
+  },
+  {
+   "image": "DB018_P7031680.JPG",
+   "label": "LC",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  },
+  {
+   "image": "DB018_P7031680.JPG",
+   "label": "PB",
+   "pred": "",
+   "part": "A",
+   "long_side": NaN
+  }
+ ],
+ "ens_probs": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  [
+   0.21199430525302887,
+   0.15284645557403564,
+   0.00577695993706584,
+   0.0012005354510620236,
+   0.8401761054992676
+  ],
+  null,
+  null,
+  null,
+  null,
+  [
+   0.7024416923522949,
+   0.1287028044462204,
+   0.06692541390657425,
+   0.010898982174694538,
+   0.7934727668762207
+  ],
+  [
+   0.9721367955207825,
+   0.4592619240283966,
+   0.14365898072719574,
+   0.013795949518680573,
+   0.3832831382751465
+  ],
+  null,
+  null
+ ]
+}

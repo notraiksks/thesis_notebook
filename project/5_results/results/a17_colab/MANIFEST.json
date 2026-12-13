@@ -1,0 +1,12 @@
+{
+ "created": "2026-11-07T13:35:25",
+ "zip": "v2_a17.zip",
+ "zip_sha256": "8f4eb385bff11c7dc3e97f62cfc9a3f2e732953de0dac47498cee074a7cfd9c0",
+ "files": 8968,
+ "b18_sha256": "4806ab42637bb85ad9b8ea576ee09f42b8fd0125b4cbf68e63fe2db219ffefb8",
+ "notebooks_sha256": {
+  "12_stage2_training.ipynb": "e938083a00f6f972a0cee6a038d9e2a304e6675adf98eeadfc46f629e1863899",
+  "13_stage2_final_setup.ipynb": "9037b3dcaaa03f176ba8f2b1a33f3a8b3bc2139c0904748abf429b2e15bfa137"
+ },
+ "preregistration_stage2_sha256": "0d2e5d9a7bdbb5eaecdfbd2bb7107654afdf92b87df97a69645106d5cdd62d00"
+}

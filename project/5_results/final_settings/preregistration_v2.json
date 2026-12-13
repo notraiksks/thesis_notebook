@@ -1,0 +1,139 @@
+{
+  "_status": "FROZEN 2026-10-17 (detector section; approved and signed by the adviser, Christian V. Maderazo, M.Eng., on 2026-10-17; plain-language version ops/docs/PREREGISTRATION_FOR_ADVISER.md). The stage2 section stays DRAFT and is frozen separately before Stage 2 training. Changes = dated entries in 'amendments' with the reason, never silent edits; the SHA-256 of this file is recorded in ops/LOG.md (V2-0018).",
+  "inherits": "nothing: Pipeline-V2 is a standalone project (Rai, 2026-10-16); every rule is stated here",
+  "adviser_approval": {
+    "date": "2026-10-17",
+    "adviser": "Christian V. Maderazo, M.Eng.",
+    "decisions": {
+      "success_target_recall_det_test": 0.6,
+      "seeds_per_option": 3,
+      "choices_only_on_det_val_with_quadrat_val_tiebreak": "Yes",
+      "det_test_evaluated_once": "Yes"
+    },
+    "comment_verbatim": "The researchers shall not limit themselves to a success target of 0.60. If the researchers can achieve more than that, then that's better. The researchers shall not also limit themselves to a fixed decision. The researchers may use any kind of ways and means necessary (if any and where appropriate) that would give them better results. I trust that the researchers will make rational and logical decisions.",
+    "how_the_comment_is_applied": "0.60 is the minimum target, not a ceiling. Further options (recipes, image sizes, inference settings, data variants) may be explored before the test; each is added as a dated amendment BEFORE it is run and judged by the same det_val rule below. The integrity rules do not loosen: choices on det_val (+ quadrat val tie-break) only, det_test evaluated once, every result reported."
+  },
+  "detector": {
+    "task": "single class 'coral' (hard coral colonies; mushroom excluded)",
+    "training_data": "data/detector (Coral Quadrat 2 + Coral Quadrat MD, prepared by ops/tools/prepare_detector_data.py; 223/28/28 pictures, 3,602 boxes)",
+    "starting_weights": "COCO-pretrained yolov8s.pt (Ultralytics 8.4.173)",
+    "recipe": "ops/configs/detector/baseline.json (sha256 0752aa9076bca9b87c408b3c48f413b9e04b8afa14c088f2c97b95981fecde69): 640 px, <=100 epochs, patience 20, batch 16, AdamW lr0 0.001",
+    "compute": "Google Colab Pro, NVIDIA L4 for every compared run (machine 'colab_l4'); at most 50 compute units this month (V2-D018)",
+    "selection_data": "data/Detector-Boxing det_val (10 CoralNet images, 184 boxes) + the data/detector val split as tie-breaker. Never det_test, never the CoralNet test cohort.",
+    "primary_metric": "recall at IoU >= 0.5 (one-to-one greedy matching in order of confidence) at the operating confidence threshold, on data/Detector-Boxing det_test (20 CoralNet images). Scoring tool: ops/tools/eval_coralnet.py (unit tests ops/tests/test_eval.py, written before any box was scored).",
+    "operating_threshold": "for each trained run and inference mode, the confidence threshold that maximises pooled F1 on det_val; the same threshold is applied unchanged to det_test",
+    "secondary_metrics": [
+      "precision",
+      "F1",
+      "AP50 (all-point interpolation, threshold-free)",
+      "the same metrics under the protocol rule: ground-truth boxes and detections narrower than 1% of the image width are removed before scoring (the boxers were told to skip such colonies)",
+      "mAP50 on the data/detector test split"
+    ],
+    "comparator": "absolute target: det_test recall >= 0.60 (adviser, 2026-10-17); reported next to the inter-boxer ceiling on the 10 double-boxed det_test images",
+    "success_rule": "target met if the frozen configuration's det_test recall (mean of its 3 seeds) is >= 0.60; reported with the 95% image-bootstrap CI (2,000 resamples) and each seed's value, whatever the outcome",
+    "double_boxed_test_images": "the 10 det_test images boxed by both A and B are scored against each boxer separately and the two results averaged; the other 10 against their one boxer",
+    "seeds": "3 training seeds (0, 1, 2) per compared option; report each seed and the mean",
+    "options_compared_on_det_val": [
+      "colour arm: A = data/detector (raw Roboflow) vs B = data/detector-tint (raw + one CoralNet-like tinted copy per training picture; references never from the test cohort or det_test/det_val). Evidence: ops/reports/color2_20261016 (V2-0015).",
+      "inference mode: whole image at the training size vs sliced (overlapping 640 px tiles, 20% overlap, plus the whole-image pass, merged by class-agnostic NMS at IoU 0.5); both evaluated on the same trained runs",
+      "image size: after the colour arm is chosen, the chosen arm is trained at 1,280 px (3 seeds) and kept only if it wins by the same rule"
+    ],
+    "selection_rule": "the option with the higher mean det_val recall over its 3 seeds wins; a difference below 0.02 is a tie, broken by the higher mean quadrat val mAP50; if still tied, the simpler/cheaper option (raw data, whole image, 640 px)",
+    "input_colour": "original colours at inference (data/Coralnet; no colour pre-processing). Fallback only if arm B does not help: half-strength gray-world normalisation of training and CoralNet alike, added as an amendment first.",
+    "inter_boxer_ceiling": "recall of boxer A vs boxer B (and B vs A) on the 10 double-boxed det_test images, reported next to the detector's",
+    "single_test_run": "det_test is evaluated once, after the final configuration is written to ops/configs/final_detector.json; the tools refuse unless Rai types APPROVE V2 TEST <config_hash> (hash printed by ops/tools/eval_coralnet.py)"
+  },
+  "stage2": {
+    "_status": "DRAFT, not frozen (the adviser approval of 2026-10-17 covers the detector only)",
+    "labels": "[DRAFT] new health labels by the biologists on crops of the V2 detector's boxes from data/Coralnet (blind to any model output); classes LC/PB/DC/DCA plus OTHERS",
+    "input_colour": "original colours (data/Coralnet) for the biologists' grading and for the classifier (V2-D016)",
+    "splits": "[DRAFT] by image and by quadrat location; the CoralNet test cohort and det_test images never used for training or selection",
+    "metrics": "[DRAFT] macro-F1, per-class recall, confusion matrix, image-clustered bootstrap CIs; >= 3 seeds"
+  },
+  "amendments": [
+    {
+      "id": "A1",
+      "date": "2026-10-17 05:55 +08",
+      "decided_by": "Rai (option 1 of the V2-0025 checkpoint), under the adviser's 2026-10-17 comment",
+      "reason": "best configuration so far (arm B, 1,280 px, whole image) has det_val recall 0.500 < 0.60 target; cheap inference-side options are tried before any new training",
+      "adds": "inference options for the current best configuration (its 3 seeds): inference size 1,280 (as trained) / 1,600 / 1,920 px x test-time augmentation off / on (Ultralytics built-in augment=True: horizontal flip + two down-scales, merged)",
+      "selection": "same rule on det_val: mean recall over the 3 seeds at each run's max-F1 threshold; the winner must beat the current setting (1,280, no TTA) by > 0.02, otherwise the simpler/cheaper setting stays (smaller size, no TTA); quadrat val is not affected by inference settings, so no tie-break there",
+      "written_before_results": true,
+      "result": "2026-10-17 (V2-0027): no setting beat 1,280 / no TTA (0.500); larger sizes lower recall (1600: 0.435, 1920: 0.442; TTA 0.453-0.466) -> current setting kept"
+    },
+    {
+      "id": "A2",
+      "date": "2026-10-17 05:55 +08",
+      "decided_by": "Rai (option 2 of the V2-0025 checkpoint)",
+      "reason": "domain gap: the detector never sees CoralNet images in training; the 50 det_train images of data/Detector-Boxing were selected for exactly this (one image per quadrat, never det_val/det_test quadrats, never the test cohort)",
+      "adds": "arm C = data/detector-tint training set + the 50 det_train CoralNet images (square-cropped 2642 px, original colours) with the biologists' boxes (batches 3-5; one boxer per image); validation split unchanged (quadrat val); best inference settings from A1; 1,280 px, 3 seeds, same recipe otherwise",
+      "selection": "arm C replaces arm B only if its mean det_val recall is > 0.02 higher (same threshold rule); otherwise arm B stays",
+      "status": "boxes received 2026-10-17 18:08 (boxer A 25 images / 467 boxes, boxer B 25 / 440; 2 images without coral kept as background, confirmed by Rai); training set data/detector-armC (ops/tools/build_arm_c.py); recipe ops/configs/detector/baseline_1280.json",
+      "written_before_results": true,
+      "result": "2026-10-17 (V2-0031): arm C det_val recall 0.531 vs arm B 0.500 (+0.031 > 0.02) -> arm C replaces arm B"
+    },
+    {
+      "id": "A3",
+      "date": "2026-10-17 05:58 +08",
+      "decided_by": "Claude within Rai's option 1 (inference-side options), tier B",
+      "reason": "A1 showed recall falls as inference size grows; scale argument: Roboflow training pictures (mostly 4000 px wide) are shrunk ~3.1x to 1,280 px, CoralNet squares (2,642 px) only ~2.1x, so colonies look ~1.5x larger than in training; matching scale implies ~850 px",
+      "adds": "inference sizes 864 / 960 / 1,088 px (no TTA) for the same 3 runs (arm B, 1,280 px training)",
+      "selection": "same rule: must beat 1,280 / no TTA (0.500) by > 0.02 in mean det_val recall, else 1,280 stays",
+      "written_before_results": true,
+      "result": "2026-10-17 (V2-0027): 864: 0.404, 960: 0.424, 1,088: 0.437 vs 1,280: 0.500 -> recall peaks at the training size; scale argument not supported; 1,280 stays"
+    },
+    {
+      "id": "A4",
+      "date": "2026-10-17 18:21 +08",
+      "decided_by": "Rai (option 3: 'try and use yolov8m'), under the adviser's 2026-10-17 comment",
+      "reason": "best det_val recall so far 0.500 < 0.60; a larger model (YOLOv8m, ~2.8x the GFLOPs of YOLOv8s) may separate colonies better",
+      "adds": "model size: COCO-pretrained yolov8m.pt (Ultralytics 8.4.173), 1,280 px, recipe ops/configs/detector/baseline_1280_m.json = baseline_1280.json with model yolov8m.pt and batch 8 (16 at 1,280 px is not expected to fit the L4's 24 GB; Ultralytics accumulates gradients to its nominal batch of 64 for both 8 and 16, so the effective batch and weight decay are unchanged); everything else identical; 3 seeds; trained on the data arm that is best after A2 (arm B, or arm C if C wins); whole image at 1,280 px, no TTA",
+      "selection": "yolov8m replaces yolov8s only if its mean det_val recall is > 0.02 higher than yolov8s on the same data arm (same threshold rule); a smaller difference is a tie, broken by quadrat val mAP50; if still tied, yolov8s (simpler, cheaper) stays",
+      "order": "A2 (arm C, yolov8s) is trained and scored first; A4 follows on the selected data arm",
+      "written_before_results": true,
+      "result": "2026-10-17 (V2-0033): on arm C, yolov8m det_val recall 0.556 (sd 0.064) vs yolov8s 0.531 (+0.025 > 0.02) -> yolov8m replaces yolov8s"
+    },
+    {
+      "id": "A5",
+      "date": "2026-10-17 20:53 +08",
+      "decided_by": "Rai ('would having more boxed CoralNet images help?' -> 'run them'), tier C answered",
+      "reason": "decide with evidence whether asking the biologists to box more CoralNet training images is worth their time (do not default to 'annotate more')",
+      "adds": "learning-curve point: data/detector-armC25 = data/detector-tint + 25 of the 50 det_train images (every second image in db_id order, DB031, DB033, ... DB079; 505 boxes), yolov8s, baseline_1280.json, 3 seeds; yolov8s because its seed spread on arm C is smaller (sd 0.027 vs 0.064) and arms B (0 images, 0.500) and C (50 images, 0.531) already exist for it",
+      "diagnostic_rule": "a diagnostic, not a selection: more boxing is recommended if recall(50) - recall(25) >= 0.015 (at least half of the 0->50 gain of 0.031) or if A6 wins; otherwise the curve is called flat and more boxing is not recommended. Reported with every seed",
+      "written_before_results": true,
+      "result": "2026-10-17 (V2-0036): armC25 0.509 vs arm C 0.531 vs arm B 0.500 -> recall(50) - recall(25) = 0.022 >= 0.015: not flat; more boxing recommended"
+    },
+    {
+      "id": "A6",
+      "date": "2026-10-17 20:53 +08",
+      "decided_by": "Rai ('run them')",
+      "reason": "the 50 CoralNet images are 10% of the training pictures; giving them more weight tests whether more CoralNet signal helps without new boxes",
+      "adds": "data/detector-armC3x = data/detector-tint + the 50 det_train images listed three times (Ultralytics keeps the repeats: 596 entries, 150 CoralNet; checked on the laptop), yolov8s, baseline_1280.json, 3 seeds",
+      "selection": "compared with arm C (yolov8s, 0.531): 3x wins if mean det_val recall is > 0.02 higher; if it wins, yolov8m on 3x is added as a further amendment before the freeze; otherwise arm C + yolov8m stays the best configuration",
+      "written_before_results": true,
+      "result": "2026-10-17 (V2-0036): armC3x 0.562 vs arm C 0.531 (+0.031 > 0.02) -> 3x wins; yolov8m on 3x to be added as an amendment before the freeze"
+    },
+    {
+      "id": "A7",
+      "date": "2026-10-17 22:53 +08",
+      "decided_by": "Rai ('Box more first', 50 images), after A5/A6",
+      "reason": "A5 and A6 show that more CoralNet training signal raises det_val recall; 1,505 eligible images remain",
+      "adds": "batch 6 = data/Detector-Boxing/Box-Training-2 (50 new images, one per quadrat, new quadrats only, never the test cohort or det_val/det_test quadrats; ops/tools/make_box_training2.py, seed 20261017; 25 per boxer). Arm D3x = data/detector-tint + the 100 CoralNet training images (det_train + batch 6) listed three times (the A6 weighting). Trained at 1,280 px with yolov8s (baseline_1280.json) and yolov8m (baseline_1280_m.json), 3 seeds each. This replaces the yolov8m-on-C3x step promised by A6 (C3x is superseded by D3x).",
+      "selection": "the incumbent is arm C + yolov8m (0.556; C3x yolov8s 0.562 is a tie with it, < 0.02, and loses the quadrat val tie-break 0.636 vs 0.669). D3x yolov8m replaces the incumbent if its mean det_val recall is > 0.02 higher; then D3x yolov8s vs D3x yolov8m by the same rule (tie -> quadrat val mAP50, then yolov8s). D3x yolov8s alone vs C3x yolov8s is also reported as the next learning-curve point (diagnostic)",
+      "written_before_results": true,
+      "result": "2026-10-18 (V2-0040): D3x yolov8m det_val recall 0.661 (sd 0.017) vs incumbent arm C yolov8m 0.556 (+0.105 > 0.02) -> D3x yolov8m replaces the incumbent; D3x yolov8s 0.614 vs D3x yolov8m 0.661 (0.047 > 0.02) -> yolov8m. Diagnostic: yolov8s curve 0.500 / 0.509 / 0.531 / 0.562 / 0.614 for 0 / 25 / 50 / 50x3 / 100x3 CoralNet images"
+    },
+    {
+      "id": "A8",
+      "date": "2026-11-01 04:00 +08",
+      "decided_by": "Rai (2026-11-01, ops/LOG.md V2-0192): improvement run with a newly built E3x; selection tie wording made explicit (Rai: 'Within 0.02 either way = tie'); test on the 20 det_test + 10 For_Boxing test photos",
+      "reason": "Rai: improve the results with the 80 new boxed CoralNet photos (data/For_Boxing: 50 training, 20 validation, 10 test); A5-A7 showed det_val recall rising with more CoralNet training photos (yolov8s 0.500 / 0.531 / 0.614 for 0 / 50 / 100x3 images; D3x yolov8m 0.661)",
+      "adds": "arm E3x = data/detector-armE3x (ops/tools/build_arm_e.py): D3x + set E = the 50 For_Boxing training photos (FB001-FB050, boxes in data/Detector-Boxing/labels/A_train3 and B_train3), so the 150 CoralNet training photos are each listed three times (the A6/A7 weighting); 896 list entries. Unchanged: yolov8m, recipe baseline_1280_m.json, 1,280 px, seeds 0, 1, 2, Colab L4 (8 data loader workers, as the frozen D3x runs), best.pt by quadrat val fitness; inference whole photo at 1,280 px on CPU; threshold per seed = max pooled F1. det_val = det_val30 (Rai): the 10 det_val photos + the 20 For_Boxing validation photos (data/Detector-Boxing/eval/det_val30_gt.json, 661 boxes).",
+      "selection": "incumbent = the frozen D3x yolov8m runs (final_detector.json 5f0dbadf73, trained 2026-10-17/18 on Colab L4, not retrained), re-scored on det_val30 with each run's max-F1 threshold on det_val30. Means over the 3 seeds (each at its own max-F1 threshold on det_val30), rounded to 4 decimals before comparing. E3x replaces D3x if its mean det_val30 recall is MORE than 0.02 higher. A difference within 0.02 in either direction (E3x at most 0.02 higher or at most 0.02 lower; exactly 0.02 counts as within) is a tie, broken by the higher mean quadrat val mAP50; if that is also equal, D3x stays. If E3x is lower by more than 0.02, D3x stays. Also reported (not deciding): the 10 old and the 20 new det_val photos separately, precision, F1, AP50, 95% image-bootstrap ranges",
+      "test": "only if E3x is selected: E3x frozen as ops/configs/final_detector_a8.json (G7, Rai); Rai types APPROVE V2 TEST <its 10-character sha256>; scored ONCE on CPU with the det_val30 thresholds unchanged, on the 20 det_test photos (frozen scoring: both boxers, half weight on the 10 double-boxed photos) + the 10 For_Boxing test photos (Matthew's boxes only, data/Detector-Boxing/labels/A_test2). Headline: mean recall of the 3 seeds on all 30 photos with the 95% image-bootstrap range (2,000 resamples, the same draws for every seed); precision, F1, AP50; the old 20 and the new 10 photos separately; target recall >= 0.60 (unchanged). In the same session the frozen D3x (its frozen thresholds) is scored on the 10 new test photos, so both detectors have scores on the same 30 photos. If D3x stays: no new detector test; Rai decides how to continue",
+      "known_biases": "the For_Boxing validation and test boxes, except FB074/FB078 (boxed from scratch), started from D3x seed 0's pre-filled boxes (ops/LOG.md V2-0184), which favours D3x; D3x and E3x are trained in different Colab sessions (software versions recorded in each run record)",
+      "cost": "E3x 3 runs ~2.0-2.5 GPU-h on Colab L4 (D3x took 1.70 h; list 896 vs 746 entries); V2 ledger ~16.65 -> ~18.9 h",
+      "written_before_results": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "amendment": "A20",
+  "batch": "batch9",
+  "n_new": 732,
+  "labels": {
+    "LC": 413,
+    "OTHERS": 319
+  },
+  "isolated_from_batch8": true
+}

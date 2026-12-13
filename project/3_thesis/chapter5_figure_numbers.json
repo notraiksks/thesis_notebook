@@ -1,0 +1,153 @@
+{
+ "detector_training": {
+  "Seed 0": {
+   "epochs": 51,
+   "best_epoch": 31,
+   "map50_best_pct": 69.7
+  },
+  "Seed 1": {
+   "epochs": 45,
+   "best_epoch": 25,
+   "map50_best_pct": 71.1
+  },
+  "Seed 2": {
+   "epochs": 50,
+   "best_epoch": 30,
+   "map50_best_pct": 65.8
+  }
+ },
+ "classifier_training": {
+  "Filter Seed 0": {
+   "epochs": 18,
+   "best_epoch": 10,
+   "score_at_best_pct": 82.4
+  },
+  "Filter Seed 1": {
+   "epochs": 22,
+   "best_epoch": 14,
+   "score_at_best_pct": 81.6
+  },
+  "Filter Seed 2": {
+   "epochs": 23,
+   "best_epoch": 15,
+   "score_at_best_pct": 83.2
+  },
+  "Health classifier Seed 0": {
+   "epochs": 15,
+   "best_epoch": 7,
+   "score_at_best_pct": 82.1
+  },
+  "Health classifier Seed 1": {
+   "epochs": 16,
+   "best_epoch": 8,
+   "score_at_best_pct": 81.2
+  },
+  "Health classifier Seed 2": {
+   "epochs": 18,
+   "best_epoch": 10,
+   "score_at_best_pct": 82.0
+  }
+ },
+ "detector_pr_val30": {
+  "threshold": 0.51432,
+  "recall_pct": 74.3,
+  "precision_pct": 67.1,
+  "ap50_pct": 71.0
+ },
+ "detection_examples_val30": [
+  {
+   "image": "FB067_GOPR5512.JPG",
+   "recall_pct": 84,
+   "precision_pct": 86
+  },
+  {
+   "image": "DB030_GOPR5082.JPG",
+   "recall_pct": 62,
+   "precision_pct": 71
+  }
+ ],
+ "confusion_test": {
+  "matrix": [
+   [
+    386,
+    32,
+    2,
+    17,
+    28
+   ],
+   [
+    26,
+    144,
+    6,
+    3,
+    2
+   ],
+   [
+    3,
+    18,
+    117,
+    0,
+    4
+   ],
+   [
+    4,
+    0,
+    1,
+    115,
+    4
+   ],
+   [
+    28,
+    4,
+    2,
+    20,
+    59
+   ]
+  ],
+  "row_totals": [
+   465,
+   181,
+   142,
+   124,
+   113
+  ],
+  "accuracy_pct": 80.1
+ },
+ "patches_by_class": {
+  "LC": [
+   "GOPR5633_2024-08_003.jpg",
+   "GOPR3094_2024-07_000.jpg",
+   "GOPR4987_2024-08_003.jpg"
+  ],
+  "PB": [
+   "GOPR4990_2024-08_001.jpg",
+   "GOPR5620_2024-08_018.jpg",
+   "GOPR3682_2024-07_031.jpg"
+  ],
+  "DC": [
+   "GOPR3592_2024-07_034.jpg",
+   "GOPR3527_2024-07_004.jpg",
+   "GOPR3664_2024-07_003.jpg"
+  ],
+  "DCA": [
+   "GOPR4842_2024-08_006.jpg",
+   "GOPR5521_2024-08_026.jpg",
+   "GOPR3054_2024-07_006.jpg"
+  ],
+  "OTHERS": [
+   "GOPR3507_2024-07_024.jpg",
+   "GOPR4433_2024-08_012.jpg",
+   "GOPR5497_2024-08_051.jpg"
+  ]
+ },
+ "pipeline_example_val": {
+  "photo": "Harka-Piloto/Shallow/2024-07/T1/GOPR3883.JPG",
+  "counts": {
+   "OTHERS": 1,
+   "LC": 18,
+   "PB": 6,
+   "DC": 4,
+   "DCA": 1
+  }
+ }
+}

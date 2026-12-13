@@ -1,0 +1,232 @@
+{
+ "entry": "V2-0320",
+ "made_at": "2026-11-10T19:07:57",
+ "split": "Stage 2 validation photos (validation only; no test data)",
+ "key": "data/stage2-crops/validation_review20261107/labels.csv",
+ "key_note": "labels after the reference biologist's model-assisted review of 474 patches (171 changed, 13 UNSURE dropped)",
+ "setup": {
+  "detector": "ops/configs/final_detector_e3x_combined.json",
+  "stage2": "ops/configs/final_stage2_gray.json",
+  "stage2_config_hash": "95643e7e62",
+  "filter_threshold": 0.7107463479042053
+ },
+ "n_patches": 1199,
+ "n_photos": 268,
+ "n_matched": 908,
+ "coverage_all": 0.7573,
+ "coverage_per_label": {
+  "LC": 0.8318,
+  "PB": 0.8016,
+  "DC": 0.8678,
+  "DCA": 0.6711,
+  "OTHERS": 0.4837
+ },
+ "coverage_note": "share of labelled boxes (first frozen detector's boxes) that an E3x combined box reproduces at IoU >= 0.5; agreement with the old detector, not detector recall",
+ "NEW_matched": {
+  "macro_f1": 0.7964311873477705,
+  "f1": {
+   "LC": 0.8477951635846372,
+   "PB": 0.7230046948356808,
+   "DC": 0.8344370860927153,
+   "DCA": 0.7804878048780488
+  },
+  "recall_matched": {
+   "LC": 0.8142076502732241,
+   "PB": 0.7623762376237624,
+   "DC": 0.8344370860927153,
+   "DCA": 0.8,
+   "OTHERS": 0.651685393258427
+  },
+  "coral_rejected": 0.040293040293040296,
+  "others_rejected": 0.651685393258427,
+  "n_matched": 908
+ },
+ "NEW_macro_f1_ci95": [
+  0.7649,
+  0.8256
+ ],
+ "NEW_end_to_end_recall": {
+  "LC": 0.6772727272727272,
+  "PB": 0.6111111111111112,
+  "DC": 0.7241379310344828,
+  "DCA": 0.5369127516778524,
+  "OTHERS": 0.31521739130434784
+ },
+ "NEW_end_to_end_mean_health_recall": 0.6374,
+ "NEW_end_to_end_mean_health_recall_ci95": [
+  0.6023,
+  0.6712
+ ],
+ "without_A8_detector_test_photos": {
+  "n_patches": 1199,
+  "n_photos": 268,
+  "NEW_matched_macro_f1": 0.7964311873477705,
+  "NEW_end_to_end_recall": {
+   "LC": 0.6772727272727272,
+   "PB": 0.6111111111111112,
+   "DC": 0.7241379310344828,
+   "DCA": 0.5369127516778524,
+   "OTHERS": 0.31521739130434784
+  }
+ },
+ "OLD_same_patches": {
+  "macro_f1": 0.8014127073619283,
+  "f1": {
+   "LC": 0.8441926345609065,
+   "PB": 0.7281323877068558,
+   "DC": 0.8372093023255814,
+   "DCA": 0.7961165048543689
+  },
+  "recall_matched": {
+   "LC": 0.8142076502732241,
+   "PB": 0.7623762376237624,
+   "DC": 0.8344370860927153,
+   "DCA": 0.82,
+   "OTHERS": 0.6741573033707865
+  },
+  "coral_rejected": 0.03785103785103785,
+  "others_rejected": 0.6741573033707865,
+  "n_matched": 908
+ },
+ "OLD_same_patches_macro_f1_ci95": [
+  0.7709,
+  0.8307
+ ],
+ "OLD_all_patches": {
+  "macro_f1": 0.7860673986273831,
+  "f1": {
+   "LC": 0.8290398126463701,
+   "PB": 0.7276119402985075,
+   "DC": 0.8173913043478261,
+   "DCA": 0.7702265372168284
+  },
+  "recall_matched": {
+   "LC": 0.8045454545454546,
+   "PB": 0.7738095238095238,
+   "DC": 0.8103448275862069,
+   "DCA": 0.7986577181208053,
+   "OTHERS": 0.6630434782608695
+  },
+  "coral_rejected": 0.04729064039408867,
+  "others_rejected": 0.6630434782608695,
+  "n_matched": 1199
+ },
+ "NEW_minus_OLD_macro_f1": -0.005,
+ "NEW_minus_OLD_ci95": [
+  -0.0196,
+  0.0093
+ ],
+ "parity_old_path_vs_saved_A20_outputs": {
+  "filter_p_others_max_abs": 0.0014036893844604492,
+  "health_probs_max_abs": 0.009744644165039062,
+  "health_probs_p99_abs": 0.0010344736278057114,
+  "labels_differ_from_saved_outputs": 0
+ },
+ "detection_vs_V2_0226_cpu": {
+  "matched_same_flag": 1.0,
+  "matched_here": 908,
+  "matched_v2_0226": 908,
+  "box_max_abs_px_where_both": 4.547473508864641e-13
+ },
+ "mask_fallback_share": {
+  "new": 0.0,
+  "old": 0.0
+ },
+ "timing": {
+  "made_at": "2026-11-10T18:35:11",
+  "entry": "V2-0320",
+  "device": "cpu",
+  "torch": "2.14.1+cu130",
+  "gpu": null,
+  "load_seconds": 29.3,
+  "run_seconds_this_session": 32623.1,
+  "photos": 268,
+  "new_this_session": 908,
+  "old_this_session": 1199,
+  "ultralytics": "8.4.173",
+  "median_seconds_per_photo": 110.17,
+  "sum_seconds_photos": 32618.850000000006
+ },
+ "confusion_NEW": [
+  [
+   298,
+   39,
+   2,
+   15,
+   12
+  ],
+  [
+   19,
+   154,
+   17,
+   3,
+   9
+  ],
+  [
+   2,
+   16,
+   126,
+   0,
+   7
+  ],
+  [
+   6,
+   8,
+   1,
+   80,
+   5
+  ],
+  [
+   12,
+   7,
+   5,
+   7,
+   58
+  ]
+ ],
+ "confusion_OLD_same_patches": [
+  [
+   298,
+   38,
+   3,
+   16,
+   11
+  ],
+  [
+   23,
+   154,
+   14,
+   2,
+   9
+  ],
+  [
+   2,
+   16,
+   126,
+   0,
+   7
+  ],
+  [
+   5,
+   8,
+   1,
+   82,
+   4
+  ],
+  [
+   12,
+   5,
+   6,
+   6,
+   60
+  ]
+ ],
+ "confusion_order": [
+  "LC",
+  "PB",
+  "DC",
+  "DCA",
+  "OTHERS"
+ ],
+ "bootstrap": "2,000 photo resamples, numpy default_rng(0)"
+}

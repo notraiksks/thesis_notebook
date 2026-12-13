@@ -1,0 +1,478 @@
+{
+ "a12": {
+  "b1-6 (reference, re-scored)": {
+   "labels": "data/stage2-crops/b16/labels_consensus.csv",
+   "runs": {
+    "0": "266638b880+8192cbfa2c",
+    "1": "00e56e4d5e+4fb1e84a99",
+    "2": "4b35ec5398+13de0a676f"
+   },
+   "per_seed": {
+    "0": {
+     "macro_f1": 0.664,
+     "f1": {
+      "LC": 0.6754,
+      "PB": 0.6468,
+      "DC": 0.72,
+      "DCA": 0.6139
+     },
+     "coral_rejected": 0.0479,
+     "others_rejected": 0.5682,
+     "threshold": 0.845913
+    },
+    "1": {
+     "macro_f1": 0.6837,
+     "f1": {
+      "LC": 0.7089,
+      "PB": 0.6509,
+      "DC": 0.6593,
+      "DCA": 0.7158
+     },
+     "coral_rejected": 0.0479,
+     "others_rejected": 0.4545,
+     "threshold": 0.951456
+    },
+    "2": {
+     "macro_f1": 0.6754,
+     "f1": {
+      "LC": 0.7407,
+      "PB": 0.6445,
+      "DC": 0.6809,
+      "DCA": 0.6353
+     },
+     "coral_rejected": 0.0479,
+     "others_rejected": 0.5,
+     "threshold": 0.954888
+    }
+   },
+   "macro_f1_mean": 0.6744,
+   "macro_f1_sd": 0.0099
+  },
+  "b1-6+A11": {
+   "labels": "data/stage2-crops/b16a11/labels_consensus.csv",
+   "runs": {
+    "0": "4afb6aae10+d2c33f4c98",
+    "1": "b3fc1d7908+0cea5d0ead",
+    "2": "c689221eaf+9c9504b21f"
+   },
+   "per_seed": {
+    "0": {
+     "macro_f1": 0.6828,
+     "f1": {
+      "LC": 0.749,
+      "PB": 0.6632,
+      "DC": 0.6809,
+      "DCA": 0.6383
+     },
+     "coral_rejected": 0.0479,
+     "others_rejected": 0.5227,
+     "threshold": 0.787811
+    },
+    "1": {
+     "macro_f1": 0.7112,
+     "f1": {
+      "LC": 0.7603,
+      "PB": 0.701,
+      "DC": 0.7451,
+      "DCA": 0.6383
+     },
+     "coral_rejected": 0.0479,
+     "others_rejected": 0.5227,
+     "threshold": 0.798197
+    },
+    "2": {
+     "macro_f1": 0.6766,
+     "f1": {
+      "LC": 0.6894,
+      "PB": 0.628,
+      "DC": 0.7292,
+      "DCA": 0.6598
+     },
+     "coral_rejected": 0.0479,
+     "others_rejected": 0.4545,
+     "threshold": 0.959751
+    }
+   },
+   "macro_f1_mean": 0.6902,
+   "macro_f1_sd": 0.0184
+  },
+  "rule": "b1-6+A11 holdout mean 0.6902 > 0.6744 + 0.02 = 0.6944: False",
+  "adopted": false,
+  "kept_labels": "data/stage2-crops/b16/labels_consensus.csv",
+  "device_check": {
+   "b16_rescored_minus_v2_0109": -0.0,
+   "flag": false
+  },
+  "without_shared_quadrats": {
+   "quadrats": [
+    "Coral Garden S|T3|26",
+    "Harka Piloto D|T3|23"
+   ],
+   "n_holdout": 345,
+   "macro_f1_mean": {
+    "b1-6 (reference, re-scored)": 0.6624,
+    "b1-6+A11": 0.6813
+   },
+   "difference": 0.0189,
+   "full_holdout_difference": 0.0158,
+   "note": "report only (review V2-0132): A11 trains on other-month photos of these holdout quadrats; the A12 rule above decides"
+  },
+  "n_holdout": 357,
+  "device": "cuda:0"
+ },
+ "a14": {
+  "kept_labels": "data/stage2-crops/b16/labels_consensus.csv",
+  "holdout": {
+   "n": 357,
+   "a_ensemble3_L3": {
+    "macro_f1": 0.714,
+    "f1": {
+     "LC": 0.7414,
+     "PB": 0.7042,
+     "DC": 0.7292,
+     "DCA": 0.6813
+    },
+    "coral_rejected": 0.0479,
+    "others_rejected": 0.5227,
+    "threshold": 0.812375
+   },
+   "a_ensemble3_D8": {
+    "macro_f1": 0.7321,
+    "f1": {
+     "LC": 0.7712,
+     "PB": 0.7184,
+     "DC": 0.7423,
+     "DCA": 0.6966
+    },
+    "coral_rejected": 0.0479,
+    "others_rejected": 0.6136,
+    "threshold": 0.775944
+   },
+   "views": "D8",
+   "b_ensemble3": {
+    "macro_f1": 0.7321,
+    "f1": {
+     "LC": 0.7712,
+     "PB": 0.7184,
+     "DC": 0.7423,
+     "DCA": 0.6966
+    },
+    "coral_rejected": 0.0479,
+    "others_rejected": 0.6136,
+    "threshold": 0.775944
+   },
+   "b_ensemble5": {
+    "macro_f1": 0.7264,
+    "f1": {
+     "LC": 0.7833,
+     "PB": 0.7264,
+     "DC": 0.7292,
+     "DCA": 0.6667
+    },
+    "coral_rejected": 0.0479,
+    "others_rejected": 0.5682,
+    "threshold": 0.765409
+   },
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rule": "(a) D8 kept unless lower than L3; (b) 5 seeds kept unless lower than 3 (A14); unrounded"
+  },
+  "final": {
+   "views": "D8",
+   "view_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "runs": {
+    "0": "266638b880+8192cbfa2c",
+    "1": "00e56e4d5e+4fb1e84a99",
+    "2": "4b35ec5398+13de0a676f"
+   },
+   "ensemble_threshold_p_others": 0.736611,
+   "all_val": {
+    "macro_f1": 0.7337,
+    "f1": {
+     "LC": 0.7792,
+     "PB": 0.6754,
+     "DC": 0.7893,
+     "DCA": 0.6907
+    },
+    "coral_rejected": 0.0492,
+    "others_rejected": 0.6107,
+    "threshold": 0.736611
+   },
+   "val_only_macro_f1": 0.7349,
+   "per_seed_identity_all_val": {
+    "0": {
+     "run": "266638b880+8192cbfa2c",
+     "macro_f1": 0.691,
+     "f1": {
+      "LC": 0.7237,
+      "PB": 0.6336,
+      "DC": 0.7775,
+      "DCA": 0.6292
+     },
+     "coral_rejected": 0.0492,
+     "others_rejected": 0.4966,
+     "threshold": 0.824126
+    },
+    "1": {
+     "run": "00e56e4d5e+4fb1e84a99",
+     "macro_f1": 0.6989,
+     "f1": {
+      "LC": 0.7393,
+      "PB": 0.6311,
+      "DC": 0.7531,
+      "DCA": 0.6723
+     },
+     "coral_rejected": 0.0492,
+     "others_rejected": 0.4832,
+     "threshold": 0.929115
+    },
+    "2": {
+     "run": "4b35ec5398+13de0a676f",
+     "macro_f1": 0.6819,
+     "f1": {
+      "LC": 0.7459,
+      "PB": 0.6132,
+      "DC": 0.7382,
+      "DCA": 0.6302
+     },
+     "coral_rejected": 0.0492,
+     "others_rejected": 0.4362,
+     "threshold": 0.954888
+    }
+   },
+   "n_all_val": 1267,
+   "note": "all_val and val numbers are optimistic (val chose the epochs; all 1,267 set the threshold)"
+  },
+  "device": "cuda:0"
+ },
+ "a14_s224": {
+  "kept_labels": "data/stage2-crops/b16_s224/labels_consensus.csv",
+  "holdout": {
+   "n": 288,
+   "a_ensemble3_L3": {
+    "macro_f1": 0.7079,
+    "f1": {
+     "LC": 0.7579,
+     "PB": 0.7176,
+     "DC": 0.6571,
+     "DCA": 0.6988
+    },
+    "coral_rejected": 0.0469,
+    "others_rejected": 0.5938,
+    "threshold": 0.685798
+   },
+   "a_ensemble3_D8": {
+    "macro_f1": 0.717,
+    "f1": {
+     "LC": 0.7553,
+     "PB": 0.7356,
+     "DC": 0.6866,
+     "DCA": 0.6905
+    },
+    "coral_rejected": 0.0469,
+    "others_rejected": 0.5938,
+    "threshold": 0.667774
+   },
+   "views": "D8",
+   "b_ensemble3": {
+    "macro_f1": 0.717,
+    "f1": {
+     "LC": 0.7553,
+     "PB": 0.7356,
+     "DC": 0.6866,
+     "DCA": 0.6905
+    },
+    "coral_rejected": 0.0469,
+    "others_rejected": 0.5938,
+    "threshold": 0.667774
+   },
+   "b_ensemble5": {
+    "macro_f1": 0.7179,
+    "f1": {
+     "LC": 0.7676,
+     "PB": 0.7232,
+     "DC": 0.6667,
+     "DCA": 0.7143
+    },
+    "coral_rejected": 0.0469,
+    "others_rejected": 0.625,
+    "threshold": 0.639978
+   },
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "rule": "(a) D8 kept unless lower than L3; (b) 5 seeds kept unless lower than 3 (A14); unrounded"
+  },
+  "final": {
+   "views": "D8",
+   "view_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "runs": {
+    "0": "474b80b007+2ef4ec62a7",
+    "1": "edbd2cb557+8fae4472a6",
+    "2": "6cb0863b2b+3c0bb2ee78",
+    "3": "e69e66deb7+2d063c732f",
+    "4": "68bb5ab07d+f89fd75c22"
+   },
+   "ensemble_threshold_p_others": 0.604821,
+   "all_val": {
+    "macro_f1": 0.7304,
+    "f1": {
+     "LC": 0.7848,
+     "PB": 0.6694,
+     "DC": 0.781,
+     "DCA": 0.6865
+    },
+    "coral_rejected": 0.05,
+    "others_rejected": 0.6509,
+    "threshold": 0.604821
+   },
+   "val_only_macro_f1": 0.7311,
+   "per_seed_identity_all_val": {
+    "0": {
+     "run": "474b80b007+2ef4ec62a7",
+     "macro_f1": 0.6936,
+     "f1": {
+      "LC": 0.7394,
+      "PB": 0.6094,
+      "DC": 0.7893,
+      "DCA": 0.6364
+     },
+     "coral_rejected": 0.05,
+     "others_rejected": 0.6132,
+     "threshold": 0.807002
+    },
+    "1": {
+     "run": "edbd2cb557+8fae4472a6",
+     "macro_f1": 0.6876,
+     "f1": {
+      "LC": 0.749,
+      "PB": 0.6318,
+      "DC": 0.7508,
+      "DCA": 0.6187
+     },
+     "coral_rejected": 0.05,
+     "others_rejected": 0.6604,
+     "threshold": 0.684958
+    },
+    "2": {
+     "run": "6cb0863b2b+3c0bb2ee78",
+     "macro_f1": 0.6892,
+     "f1": {
+      "LC": 0.7555,
+      "PB": 0.6358,
+      "DC": 0.7421,
+      "DCA": 0.6235
+     },
+     "coral_rejected": 0.05,
+     "others_rejected": 0.4623,
+     "threshold": 0.718132
+    },
+    "3": {
+     "run": "e69e66deb7+2d063c732f",
+     "macro_f1": 0.7075,
+     "f1": {
+      "LC": 0.7591,
+      "PB": 0.6502,
+      "DC": 0.7746,
+      "DCA": 0.646
+     },
+     "coral_rejected": 0.05,
+     "others_rejected": 0.5094,
+     "threshold": 0.692439
+    },
+    "4": {
+     "run": "68bb5ab07d+f89fd75c22",
+     "macro_f1": 0.705,
+     "f1": {
+      "LC": 0.752,
+      "PB": 0.6517,
+      "DC": 0.7475,
+      "DCA": 0.6688
+     },
+     "coral_rejected": 0.05,
+     "others_rejected": 0.5943,
+     "threshold": 0.794174
+    }
+   },
+   "n_all_val": 1046,
+   "note": "all_val and val numbers are optimistic (val chose the epochs; all 1,267 set the threshold)"
+  },
+  "device": "cuda:0"
+ },
+ "a15": {
+  "n_holdout_ge_224": 288,
+  "normal": {
+   "macro_f1": 0.7136,
+   "f1": {
+    "LC": 0.765,
+    "PB": 0.7391,
+    "DC": 0.6667,
+    "DCA": 0.6835
+   },
+   "coral_rejected": 0.0469,
+   "others_rejected": 0.625,
+   "threshold": 0.723566
+  },
+  "s224": {
+   "macro_f1": 0.7179,
+   "f1": {
+    "LC": 0.7676,
+    "PB": 0.7232,
+    "DC": 0.6667,
+    "DCA": 0.7143
+   },
+   "coral_rejected": 0.0469,
+   "others_rejected": 0.625,
+   "threshold": 0.639978
+  },
+  "rule": "S224 0.7179 > normal 0.7136 + 0.02: False (same 288 holdout crops >= 224 px; unrounded)",
+  "adopted": false,
+  "final_labels": "data/stage2-crops/b16/labels_consensus.csv",
+  "final_key": "a14",
+  "device": "cuda:0"
+ },
+ "session": {
+  "finished_at": "2026-10-25T19:15:00",
+  "seconds": 8536,
+  "gpu": "NVIDIA L4",
+  "torch": "2.11.0+cu130",
+  "cpus": 12
+ }
+}

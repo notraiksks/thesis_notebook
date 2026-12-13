@@ -9,8 +9,8 @@ Coral with Algae). The researchers drew the boxes and gave the labels, and marin
 Open `final_workflow/00_index.ipynb` for the list of steps, then run the notebooks in order from 01 to 14. `ENVIRONMENT.md` explains
 the setup and how to run the two training notebooks on Google Colab.
 
-The images, the labels, and the trained models are not in this repository. The notebooks need them in the `data/`, `runs/`, and
-`models/` folders beside `notebooks/`.
+The images and the trained models are not in this repository. The notebooks need them, with the label files, in the `data/`, `runs/`, and
+`models/` folders beside `notebooks/`. Copies of the label files and all other project records are in `project/`. `START_HERE.md` explains them.
 
 ## What is in this folder
 

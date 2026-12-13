@@ -1,0 +1,39 @@
+{
+ "made_at": "2026-11-04T00:59:24",
+ "config_sha256": "a2b8b365bfc255490f624368c599a2490a9a1002e04feff03f0f88e0b5653ead",
+ "from_saved_predictions": {
+  "threshold": 0.51432,
+  "pooled_RPF1": [
+   0.7428,
+   0.6708,
+   0.705
+  ],
+  "leave_one_photo_out_RPF1": [
+   0.7383,
+   0.6676,
+   0.7011
+  ]
+ },
+ "threshold_equals_config": true,
+ "val_equals_config": true,
+ "from_scratch": {
+  "raw_vs_saved": {
+   "boxes_max_abs": 0.0,
+   "conf_max_abs": 0.0,
+   "count_mismatch": 0
+  },
+  "threshold": 0.51432,
+  "pooled_RPF1": [
+   0.7428,
+   0.6708,
+   0.705
+  ],
+  "leave_one_photo_out_RPF1": [
+   0.7383,
+   0.6676,
+   0.7011
+  ],
+  "minutes": 3.1,
+  "equal_to_saved": true
+ }
+}

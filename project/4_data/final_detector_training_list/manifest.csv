@@ -1,0 +1,6 @@
+path,sha256
+../detector-armC/manifest.csv,7b7fbc9781e2e42083119350e07df52eae5fa66c5101d4f5b4e26c8efb9c8634
+../detector-armC/data.yaml,84bb58ff33ccacb156368a1307a691f28e135aa2a9b0522602fd6dcc1b8947c3
+../detector-armD/manifest.csv,77cbb0feb36139f586a6df5fd42c4fbc4f664a2a11326207bc23880fd207b26f
+../detector-armE/manifest.csv,43d0f848d49bd2fb59a86f815cecff37b9358605beae1045b6552bd8c8537568
+repeat,detector-armC/images/train + detector-armD/images/train + detector-armE/images/train x3

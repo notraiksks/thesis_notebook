@@ -1,0 +1,29 @@
+{
+ "S100": {
+  "macro_f1": 0.7287,
+  "threshold": 0.688687,
+  "f1": {
+   "LC": 0.7834,
+   "PB": 0.6469,
+   "DC": 0.7692,
+   "DCA": 0.7152
+  },
+  "coral_rejected": 0.0495,
+  "others_rejected": 0.5833
+ },
+ "b18": {
+  "macro_f1": 0.7366,
+  "threshold": 0.810153,
+  "f1": {
+   "LC": 0.784,
+   "PB": 0.6726,
+   "DC": 0.7841,
+   "DCA": 0.7055
+  },
+  "coral_rejected": 0.0495,
+  "others_rejected": 0.5238
+ },
+ "difference": 0.0079,
+ "adopt_b18": false,
+ "rule": "A17: b18 adopted only if macro-F1 > S100 + 0.02 on the same 1,258 val patches (both optimistic)"
+}

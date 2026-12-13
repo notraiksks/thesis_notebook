@@ -1,0 +1,20 @@
+{
+  "amendment": "A18",
+  "base": "b18",
+  "added": 732,
+  "added_by_class": {
+    "LC": 413,
+    "OTHERS": 319
+  },
+  "rows": 8897,
+  "train": 7599,
+  "val": 1258,
+  "train_by_class": {
+    "LC": 2549,
+    "PB": 1610,
+    "DC": 1503,
+    "OTHERS": 1021,
+    "DCA": 916
+  },
+  "sha256": "54e4f6e4b43709c78f13ba78ad82c88f7eaf84b961f91e446eff3af1c665b20d"
+}

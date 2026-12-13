@@ -1,0 +1,9 @@
+{
+ "_about": "Inputs from outside Pipeline-V2 (read-only). Paths are relative to the Pipeline-V2 folder. The two files the adopted workflow needs are copied into this folder (2026-10-26, V2-0157, byte-identical to their sources); the look-alike reference photos are only referenced (used by the duplicate screen of prepare_detector_data.py, which excluded nothing).",
+ "excluded_photos": "data/external/excluded_photos.csv",
+ "boxing_selection_source": "data/external/boxing_selection",
+ "lookalike_reference_folders": [
+  "data/external/lookalike_reference/Detector-Boxing_uncropped"
+ ],
+ "_lookalike_note": "2026-12-05 (Rai, V2-0484): ../Improvement/Detector-Boxing/images (80 uncropped photos) copied here, sha256-identical, before the Thesis folder is deleted. ../Phase_2/CoralNet-Test-Images was already missing on this drive, so a re-run of the look-alike screen uses fewer references than the original run (which excluded nothing)."
+}

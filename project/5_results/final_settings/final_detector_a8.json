@@ -1,0 +1,96 @@
+{
+ "_status": "FROZEN 2026-11-02 11:03 +08 (G7 approved by Rai via AskUserQuestion: 'Freeze E3x (Recommended)'; ops/LOG.md V2-0201). Its sha256[:10] is the config_hash for APPROVE V2 TEST <config_hash>. Never edited after the freeze.",
+ "selected_by": "amendment A8 (preregistration_v2.json) on det_val30, notebook 08 of untrained_models (ops/LOG.md V2-0197/0198): tie (recall 0.6475 vs 0.6601, -0.0126); mean quadrat val mAP50 0.6889 > 0.6771",
+ "preregistration_sha256": "a2bfd87809156140127f7c5c0de9acef95d1d732c6c992772b21c60b2e914728",
+ "incumbent": {
+  "final_detector": "ops/configs/final_detector.json",
+  "final_detector_sha256": "5f0dbadf735c7c2b9bee497661265e58ce24771811bd93fc0ffaec32d735e800",
+  "config_hash": "5f0dbadf73"
+ },
+ "a8": {
+  "selected": "E3x",
+  "reason": "tie (recall 0.6475 vs 0.6601, -0.0126); mean quadrat val mAP50 0.6889 > 0.6771",
+  "recall_mean": {
+   "E3x": 0.6475,
+   "D3x": 0.6601
+  },
+  "recall_difference": -0.0126,
+  "quadrat_val_mAP50_mean": {
+   "E3x": 0.6889,
+   "D3x": 0.6771
+  },
+  "margin": 0.02
+ },
+ "model": "yolov8m.pt (COCO-pretrained, Ultralytics 8.4.173)",
+ "recipe": "ops/configs/detector/baseline_1280_m.json",
+ "recipe_sha256": "f466f82fd93365fc1169804fde81f1266064c03007dcf21b70e1217bf2244104",
+ "training_data": "data/detector-armE3x/data.yaml = data/detector + data/detector-tint + (data/detector-armC + data/detector-armD + data/detector-armE) x3",
+ "training_data_manifest_sha256": "d85d6c29e8b1216dec2bfae898e8937d271a8b53407c1c6a1865facf60ddaae0",
+ "train_imgsz": 1280,
+ "trained_on": "colab_l4",
+ "inference": {
+  "mode": "whole",
+  "imgsz": 1280,
+  "tta": false,
+  "device": "cpu",
+  "why_cpu": "det_test images stay on the laptop (never packed to Drive); thresholds re-derived on CPU det_val predictions by the same max pooled F1 rule; CPU and GPU det_val recall identical for all 3 seeds"
+ },
+ "threshold_rule": "per seed, the confidence that maximises pooled F1 on det_val30 (CPU predictions); applied unchanged to the A8 test",
+ "seeds": [
+  {
+   "run_id": "d4741280c7",
+   "seed": 0,
+   "weights": "runs/detector/d4741280c7/weights/best.pt",
+   "weights_sha256": "b4b6060964aa02b7eef0c5c1aa9b3062d756eca5aac7b6d73e7cd9dd742de745",
+   "det_val30_threshold": 0.3948,
+   "resumed": false
+  },
+  {
+   "run_id": "1c09c8c53f",
+   "seed": 1,
+   "weights": "runs/detector/1c09c8c53f/weights/best.pt",
+   "weights_sha256": "cf3d7c7276cd38c244003f6203213ec43d46b2370bd7663dd6b41c8e5c5fbc39",
+   "det_val30_threshold": 0.39825,
+   "resumed": false
+  },
+  {
+   "run_id": "8e2a325430",
+   "seed": 2,
+   "weights": "runs/detector/8e2a325430/weights/best.pt",
+   "weights_sha256": "2b955ed12127ad28d2d5d4b4ef5d991dc60ff101a3f2a3d4ddca263bdf93ece9",
+   "det_val30_threshold": 0.4805,
+   "resumed": false
+  }
+ ],
+ "det_val30_cpu": {
+  "E3x (new)": {
+   "recall": [
+    0.6657,
+    0.6399,
+    0.6369
+   ],
+   "recall_mean": 0.6475,
+   "thresholds": [
+    0.3948,
+    0.39825,
+    0.4805
+   ]
+  },
+  "D3x (frozen)": {
+   "recall": [
+    0.702,
+    0.6505,
+    0.6278
+   ],
+   "recall_mean": 0.6601,
+   "thresholds": [
+    0.43513,
+    0.41671,
+    0.3724
+   ]
+  }
+ },
+ "success_target_recall": 0.6,
+ "test": "only if E3x is selected: E3x frozen as ops/configs/final_detector_a8.json (G7, Rai); Rai types APPROVE V2 TEST <its 10-character sha256>; scored ONCE on CPU with the det_val30 thresholds unchanged, on the 20 det_test photos (frozen scoring: both boxers, half weight on the 10 double-boxed photos) + the 10 For_Boxing test photos (Matthew's boxes only, data/Detector-Boxing/labels/A_test2). Headline: mean recall of the 3 seeds on all 30 photos with the 95% image-bootstrap range (2,000 resamples, the same draws for every seed); precision, F1, AP50; the old 20 and the new 10 photos separately; target recall >= 0.60 (unchanged). In the same session the frozen D3x (its frozen thresholds) is scored on the 10 new test photos, so both detectors have scores on the same 30 photos. If D3x stays: no new detector test; Rai decides how to continue",
+ "known_biases": "the For_Boxing validation and test boxes, except FB074/FB078 (boxed from scratch), started from D3x seed 0's pre-filled boxes (ops/LOG.md V2-0184), which favours D3x; D3x and E3x are trained in different Colab sessions (software versions recorded in each run record)"
+}

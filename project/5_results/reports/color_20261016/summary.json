@@ -1,0 +1,128 @@
+{
+ "raw": {
+  "means_by_source": {
+   "CoralNet": {
+    "L": 53.95,
+    "a": -14.08,
+    "b": -6.9,
+    "chroma": 25.85,
+    "white_frac": 0.0
+   },
+   "Roboflow": {
+    "L": 50.43,
+    "a": -2.19,
+    "b": -2.8,
+    "chroma": 11.3,
+    "white_frac": 0.02
+   }
+  },
+  "centroid_distance_ab": 12.58,
+  "bhattacharyya_ab": 1.937
+ },
+ "normalised": {
+  "means_by_source": {
+   "CoralNet": {
+    "L": 51.22,
+    "a": -1.74,
+    "b": -0.67,
+    "chroma": 10.77,
+    "white_frac": 0.08
+   },
+   "Roboflow": {
+    "L": 50.19,
+    "a": -1.51,
+    "b": -0.55,
+    "chroma": 8.28,
+    "white_frac": 0.08
+   }
+  },
+  "centroid_distance_ab": 0.26,
+  "bhattacharyya_ab": 0.101
+ },
+ "gains": {
+  "CoralNet": {
+   "gain_r": {
+    "median": 1.32,
+    "max": 2.0
+   },
+   "gain_g": {
+    "median": 0.85,
+    "max": 1.1
+   },
+   "gain_b": {
+    "median": 0.86,
+    "max": 1.21
+   }
+  },
+  "Roboflow": {
+   "gain_r": {
+    "median": 1.0,
+    "max": 1.81
+   },
+   "gain_g": {
+    "median": 0.99,
+    "max": 1.03
+   },
+   "gain_b": {
+    "median": 1.0,
+    "max": 1.2
+   }
+  }
+ },
+ "white_area": {
+  "by_source": {
+   "CoralNet": {
+    "raw": 0.0046,
+    "normalised": 0.0839,
+    "white_change": 0.0793
+   },
+   "Roboflow": {
+    "raw": 0.0235,
+    "normalised": 0.0815,
+    "white_change": 0.058
+   }
+  },
+  "largest_losses": [
+   {
+    "file": "data\\detector\\images\\train\\cqmd__pb280073__782478f3.jpg",
+    "raw": 0.127,
+    "normalised": 0.076
+   },
+   {
+    "file": "data\\detector\\images\\train\\cqmd__pb280024__be733459.jpg",
+    "raw": 0.065,
+    "normalised": 0.031
+   },
+   {
+    "file": "data\\detector\\images\\train\\cqmd__pb280051__2ab1cb2a.jpg",
+    "raw": 0.032,
+    "normalised": 0.016
+   },
+   {
+    "file": "data\\detector\\images\\test\\cqmd__pb280043__745e4f36.jpg",
+    "raw": 0.052,
+    "normalised": 0.043
+   },
+   {
+    "file": "data\\Coralnet\\Harka-Piloto\\Deep\\2024-08\\T2\\GOPR5375.JPG",
+    "raw": 0.061,
+    "normalised": 0.053
+   },
+   {
+    "file": "data\\detector\\images\\train\\cqmd__pb280040__fd7a9859.jpg",
+    "raw": 0.033,
+    "normalised": 0.027
+   },
+   {
+    "file": "data\\detector\\images\\val\\cqmd__pb280031__e48a6f7a.jpg",
+    "raw": 0.057,
+    "normalised": 0.052
+   },
+   {
+    "file": "data\\Coralnet\\Harka-Piloto\\Deep\\2024-08\\T1\\GOPR5317.JPG",
+    "raw": 0.062,
+    "normalised": 0.061
+   }
+  ]
+ }
+}

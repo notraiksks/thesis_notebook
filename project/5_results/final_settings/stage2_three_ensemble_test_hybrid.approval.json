@@ -1,0 +1,7 @@
+{
+  "phrase": "APPROVE V2 TEST e03c3f355f",
+  "config_sha256": "e03c3f355f3853ae9360fc7e493af96e771576c9eb98894112925ca31d00ab44",
+  "approved_at_local": "2026-11-08T13:08:23.057376",
+  "source": "Rai exact chat approval",
+  "scope": "Fixed A22 stored-crop S100/RGB/Gray comparison, bounded L4 then CPU completion; no training/no auto adoption"
+}

@@ -1,0 +1,18 @@
+{
+  "log_entry": "V2-0296",
+  "completed_runs": 9,
+  "verified": true,
+  "test_patches_in_training": null,
+  "test_part_a": 208,
+  "test_part_b": 162,
+  "training_health": 6703,
+  "validation_unchanged": true,
+  "clean_A20_result": null,
+  "adopted": false,
+  "additional_measured_L4_hours": 1.7925799953937531,
+  "metrics_verified": true,
+  "input_provenance_status": "unresolved_after_user_reports_post_training_upload",
+  "training_origin_confirmed": false,
+  "test_patches_in_previously_inspected_archive": 370,
+  "correction": "Saved outputs reference modified53a7b3db ZIP; current Drive manifest references original39b44a6f ZIP. Do not attribute altered inputs to intended clean run until reconciled."
+}

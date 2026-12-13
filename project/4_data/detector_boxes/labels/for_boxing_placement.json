@@ -1,0 +1,73 @@
+{
+ "made_by": "ops/tools/for_boxing_labels.py place (V2-0190)",
+ "rule": "For_Boxing exports split by role: train -> <boxer>_train3, val -> <boxer>_val2, test -> A_test2 (Raiken only)",
+ "sources": {
+  "A": {
+   "path": "data/For_Boxing/labels/A/instances_default.json",
+   "sha256": "271f0385030ed8965205323cc7e720ce6f8513e694b81b896249252deb0febe0"
+  },
+  "B": {
+   "path": "data/For_Boxing/labels/B/instances_default.json",
+   "sha256": "128a0b4eb09597ba2801d3a9ead5a548fbb819e196fc50c15e90068deb89acff"
+  },
+  "A-extra": {
+   "path": "data/For_Boxing/labels/A-extra/instances_default.json",
+   "sha256": "32d380df115b06d8e3e99193b16317d0d1f748d0140a60a1b6a284b13a2df1c6"
+  }
+ },
+ "outputs": {
+  "A_test2": {
+   "photos": 10,
+   "boxes": 230,
+   "photos_without_box": [],
+   "from": [
+    "A",
+    "A-extra"
+   ],
+   "sha256": "4e22296e856dc22d99db8cedc3ec471533dbaee7955896e60f8abe6fdafbf8a7"
+  },
+  "A_train3": {
+   "photos": 25,
+   "boxes": 470,
+   "photos_without_box": [
+    "FB009_GOPR4685.JPG",
+    "FB015_GOPR4835.JPG"
+   ],
+   "from": [
+    "A"
+   ],
+   "sha256": "35b8078d29818ee437edab59f20a2cb3f23f438aeae72efe8c10ff61b4fc1be8"
+  },
+  "A_val2": {
+   "photos": 10,
+   "boxes": 214,
+   "photos_without_box": [],
+   "from": [
+    "A"
+   ],
+   "sha256": "d9e2f52b4cc840e23b3c0d62eb078cd1f71b3cac4ef15aa71ae7e52a31bfca74"
+  },
+  "B_train3": {
+   "photos": 25,
+   "boxes": 628,
+   "photos_without_box": [
+    "FB018_GOPR5003.JPG"
+   ],
+   "from": [
+    "B"
+   ],
+   "sha256": "5b67ac602161c94aa045a7390b940bcecb6ff5e41b225fd5f9f6cb44e2988b2d"
+  },
+  "B_val2": {
+   "photos": 10,
+   "boxes": 263,
+   "photos_without_box": [],
+   "from": [
+    "B"
+   ],
+   "sha256": "c9e8a64577529caef8f2fa5cbf08cb831087a7a9414a53273642d252f20b5384"
+  }
+ },
+ "test_photos_not_yet_boxed": [],
+ "not_used": []
+}

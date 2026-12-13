@@ -1,0 +1,1001 @@
+crop_id,label,status,labels,double,image,site,depth,month,quadrat_key,split
+GOPR5354_2024-08_022,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T2/GOPR5354.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|5,train
+GOPR5319_2024-08_028,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T1/GOPR5319.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|29,train
+GOPR5351_2024-08_004,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T2/GOPR5351.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|2,train
+GOPR3583_2024-07_009,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3583.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|22,train
+GOPR5440_2024-08_002,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5440.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|30,train
+GOPR4621_2024-08_002,DC,used,DC,False,Coral-Garden/Deep/2024-08/T2/GOPR4621.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T2|34,train
+GOPR3383_2024-07_016,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T1/GOPR3383.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|7,train
+GOPR3673_2024-07_022,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3673.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|4,train
+GOPR4709_2024-08_000,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T1/GOPR4709.JPG,Sapangan,Deep,2024-08,Sapangan|T1|4,train
+GOPR5383_2024-08_016,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5383.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|34,train
+GOPR3587_2024-07_051,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3587.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|26,val
+GOPR3116_2024-07_014,DC,used,DC,False,Coral-Garden/Shallow/2024-07/T1/GOPR3116.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|29,train
+GOPR4564_2024-08_007,PB,used,PB,False,Coral-Garden/Deep/2024-08/T1/GOPR4564.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T1|29,train
+GOPR5431_2024-08_020,DC,used,DC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5431.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|21,val
+GOPR5590_2024-08_033,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5590.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|4,train
+GOPR4650_2024-08_002,DC,used,DC,False,Coral-Garden/Deep/2024-08/T3/GOPR4650.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T3|5,val
+GOPR5622_2024-08_009,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5622.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|36,train
+GOPR3202_2024-07_001,DC,used,DC,False,Coral-Garden/Shallow/2024-07/T3/GOPR3202.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|5,val
+GOPR4681_2024-08_010,DCA,used,DCA,False,Coral-Garden/Deep/2024-08/T3/GOPR4681.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T3|36,val
+GOPR3754_2024-07_039,DCA,used,DCA,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3754.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|15,train
+GOPR3604_2024-07_012,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3604.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|43,train
+GOPR3670_2024-07_021,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3670.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|1,train
+GOPR2985_2024-07_015,DC,used,DC,False,Coral-Garden/Deep/2024-07/T2/GOPR2985.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|16,train
+GOPR2935_2024-07_005,PB,used,PB,False,Coral-Garden/Deep/2024-07/T1/GOPR2935.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T1|20,train
+GOPR5590_2024-08_024,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5590.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|4,train
+GOPR3149_2024-07_012,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T2/GOPR3149.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|6,val
+GOPR3115_2024-07_010,DC,used,DC,False,Coral-Garden/Shallow/2024-07/T1/GOPR3115.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|28,train
+GOPR4718_2024-08_011,DCA,used,DCA,False,Sapangan/Deep/2024-08/T1/GOPR4718.JPG,Sapangan,Deep,2024-08,Sapangan|T1|12,train
+GOPR5296_2024-08_007,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T1/GOPR5296.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|6,val
+GOPR3408_2024-07_003,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T1/GOPR3408.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|32,train
+GOPR5297_2024-08_009,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5297.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|7,train
+GOPR5625_2024-08_019,DCA,used,DCA,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5625.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|39,val
+GOPR3765_2024-07_008,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3765.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|24,train
+GOPR5607_2024-08_000,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5607.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|21,train
+P7031646_2024-07_004,DC,used,DC,False,Sapangan/Deep/2024-07/T1/P7031646.JPG,Sapangan,Deep,2024-07,Sapangan|T1|15,train
+GOPR5055_2024-08_010,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T3/GOPR5055.JPG,Sapangan,Deep,2024-08,Sapangan|T3|26,val
+GOPR5559_2024-08_010,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5559.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|29,train
+GOPR3603_2024-07_024,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3603.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|42,val
+GOPR5383_2024-08_012,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5383.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|34,train
+GOPR3711_2024-07_009,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3711.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|42,train
+GOPR3440_2024-07_005,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3440.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|10,train
+GOPR5552_2024-08_005,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5552.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|22,train
+GOPR3893_2024-07_016,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3893.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|6,train
+GOPR3660_2024-07_040,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3660.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|45,train
+GOPR5622_2024-08_019,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5622.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|36,train
+GOPR5475_2024-08_014,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5475.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|4,train
+GOPR3515_2024-07_014,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T3/GOPR3515.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|29,train
+GOPR3527_2024-07_000,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3527.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|41,train
+GOPR4893_2024-08_008,PB,used,PB,False,Coral-Garden/Shallow/2024-08/T2/GOPR4893.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T2|1,train
+GOPR4815_2024-08_002,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T2/GOPR4815.JPG,Sapangan,Deep,2024-08,Sapangan|T2|50,val
+GOPR2929_2024-07_001,DCA,used,DCA,False,Coral-Garden/Deep/2024-07/T1/GOPR2929.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T1|14,train
+GOPR4441_2024-08_008,DCA,used,DCA,False,Giant-Clam/Shallow/2024-08/T2/GOPR4441.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|21,val
+GOPR3660_2024-07_041,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3660.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|45,train
+GOPR2985_2024-07_019,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-07/T2/GOPR2985.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|16,train
+GOPR3887_2024-07_011,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3887.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|12,train
+GOPR3639_2024-07_033,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-07/T2/GOPR3639.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|24,val
+GOPR3124_2024-07_007,DCA,used,DCA,False,Coral-Garden/Shallow/2024-07/T1/GOPR3124.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|37,train
+GOPR3524_2024-07_017,PB,used,PB,False,Giant-Clam/Shallow/2024-07/T3/GOPR3524.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|38,val
+GOPR4509_2024-08_013,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-08/T3/GOPR4509.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|37,train
+GOPR3533_2024-07_007,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T3/GOPR3533.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|47,train
+GOPR3587_2024-07_048,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3587.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|26,val
+GOPR4839_2024-08_004,PB,used,PB,False,Coral-Garden/Shallow/2024-08/T1/GOPR4839.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T1|16,val
+GOPR3305_2024-07_024,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T2/GOPR3305.JPG,Sapangan,Deep,2024-07,Sapangan|T2|41,val
+GOPR3362_2024-07_006,DCA,used,DCA,False,Sapangan/Deep/2024-07/T3/GOPR3362.JPG,Sapangan,Deep,2024-07,Sapangan|T3|44,train
+GOPR3799_2024-07_026,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3799.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|4,train
+GOPR3673_2024-07_001,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3673.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|4,train
+GOPR5351_2024-08_001,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T2/GOPR5351.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|2,train
+GOPR4444_2024-08_022,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T2/GOPR4444.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|24,train
+GOPR3830_2024-07_010,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3830.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|35,val
+GOPR3408_2024-07_005,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T1/GOPR3408.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|32,train
+GOPR3026_2024-07_001,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-07/T3/GOPR3026.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T3|2,val
+GOPR5354_2024-08_018,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T2/GOPR5354.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|5,train
+GOPR5625_2024-08_034,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5625.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|39,val
+GOPR3582_2024-07_003,DCA,used,DCA,False,Harka-Piloto/Deep/2024-07/T1/GOPR3582.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|21,val
+GOPR3594_2024-07_004,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3594.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|33,train
+GOPR3660_2024-07_005,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3660.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|45,train
+GOPR5622_2024-08_008,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5622.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|36,train
+GOPR3442_2024-07_000,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3442.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|12,train
+GOPR3895_2024-07_063,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3895.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|4,train
+GOPR3130_2024-07_013,DCA,used,DCA,False,Coral-Garden/Shallow/2024-07/T1/GOPR3130.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|43,train
+GOPR3191_2024-07_001,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T2/GOPR3191.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|48,train
+GOPR5408_2024-08_021,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5408.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|2,train
+GOPR4506_2024-08_005,DCA,used,DCA,False,Giant-Clam/Shallow/2024-08/T3/GOPR4506.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|34,train
+GOPR5296_2024-08_043,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T1/GOPR5296.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|6,val
+GOPR3603_2024-07_008,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3603.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|42,val
+GOPR3522_2024-07_008,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3522.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|36,train
+GOPR3383_2024-07_009,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T1/GOPR3383.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|7,train
+GOPR5335_2024-08_024,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5335.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|45,train
+GOPR3665_2024-07_020,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3665.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|50,val
+GOPR5486_2024-08_011,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5486.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|15,train
+GOPR3062_2024-07_007,DC,used,DC,False,Coral-Garden/Deep/2024-07/T3/GOPR3062.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T3|38,val
+GOPR3864_2024-07_025,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3864.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|35,train
+GOPR5487_2024-08_022,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5487.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|16,val
+GOPR4713_2024-08_004,LC,used,LC,False,Sapangan/Deep/2024-08/T1/GOPR4713.JPG,Sapangan,Deep,2024-08,Sapangan|T1|7,train
+GOPR3743_2024-07_002,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3743.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|4,train
+GOPR3287_2024-07_005,DC,used,DC,False,Sapangan/Deep/2024-07/T2/GOPR3287.JPG,Sapangan,Deep,2024-07,Sapangan|T2|23,train
+GOPR4783_2024-08_013,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T2/GOPR4783.JPG,Sapangan,Deep,2024-08,Sapangan|T2|19,train
+GOPR3515_2024-07_016,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3515.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|29,train
+GOPR4725_2024-08_000,DCA,used,DCA,False,Sapangan/Deep/2024-08/T1/GOPR4725.JPG,Sapangan,Deep,2024-08,Sapangan|T1|19,train
+GOPR3839_2024-07_018,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3839.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|44,train
+GOPR4783_2024-08_004,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T2/GOPR4783.JPG,Sapangan,Deep,2024-08,Sapangan|T2|19,train
+GOPR3022_2024-07_007,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-07/T2/GOPR3022.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|50,val
+GOPR5431_2024-08_011,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5431.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|21,val
+GOPR3458_2024-07_010,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3458.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|28,train
+GOPR3507_2024-07_019,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3507.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|21,train
+GOPR3028_2024-07_000,DCA,used,DCA,False,Coral-Garden/Deep/2024-07/T3/GOPR3028.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T3|4,val
+GOPR3001_2024-07_009,LC,used,LC,False,Coral-Garden/Deep/2024-07/T2/GOPR3001.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|32,train
+GOPR3651_2024-07_013,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3651.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|36,train
+GOPR4635_2024-08_003,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-08/T2/GOPR4635.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T2|48,val
+GOPR3202_2024-07_009,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-07/T3/GOPR3202.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|5,val
+GOPR4650_2024-08_004,DC,used,DC,False,Coral-Garden/Deep/2024-08/T3/GOPR4650.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T3|5,val
+P7031646_2024-07_003,DC,used,DC,False,Sapangan/Deep/2024-07/T1/P7031646.JPG,Sapangan,Deep,2024-07,Sapangan|T1|15,train
+GOPR4429_2024-08_004,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T2/GOPR4429.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|9,train
+GOPR5358_2024-08_010,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T2/GOPR5358.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|9,train
+GOPR5559_2024-08_008,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5559.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|29,train
+GOPR5625_2024-08_014,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5625.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|39,val
+GOPR4926_2024-08_003,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-08/T2/GOPR4926.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T2|32,train
+GOPR5374_2024-08_025,DCA,used,DCA,False,Harka-Piloto/Deep/2024-08/T2/GOPR5374.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|25,train
+GOPR5366_2024-08_013,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5366.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|17,train
+GOPR3636_2024-07_030,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3636.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|21,train
+GOPR5319_2024-08_025,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5319.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|29,train
+GOPR5388_2024-08_017,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T2/GOPR5388.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|39,train
+GOPR4809_2024-08_002,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T2/GOPR4809.JPG,Sapangan,Deep,2024-08,Sapangan|T2|44,train
+GOPR3587_2024-07_022,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3587.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|26,val
+GOPR3769_2024-07_003,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3769.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|28,train
+GOPR5480_2024-08_023,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5480.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|9,val
+P7031642_2024-07_000,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T1/P7031642.JPG,Sapangan,Deep,2024-07,Sapangan|T1|11,train
+GOPR3830_2024-07_008,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3830.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|35,val
+GOPR5472_2024-08_015,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5472.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|1,train
+GOPR3148_2024-07_009,PB,used,PB,False,Coral-Garden/Shallow/2024-07/T2/GOPR3148.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|5,train
+GOPR3670_2024-07_027,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3670.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|1,train
+GOPR5056_2024-08_005,DCA,used,DCA,False,Sapangan/Deep/2024-08/T3/GOPR5056.JPG,Sapangan,Deep,2024-08,Sapangan|T3|27,train
+GOPR3671_2024-07_017,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3671.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|2,train
+GOPR5291_2024-08_027,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5291.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|1,train
+GOPR3231_2024-07_003,PB,used,PB,False,Coral-Garden/Shallow/2024-07/T3/GOPR3231.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|34,train
+GOPR5618_2024-08_028,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5618.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|32,train
+GOPR3603_2024-07_027,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3603.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|42,val
+GOPR4444_2024-08_013,DC,used,DC,False,Giant-Clam/Shallow/2024-08/T2/GOPR4444.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|24,train
+GOPR3671_2024-07_006,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3671.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|2,train
+GOPR5358_2024-08_021,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5358.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|9,train
+GOPR5351_2024-08_011,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T2/GOPR5351.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|2,train
+GOPR3603_2024-07_036,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3603.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|42,val
+GOPR3527_2024-07_002,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3527.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|41,train
+GOPR3458_2024-07_008,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T2/GOPR3458.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|28,train
+GOPR5552_2024-08_002,DCA,used,DCA,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5552.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|22,train
+GOPR5366_2024-08_023,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T2/GOPR5366.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|17,train
+GOPR4461_2024-08_001,PB,used,PB,False,Giant-Clam/Shallow/2024-08/T2/GOPR4461.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|41,train
+GOPR3563_2024-07_028,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3563.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|2,train
+GOPR3660_2024-07_002,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3660.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|45,train
+GOPR5049_2024-08_013,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T3/GOPR5049.JPG,Sapangan,Deep,2024-08,Sapangan|T3|20,train
+GOPR5487_2024-08_034,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5487.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|16,val
+GOPR3660_2024-07_036,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3660.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|45,train
+GOPR5573_2024-08_012,DCA,used,DCA,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5573.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|43,val
+GOPR3458_2024-07_003,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3458.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|28,train
+GOPR3799_2024-07_012,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3799.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|4,train
+GOPR5449_2024-08_007,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5449.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|39,train
+GOPR5335_2024-08_001,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5335.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|45,train
+GOPR4972_2024-08_001,LC,used,LC,False,Coral-Garden/Shallow/2024-08/T3/GOPR4972.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T3|15,train
+GOPR3260_2024-07_012,LC,used,LC,False,Sapangan/Deep/2024-07/T1/GOPR3260.JPG,Sapangan,Deep,2024-07,Sapangan|T1|4,train
+GOPR3675_2024-07_005,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-07/T3/GOPR3675.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|6,train
+GOPR3210_2024-07_005,DC,used,DC,False,Coral-Garden/Shallow/2024-07/T3/GOPR3210.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|13,val
+GOPR3533_2024-07_003,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3533.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|47,train
+GOPR3563_2024-07_030,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3563.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|2,train
+GOPR3116_2024-07_004,PB,used,PB,False,Coral-Garden/Shallow/2024-07/T1/GOPR3116.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|29,train
+GOPR3061_2024-07_019,DC,used,DC,False,Coral-Garden/Deep/2024-07/T3/GOPR3061.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T3|37,train
+GOPR5449_2024-08_031,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T3/GOPR5449.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|39,train
+GOPR3362_2024-07_001,LC,used,LC,False,Sapangan/Deep/2024-07/T3/GOPR3362.JPG,Sapangan,Deep,2024-07,Sapangan|T3|44,train
+GOPR3639_2024-07_039,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3639.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|24,val
+GOPR3839_2024-07_015,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3839.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|44,train
+GOPR3887_2024-07_019,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3887.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|12,train
+GOPR3522_2024-07_007,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T3/GOPR3522.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|36,train
+GOPR5437_2024-08_021,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T3/GOPR5437.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|27,train
+GOPR5437_2024-08_024,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5437.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|27,train
+GOPR4634_2024-08_018,LC,used,LC,False,Coral-Garden/Deep/2024-08/T2/GOPR4634.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T2|47,train
+GOPR4477_2024-08_000,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T3/GOPR4477.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|5,train
+GOPR5480_2024-08_016,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5480.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|9,val
+GOPR3231_2024-07_009,DC,used,DC,False,Coral-Garden/Shallow/2024-07/T3/GOPR3231.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|34,train
+GOPR3583_2024-07_039,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3583.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|22,train
+GOPR3864_2024-07_045,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3864.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|35,train
+GOPR5552_2024-08_004,DC,used,DC,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5552.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|22,train
+GOPR4444_2024-08_001,PB,used,PB,False,Giant-Clam/Shallow/2024-08/T2/GOPR4444.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|24,train
+GOPR4426_2024-08_013,PB,used,PB,False,Giant-Clam/Shallow/2024-08/T2/GOPR4426.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|6,train
+GOPR3594_2024-07_018,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3594.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|33,train
+GOPR3326_2024-07_007,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T3/GOPR3326.JPG,Sapangan,Deep,2024-07,Sapangan|T3|8,train
+GOPR3507_2024-07_024,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-07/T3/GOPR3507.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|21,train
+GOPR3293_2024-07_004,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T2/GOPR3293.JPG,Sapangan,Deep,2024-07,Sapangan|T2|29,train
+GOPR3294_2024-07_010,DC,used,DC,False,Sapangan/Deep/2024-07/T2/GOPR3294.JPG,Sapangan,Deep,2024-07,Sapangan|T2|30,train
+GOPR3583_2024-07_036,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3583.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|22,train
+GOPR3889_2024-07_014,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3889.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|10,train
+GOPR3671_2024-07_001,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3671.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|2,train
+GOPR5531_2024-08_043,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5531.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|5,val
+GOPR3639_2024-07_000,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3639.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|24,val
+GOPR5475_2024-08_015,DCA,used,DCA,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5475.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|4,train
+GOPR3684_2024-07_014,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3684.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|15,val
+GOPR4739_2024-08_005,LC,used,LC,False,Sapangan/Deep/2024-08/T1/GOPR4739.JPG,Sapangan,Deep,2024-08,Sapangan|T1|33,train
+GOPR5559_2024-08_026,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5559.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|29,train
+GOPR3001_2024-07_005,DCA,used,DCA,False,Coral-Garden/Deep/2024-07/T2/GOPR3001.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|32,train
+GOPR5293_2024-08_022,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5293.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|3,train
+GOPR5487_2024-08_028,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5487.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|16,val
+GOPR3202_2024-07_004,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T3/GOPR3202.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|5,val
+GOPR3507_2024-07_011,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3507.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|21,train
+GOPR5634_2024-08_002,DC,used,DC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5634.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|48,val
+GOPR3269_2024-07_006,LC,used,LC,False,Sapangan/Deep/2024-07/T2/GOPR3269.JPG,Sapangan,Deep,2024-07,Sapangan|T2|5,train
+GOPR3527_2024-07_013,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-07/T3/GOPR3527.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|41,train
+GOPR3027_2024-07_003,DCA,used,DCA,False,Coral-Garden/Deep/2024-07/T3/GOPR3027.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T3|3,train
+GOPR4461_2024-08_002,PB,used,PB,False,Giant-Clam/Shallow/2024-08/T2/GOPR4461.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|41,train
+GOPR5319_2024-08_021,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5319.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|29,train
+GOPR4509_2024-08_012,PB,used,PB,False,Giant-Clam/Shallow/2024-08/T3/GOPR4509.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|37,train
+GOPR4564_2024-08_003,DCA,used,DCA,False,Coral-Garden/Deep/2024-08/T1/GOPR4564.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T1|29,train
+GOPR3419_2024-07_012,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T1/GOPR3419.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|43,train
+GOPR3675_2024-07_027,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3675.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|6,train
+GOPR3275_2024-07_006,DCA,used,DCA,False,Sapangan/Deep/2024-07/T2/GOPR3275.JPG,Sapangan,Deep,2024-07,Sapangan|T2|11,val
+GOPR5522_2024-08_018,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5522.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|49,val
+GOPR5431_2024-08_003,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5431.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|21,val
+GOPR3026_2024-07_002,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-07/T3/GOPR3026.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T3|2,val
+GOPR3671_2024-07_018,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3671.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|2,train
+GOPR3673_2024-07_011,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3673.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|4,train
+GOPR4718_2024-08_009,DCA,used,DCA,False,Sapangan/Deep/2024-08/T1/GOPR4718.JPG,Sapangan,Deep,2024-08,Sapangan|T1|12,train
+GOPR3296_2024-07_011,DCA,used,DCA,False,Sapangan/Deep/2024-07/T2/GOPR3296.JPG,Sapangan,Deep,2024-07,Sapangan|T2|32,train
+GOPR5437_2024-08_019,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5437.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|27,train
+GOPR3799_2024-07_008,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3799.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|4,train
+GOPR4619_2024-08_001,DCA,used,DCA,False,Coral-Garden/Deep/2024-08/T2/GOPR4619.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T2|32,train
+GOPR5559_2024-08_013,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5559.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|29,train
+GOPR2971_2024-07_007,DCA,used,DCA,False,Coral-Garden/Deep/2024-07/T2/GOPR2971.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|2,train
+GOPR4426_2024-08_015,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-08/T2/GOPR4426.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|6,train
+GOPR3754_2024-07_016,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3754.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|15,train
+GOPR3474_2024-07_001,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3474.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|44,val
+GOPR3449_2024-07_014,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3449.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|19,train
+GOPR3887_2024-07_018,DCA,used,DCA,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3887.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|12,train
+GOPR4506_2024-08_000,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T3/GOPR4506.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|34,train
+GOPR4815_2024-08_000,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T2/GOPR4815.JPG,Sapangan,Deep,2024-08,Sapangan|T2|50,val
+GOPR4783_2024-08_014,LC,used,LC,False,Sapangan/Deep/2024-08/T2/GOPR4783.JPG,Sapangan,Deep,2024-08,Sapangan|T2|19,train
+GOPR3895_2024-07_033,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3895.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|4,train
+GOPR5622_2024-08_013,DC,used,DC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5622.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|36,train
+GOPR2985_2024-07_012,DC,used,DC,False,Coral-Garden/Deep/2024-07/T2/GOPR2985.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|16,train
+GOPR4839_2024-08_010,DCA,used,DCA,False,Coral-Garden/Shallow/2024-08/T1/GOPR4839.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T1|16,val
+GOPR5296_2024-08_009,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5296.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|6,val
+GOPR4815_2024-08_003,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T2/GOPR4815.JPG,Sapangan,Deep,2024-08,Sapangan|T2|50,val
+GOPR3330_2024-07_003,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T3/GOPR3330.JPG,Sapangan,Deep,2024-07,Sapangan|T3|12,train
+GOPR3673_2024-07_017,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3673.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|4,train
+GOPR3149_2024-07_023,DCA,used,DCA,False,Coral-Garden/Shallow/2024-07/T2/GOPR3149.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|6,val
+GOPR3409_2024-07_006,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T1/GOPR3409.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|33,train
+GOPR4738_2024-08_002,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T1/GOPR4738.JPG,Sapangan,Deep,2024-08,Sapangan|T1|32,train
+GOPR3830_2024-07_004,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3830.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|35,val
+GOPR5293_2024-08_015,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5293.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|3,train
+GOPR3148_2024-07_004,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T2/GOPR3148.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|5,train
+GOPR5084_2024-08_007,LC,used,LC,False,Sapangan/Deep/2024-08/T3/GOPR5084.JPG,Sapangan,Deep,2024-08,Sapangan|T3|49,val
+GOPR3887_2024-07_003,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3887.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|12,train
+GOPR3447_2024-07_008,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3447.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|17,train
+GOPR3765_2024-07_012,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3765.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|24,train
+GOPR3563_2024-07_031,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3563.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|2,train
+GOPR3362_2024-07_011,DCA,used,DCA,False,Sapangan/Deep/2024-07/T3/GOPR3362.JPG,Sapangan,Deep,2024-07,Sapangan|T3|44,train
+GOPR3839_2024-07_020,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3839.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|44,train
+GOPR4968_2024-08_004,PB,used,PB,False,Coral-Garden/Shallow/2024-08/T3/GOPR4968.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T3|11,train
+GOPR3383_2024-07_007,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-07/T1/GOPR3383.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|7,train
+GOPR5486_2024-08_012,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5486.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|15,train
+GOPR4935_2024-08_009,DC,used,DC,False,Coral-Garden/Shallow/2024-08/T2/GOPR4935.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T2|41,train
+GOPR3011_2024-07_011,LC,used,LC,False,Coral-Garden/Deep/2024-07/T2/GOPR3011.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|42,train
+GOPR3203_2024-07_006,DCA,used,DCA,False,Coral-Garden/Shallow/2024-07/T3/GOPR3203.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|6,train
+GOPR4718_2024-08_001,LC,used,LC,False,Sapangan/Deep/2024-08/T1/GOPR4718.JPG,Sapangan,Deep,2024-08,Sapangan|T1|12,train
+GOPR3897_2024-07_056,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3897.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|2,val
+GOPR3604_2024-07_025,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3604.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|43,train
+GOPR3124_2024-07_000,DC,used,DC,False,Coral-Garden/Shallow/2024-07/T1/GOPR3124.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|37,train
+GOPR4530_2024-08_002,LC,used,LC,False,Coral-Garden/Deep/2024-08/T1/GOPR4530.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T1|4,train
+GOPR3675_2024-07_024,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3675.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|6,train
+GOPR3148_2024-07_010,DCA,used,DCA,False,Coral-Garden/Shallow/2024-07/T2/GOPR3148.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|5,train
+GOPR3838_2024-07_006,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3838.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|43,train
+GOPR3458_2024-07_013,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T2/GOPR3458.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|28,train
+GOPR5084_2024-08_012,LC,used,LC,False,Sapangan/Deep/2024-08/T3/GOPR5084.JPG,Sapangan,Deep,2024-08,Sapangan|T3|49,val
+GOPR3380_2024-07_004,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T1/GOPR3380.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|4,train
+GOPR3287_2024-07_015,DCA,used,DCA,False,Sapangan/Deep/2024-07/T2/GOPR3287.JPG,Sapangan,Deep,2024-07,Sapangan|T2|23,train
+GOPR3305_2024-07_015,PB,used,PB,False,Sapangan/Deep/2024-07/T2/GOPR3305.JPG,Sapangan,Deep,2024-07,Sapangan|T2|41,val
+GOPR3383_2024-07_008,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T1/GOPR3383.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|7,train
+GOPR3604_2024-07_026,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-07/T1/GOPR3604.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|43,train
+GOPR3748_2024-07_004,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3748.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|9,train
+GOPR3377_2024-07_014,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-07/T1/GOPR3377.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|1,train
+GOPR3269_2024-07_014,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T2/GOPR3269.JPG,Sapangan,Deep,2024-07,Sapangan|T2|5,train
+GOPR5297_2024-08_023,DC,used,DC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5297.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|7,train
+GOPR3524_2024-07_007,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3524.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|38,val
+GOPR3665_2024-07_006,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3665.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|50,val
+GOPR5608_2024-08_016,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5608.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|22,train
+GOPR3799_2024-07_032,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3799.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|4,train
+GOPR5053_2024-08_004,DCA,used,DCA,False,Sapangan/Deep/2024-08/T3/GOPR5053.JPG,Sapangan,Deep,2024-08,Sapangan|T3|24,val
+GOPR5408_2024-08_012,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T3/GOPR5408.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|2,train
+GOPR4839_2024-08_015,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-08/T1/GOPR4839.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T1|16,val
+GOPR3298_2024-07_005,LC,used,LC,False,Sapangan/Deep/2024-07/T2/GOPR3298.JPG,Sapangan,Deep,2024-07,Sapangan|T2|34,train
+GOPR5622_2024-08_035,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5622.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|36,train
+GOPR3305_2024-07_009,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T2/GOPR3305.JPG,Sapangan,Deep,2024-07,Sapangan|T2|41,val
+GOPR5296_2024-08_023,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T1/GOPR5296.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|6,val
+GOPR3507_2024-07_031,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3507.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|21,train
+GOPR5449_2024-08_018,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T3/GOPR5449.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|39,train
+GOPR5350_2024-08_026,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T2/GOPR5350.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|1,train
+GOPR5531_2024-08_027,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5531.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|5,val
+GOPR5065_2024-08_020,PB,used,PB,False,Sapangan/Deep/2024-08/T3/GOPR5065.JPG,Sapangan,Deep,2024-08,Sapangan|T3|36,train
+GOPR5293_2024-08_020,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5293.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|3,train
+GOPR3409_2024-07_000,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T1/GOPR3409.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|33,train
+GOPR3524_2024-07_012,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3524.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|38,val
+GOPR4634_2024-08_019,PB,used,PB,False,Coral-Garden/Deep/2024-08/T2/GOPR4634.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T2|47,train
+GOPR5394_2024-08_021,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5394.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|44,train
+GOPR5291_2024-08_011,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T1/GOPR5291.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|1,train
+GOPR3051_2024-07_000,DCA,used,DCA,False,Coral-Garden/Deep/2024-07/T3/GOPR3051.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T3|27,train
+GOPR3022_2024-07_000,PB,used,PB,False,Coral-Garden/Deep/2024-07/T2/GOPR3022.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|50,val
+GOPR3563_2024-07_009,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3563.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|2,train
+GOPR3864_2024-07_042,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3864.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|35,train
+GOPR3743_2024-07_018,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3743.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|4,train
+GOPR2957_2024-07_001,PB,used,PB,False,Coral-Garden/Deep/2024-07/T1/GOPR2957.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T1|41,train
+GOPR3130_2024-07_019,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T1/GOPR3130.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|43,train
+GOPR3124_2024-07_001,PB,used,PB,False,Coral-Garden/Shallow/2024-07/T1/GOPR3124.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|37,train
+GOPR2986_2024-07_007,DCA,used,DCA,False,Coral-Garden/Deep/2024-07/T2/GOPR2986.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|17,train
+GOPR3524_2024-07_024,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-07/T3/GOPR3524.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|38,val
+GOPR3747_2024-07_025,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3747.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|8,val
+GOPR3221_2024-07_000,DCA,used,DCA,False,Coral-Garden/Shallow/2024-07/T3/GOPR3221.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|24,train
+GOPR3673_2024-07_002,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3673.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|4,train
+GOPR3718_2024-07_017,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3718.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|49,val
+GOPR3765_2024-07_007,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3765.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|24,train
+GOPR5475_2024-08_000,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5475.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|4,train
+GOPR5487_2024-08_039,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5487.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|16,val
+GOPR3533_2024-07_010,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T3/GOPR3533.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|47,train
+GOPR5522_2024-08_017,DCA,used,DCA,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5522.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|49,val
+GOPR3718_2024-07_059,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3718.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|49,val
+GOPR5607_2024-08_021,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5607.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|21,train
+GOPR5437_2024-08_007,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T3/GOPR5437.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|27,train
+GOPR5440_2024-08_012,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5440.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|30,train
+GOPR3895_2024-07_057,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3895.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|4,train
+GOPR3124_2024-07_013,PB,used,PB,False,Coral-Garden/Shallow/2024-07/T1/GOPR3124.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|37,train
+GOPR2985_2024-07_002,LC,used,LC,False,Coral-Garden/Deep/2024-07/T2/GOPR2985.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|16,train
+GOPR5293_2024-08_038,DCA,used,DCA,False,Harka-Piloto/Deep/2024-08/T1/GOPR5293.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|3,train
+GOPR5297_2024-08_019,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T1/GOPR5297.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|7,train
+GOPR3785_2024-07_006,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3785.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|44,train
+GOPR3298_2024-07_002,LC,used,LC,False,Sapangan/Deep/2024-07/T2/GOPR3298.JPG,Sapangan,Deep,2024-07,Sapangan|T2|34,train
+GOPR5084_2024-08_009,DCA,used,DCA,False,Sapangan/Deep/2024-08/T3/GOPR5084.JPG,Sapangan,Deep,2024-08,Sapangan|T3|49,val
+GOPR3893_2024-07_043,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3893.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|6,train
+GOPR3275_2024-07_009,DC,used,DC,False,Sapangan/Deep/2024-07/T2/GOPR3275.JPG,Sapangan,Deep,2024-07,Sapangan|T2|11,val
+GOPR3149_2024-07_029,PB,used,PB,False,Coral-Garden/Shallow/2024-07/T2/GOPR3149.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|6,val
+GOPR3684_2024-07_005,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3684.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|15,val
+GOPR2929_2024-07_002,DCA,used,DCA,False,Coral-Garden/Deep/2024-07/T1/GOPR2929.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T1|14,train
+GOPR3148_2024-07_002,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T2/GOPR3148.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|5,train
+GOPR5065_2024-08_004,PB,used,PB,False,Sapangan/Deep/2024-08/T3/GOPR5065.JPG,Sapangan,Deep,2024-08,Sapangan|T3|36,train
+GOPR5351_2024-08_007,DCA,used,DCA,False,Harka-Piloto/Deep/2024-08/T2/GOPR5351.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|2,train
+GOPR3769_2024-07_019,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3769.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|28,train
+GOPR3165_2024-07_010,DCA,used,DCA,False,Coral-Garden/Shallow/2024-07/T2/GOPR3165.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|22,train
+GOPR3512_2024-07_004,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-07/T3/GOPR3512.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|26,val
+GOPR3066_2024-07_000,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-07/T3/GOPR3066.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T3|42,train
+GOPR3305_2024-07_029,LC,used,LC,False,Sapangan/Deep/2024-07/T2/GOPR3305.JPG,Sapangan,Deep,2024-07,Sapangan|T2|41,val
+GOPR3636_2024-07_040,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3636.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|21,train
+GOPR4429_2024-08_006,PB,used,PB,False,Giant-Clam/Shallow/2024-08/T2/GOPR4429.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|9,train
+GOPR3754_2024-07_026,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3754.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|15,train
+GOPR3061_2024-07_005,DC,used,DC,False,Coral-Garden/Deep/2024-07/T3/GOPR3061.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T3|37,train
+GOPR5425_2024-08_019,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5425.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|15,val
+GOPR4521_2024-08_009,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T3/GOPR4521.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|49,train
+GOPR2935_2024-07_004,LC,used,LC,False,Coral-Garden/Deep/2024-07/T1/GOPR2935.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T1|20,train
+GOPR3186_2024-07_011,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T2/GOPR3186.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|43,train
+GOPR5383_2024-08_040,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5383.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|34,train
+GOPR4426_2024-08_001,PB,used,PB,False,Giant-Clam/Shallow/2024-08/T2/GOPR4426.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|6,train
+GOPR4681_2024-08_007,LC,used,LC,False,Coral-Garden/Deep/2024-08/T3/GOPR4681.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T3|36,val
+GOPR4426_2024-08_011,DCA,used,DCA,False,Giant-Clam/Shallow/2024-08/T2/GOPR4426.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|6,train
+GOPR3449_2024-07_010,PB,used,PB,False,Giant-Clam/Shallow/2024-07/T2/GOPR3449.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|19,train
+GOPR3145_2024-07_014,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-07/T2/GOPR3145.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|2,train
+GOPR3028_2024-07_005,DCA,used,DCA,False,Coral-Garden/Deep/2024-07/T3/GOPR3028.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T3|4,val
+GOPR3857_2024-07_004,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3857.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|42,train
+GOPR3718_2024-07_056,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3718.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|49,val
+GOPR3647_2024-07_007,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3647.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|32,train
+GOPR2986_2024-07_002,DC,used,DC,False,Coral-Garden/Deep/2024-07/T2/GOPR2986.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|17,train
+GOPR5573_2024-08_011,DC,used,DC,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5573.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|43,val
+GOPR3747_2024-07_038,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3747.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|8,val
+GOPR3665_2024-07_031,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3665.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|50,val
+GOPR4893_2024-08_001,PB,used,PB,False,Coral-Garden/Shallow/2024-08/T2/GOPR4893.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T2|1,train
+GOPR3148_2024-07_025,DCA,used,DCA,False,Coral-Garden/Shallow/2024-07/T2/GOPR3148.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|5,train
+GOPR3380_2024-07_002,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T1/GOPR3380.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|4,train
+GOPR5573_2024-08_018,DCA,used,DCA,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5573.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|43,val
+GOPR3522_2024-07_004,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3522.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|36,train
+GOPR3718_2024-07_035,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3718.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|49,val
+GOPR3665_2024-07_022,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3665.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|50,val
+GOPR5487_2024-08_023,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5487.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|16,val
+GOPR3165_2024-07_008,DC,used,DC,False,Coral-Garden/Shallow/2024-07/T2/GOPR3165.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|22,train
+GOPR3383_2024-07_004,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T1/GOPR3383.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|7,train
+GOPR5366_2024-08_026,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T2/GOPR5366.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|17,train
+GOPR5552_2024-08_019,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5552.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|22,train
+GOPR5475_2024-08_029,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5475.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|4,train
+GOPR3747_2024-07_032,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3747.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|8,val
+GOPR3305_2024-07_006,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T2/GOPR3305.JPG,Sapangan,Deep,2024-07,Sapangan|T2|41,val
+GOPR5449_2024-08_017,DC,used,DC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5449.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|39,train
+GOPR3442_2024-07_004,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T2/GOPR3442.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|12,train
+GOPR2935_2024-07_008,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-07/T1/GOPR2935.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T1|20,train
+GOPR3583_2024-07_022,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3583.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|22,train
+GOPR3711_2024-07_008,DCA,used,DCA,False,Harka-Piloto/Deep/2024-07/T3/GOPR3711.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|42,train
+GOPR4635_2024-08_006,DCA,used,DCA,False,Coral-Garden/Deep/2024-08/T2/GOPR4635.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T2|48,val
+GOPR5533_2024-08_009,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5533.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|7,train
+GOPR3830_2024-07_031,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3830.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|35,val
+GOPR3362_2024-07_000,LC,used,LC,False,Sapangan/Deep/2024-07/T3/GOPR3362.JPG,Sapangan,Deep,2024-07,Sapangan|T3|44,train
+GOPR5618_2024-08_006,DC,used,DC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5618.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|32,train
+GOPR3441_2024-07_006,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-07/T2/GOPR3441.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|11,val
+GOPR5374_2024-08_009,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T2/GOPR5374.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|25,train
+GOPR4709_2024-08_002,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T1/GOPR4709.JPG,Sapangan,Deep,2024-08,Sapangan|T1|4,train
+GOPR4477_2024-08_002,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T3/GOPR4477.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|5,train
+GOPR3071_2024-07_008,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-07/T3/GOPR3071.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T3|47,train
+GOPR3889_2024-07_012,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3889.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|10,train
+GOPR4992_2024-08_003,DCA,used,DCA,False,Coral-Garden/Shallow/2024-08/T3/GOPR4992.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T3|35,train
+GOPR3001_2024-07_008,DC,used,DC,False,Coral-Garden/Deep/2024-07/T2/GOPR3001.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|32,train
+GOPR3756_2024-07_014,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3756.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|17,train
+GOPR3447_2024-07_003,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3447.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|17,train
+GOPR5296_2024-08_037,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5296.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|6,val
+GOPR3419_2024-07_002,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T1/GOPR3419.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|43,train
+GOPR5487_2024-08_024,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5487.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|16,val
+GOPR5522_2024-08_008,DC,used,DC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5522.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|49,val
+GOPR2986_2024-07_000,DC,used,DC,False,Coral-Garden/Deep/2024-07/T2/GOPR2986.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|17,train
+GOPR4426_2024-08_010,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-08/T2/GOPR4426.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|6,train
+GOPR5350_2024-08_009,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5350.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|1,train
+GOPR4733_2024-08_000,DC,used,DC,False,Sapangan/Deep/2024-08/T1/GOPR4733.JPG,Sapangan,Deep,2024-08,Sapangan|T1|27,train
+P7031642_2024-07_007,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T1/P7031642.JPG,Sapangan,Deep,2024-07,Sapangan|T1|11,train
+GOPR3121_2024-07_005,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-07/T1/GOPR3121.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|34,train
+GOPR5552_2024-08_006,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5552.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|22,train
+GOPR5383_2024-08_007,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5383.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|34,train
+GOPR4940_2024-08_000,LC,used,LC,False,Coral-Garden/Shallow/2024-08/T2/GOPR4940.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T2|45,train
+GOPR5293_2024-08_011,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5293.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|3,train
+GOPR3708_2024-07_022,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3708.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|39,train
+GOPR3474_2024-07_010,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3474.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|44,val
+GOPR3062_2024-07_006,LC,used,LC,False,Coral-Garden/Deep/2024-07/T3/GOPR3062.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T3|38,val
+GOPR3449_2024-07_016,PB,used,PB,False,Giant-Clam/Shallow/2024-07/T2/GOPR3449.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|19,train
+GOPR3639_2024-07_023,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3639.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|24,val
+GOPR3293_2024-07_006,PB,used,PB,False,Sapangan/Deep/2024-07/T2/GOPR3293.JPG,Sapangan,Deep,2024-07,Sapangan|T2|29,train
+GOPR5358_2024-08_016,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5358.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|9,train
+GOPR5350_2024-08_018,DCA,used,DCA,False,Harka-Piloto/Deep/2024-08/T2/GOPR5350.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|1,train
+GOPR3785_2024-07_008,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3785.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|44,train
+GOPR5065_2024-08_015,LC,used,LC,False,Sapangan/Deep/2024-08/T3/GOPR5065.JPG,Sapangan,Deep,2024-08,Sapangan|T3|36,train
+GOPR3756_2024-07_003,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3756.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|17,train
+GOPR3203_2024-07_012,DC,used,DC,False,Coral-Garden/Shallow/2024-07/T3/GOPR3203.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|6,train
+GOPR3202_2024-07_005,DC,used,DC,False,Coral-Garden/Shallow/2024-07/T3/GOPR3202.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|5,val
+GOPR3893_2024-07_010,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3893.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|6,train
+GOPR3563_2024-07_004,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3563.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|2,train
+GOPR4972_2024-08_007,LC,used,LC,False,Coral-Garden/Shallow/2024-08/T3/GOPR4972.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T3|15,train
+GOPR3093_2024-07_003,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T1/GOPR3093.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|6,train
+GOPR4715_2024-08_003,LC,used,LC,False,Sapangan/Deep/2024-08/T1/GOPR4715.JPG,Sapangan,Deep,2024-08,Sapangan|T1|9,train
+GOPR4555_2024-08_004,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-08/T1/GOPR4555.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T1|20,train
+GOPR5296_2024-08_017,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5296.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|6,val
+GOPR3350_2024-07_000,LC,used,LC,False,Sapangan/Deep/2024-07/T3/GOPR3350.JPG,Sapangan,Deep,2024-07,Sapangan|T3|32,train
+GOPR3594_2024-07_000,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3594.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|33,train
+GOPR3563_2024-07_045,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3563.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|2,train
+GOPR3587_2024-07_035,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3587.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|26,val
+GOPR3743_2024-07_025,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3743.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|4,train
+GOPR3515_2024-07_011,PB,used,PB,False,Giant-Clam/Shallow/2024-07/T3/GOPR3515.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|29,train
+GOPR3889_2024-07_007,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3889.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|10,train
+GOPR5484_2024-08_026,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5484.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|13,train
+GOPR3897_2024-07_030,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3897.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|2,val
+GOPR3115_2024-07_007,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-07/T1/GOPR3115.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|28,train
+GOPR5354_2024-08_013,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5354.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|5,train
+GOPR5293_2024-08_044,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5293.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|3,train
+GOPR3408_2024-07_012,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-07/T1/GOPR3408.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|32,train
+GOPR3124_2024-07_020,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-07/T1/GOPR3124.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|37,train
+GOPR3287_2024-07_016,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T2/GOPR3287.JPG,Sapangan,Deep,2024-07,Sapangan|T2|23,train
+GOPR3294_2024-07_011,DC,used,DC,False,Sapangan/Deep/2024-07/T2/GOPR3294.JPG,Sapangan,Deep,2024-07,Sapangan|T2|30,train
+GOPR5486_2024-08_000,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5486.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|15,train
+GOPR4458_2024-08_017,DCA,used,DCA,False,Giant-Clam/Shallow/2024-08/T2/GOPR4458.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|38,val
+GOPR5425_2024-08_007,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5425.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|15,val
+GOPR3275_2024-07_014,PB,used,PB,False,Sapangan/Deep/2024-07/T2/GOPR3275.JPG,Sapangan,Deep,2024-07,Sapangan|T2|11,val
+GOPR3293_2024-07_013,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T2/GOPR3293.JPG,Sapangan,Deep,2024-07,Sapangan|T2|29,train
+GOPR4939_2024-08_002,DCA,used,DCA,False,Coral-Garden/Shallow/2024-08/T2/GOPR4939.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T2|44,train
+GOPR3765_2024-07_004,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3765.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|24,train
+GOPR5590_2024-08_014,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5590.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|4,train
+GOPR3838_2024-07_010,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3838.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|43,train
+GOPR3887_2024-07_009,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3887.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|12,train
+GOPR3305_2024-07_030,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T2/GOPR3305.JPG,Sapangan,Deep,2024-07,Sapangan|T2|41,val
+GOPR3093_2024-07_013,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T1/GOPR3093.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|6,train
+GOPR5594_2024-08_019,DCA,used,DCA,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5594.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|8,train
+GOPR3287_2024-07_008,DCA,used,DCA,False,Sapangan/Deep/2024-07/T2/GOPR3287.JPG,Sapangan,Deep,2024-07,Sapangan|T2|23,train
+GOPR5335_2024-08_023,DC,used,DC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5335.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|45,train
+GOPR5425_2024-08_005,DC,used,DC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5425.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|15,val
+GOPR3817_2024-07_005,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3817.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|22,train
+GOPR4718_2024-08_010,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T1/GOPR4718.JPG,Sapangan,Deep,2024-08,Sapangan|T1|12,train
+GOPR3165_2024-07_001,PB,used,PB,False,Coral-Garden/Shallow/2024-07/T2/GOPR3165.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|22,train
+GOPR3409_2024-07_008,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-07/T1/GOPR3409.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|33,train
+GOPR3765_2024-07_011,DCA,used,DCA,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3765.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|24,train
+GOPR3747_2024-07_006,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3747.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|8,val
+GOPR3603_2024-07_020,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3603.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|42,val
+GOPR3330_2024-07_010,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T3/GOPR3330.JPG,Sapangan,Deep,2024-07,Sapangan|T3|12,train
+GOPR3675_2024-07_023,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3675.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|6,train
+GOPR3665_2024-07_011,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3665.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|50,val
+GOPR4839_2024-08_002,DC,used,DC,False,Coral-Garden/Shallow/2024-08/T1/GOPR4839.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T1|16,val
+GOPR5065_2024-08_022,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T3/GOPR5065.JPG,Sapangan,Deep,2024-08,Sapangan|T3|36,train
+GOPR3799_2024-07_024,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3799.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|4,train
+GOPR3769_2024-07_017,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3769.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|28,train
+GOPR5431_2024-08_012,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T3/GOPR5431.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|21,val
+GOPR5408_2024-08_006,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T3/GOPR5408.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|2,train
+GOPR3651_2024-07_022,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3651.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|36,train
+GOPR5383_2024-08_031,DC,used,DC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5383.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|34,train
+GOPR3675_2024-07_010,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3675.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|6,train
+GOPR5531_2024-08_006,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5531.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|5,val
+GOPR3708_2024-07_010,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3708.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|39,train
+GOPR3130_2024-07_016,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T1/GOPR3130.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|43,train
+GOPR5559_2024-08_000,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5559.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|29,train
+GOPR4414_2024-08_012,DC,used,DC,False,Giant-Clam/Shallow/2024-08/T1/GOPR4414.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T1|49,train
+GOPR5358_2024-08_022,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T2/GOPR5358.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|9,train
+GOPR3533_2024-07_004,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3533.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|47,train
+GOPR3362_2024-07_010,DCA,used,DCA,False,Sapangan/Deep/2024-07/T3/GOPR3362.JPG,Sapangan,Deep,2024-07,Sapangan|T3|44,train
+GOPR3501_2024-07_010,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T3/GOPR3501.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|15,train
+GOPR3507_2024-07_028,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-07/T3/GOPR3507.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|21,train
+GOPR3636_2024-07_027,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3636.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|21,train
+GOPR5350_2024-08_021,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T2/GOPR5350.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|1,train
+GOPR3343_2024-07_005,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T3/GOPR3343.JPG,Sapangan,Deep,2024-07,Sapangan|T3|25,train
+GOPR3458_2024-07_014,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3458.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|28,train
+GOPR3864_2024-07_010,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3864.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|35,train
+GOPR5472_2024-08_028,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5472.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|1,train
+GOPR3718_2024-07_038,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3718.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|49,val
+GOPR3130_2024-07_020,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-07/T1/GOPR3130.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|43,train
+GOPR4883_2024-08_001,DCA,used,DCA,False,Coral-Garden/Shallow/2024-08/T1/GOPR4883.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T1|47,train
+GOPR3165_2024-07_005,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-07/T2/GOPR3165.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|22,train
+GOPR3857_2024-07_040,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3857.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|42,train
+GOPR3533_2024-07_012,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T3/GOPR3533.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|47,train
+GOPR3269_2024-07_016,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T2/GOPR3269.JPG,Sapangan,Deep,2024-07,Sapangan|T2|5,train
+GOPR4444_2024-08_023,PB,used,PB,False,Giant-Clam/Shallow/2024-08/T2/GOPR4444.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|24,train
+GOPR5484_2024-08_006,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5484.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|13,train
+GOPR2986_2024-07_014,DC,used,DC,False,Coral-Garden/Deep/2024-07/T2/GOPR2986.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|17,train
+GOPR3330_2024-07_005,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T3/GOPR3330.JPG,Sapangan,Deep,2024-07,Sapangan|T3|12,train
+GOPR3769_2024-07_007,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3769.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|28,train
+GOPR3897_2024-07_026,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3897.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|2,val
+GOPR5351_2024-08_025,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T2/GOPR5351.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|2,train
+GOPR4713_2024-08_012,DCA,used,DCA,False,Sapangan/Deep/2024-08/T1/GOPR4713.JPG,Sapangan,Deep,2024-08,Sapangan|T1|7,train
+GOPR4461_2024-08_000,PB,used,PB,False,Giant-Clam/Shallow/2024-08/T2/GOPR4461.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|41,train
+GOPR3583_2024-07_013,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3583.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|22,train
+GOPR3747_2024-07_045,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3747.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|8,val
+GOPR3754_2024-07_019,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3754.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|15,train
+GOPR3897_2024-07_015,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3897.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|2,val
+GOPR3330_2024-07_000,DCA,used,DCA,False,Sapangan/Deep/2024-07/T3/GOPR3330.JPG,Sapangan,Deep,2024-07,Sapangan|T3|12,train
+GOPR3231_2024-07_024,DCA,used,DCA,False,Coral-Garden/Shallow/2024-07/T3/GOPR3231.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|34,train
+GOPR3893_2024-07_021,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3893.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|6,train
+GOPR3817_2024-07_003,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3817.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|22,train
+GOPR3785_2024-07_005,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3785.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|44,train
+GOPR3636_2024-07_039,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3636.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|21,train
+GOPR5319_2024-08_003,DC,used,DC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5319.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|29,train
+GOPR3765_2024-07_009,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3765.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|24,train
+GOPR3604_2024-07_004,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3604.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|43,train
+GOPR3895_2024-07_055,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3895.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|4,train
+GOPR5297_2024-08_011,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T1/GOPR5297.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|7,train
+GOPR3857_2024-07_041,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3857.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|42,train
+GOPR5408_2024-08_019,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5408.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|2,train
+GOPR5486_2024-08_021,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5486.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|15,train
+GOPR3857_2024-07_005,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3857.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|42,train
+GOPR3587_2024-07_018,DCA,used,DCA,False,Harka-Piloto/Deep/2024-07/T1/GOPR3587.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|26,val
+GOPR5335_2024-08_034,DCA,used,DCA,False,Harka-Piloto/Deep/2024-08/T1/GOPR5335.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|45,train
+GOPR5388_2024-08_003,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5388.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|39,train
+GOPR3670_2024-07_022,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3670.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|1,train
+GOPR3442_2024-07_002,PB,used,PB,False,Giant-Clam/Shallow/2024-07/T2/GOPR3442.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|12,train
+GOPR3563_2024-07_012,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3563.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|2,train
+GOPR3748_2024-07_009,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3748.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|9,train
+GOPR5559_2024-08_006,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5559.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|29,train
+GOPR3799_2024-07_031,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3799.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|4,train
+GOPR5335_2024-08_000,DC,used,DC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5335.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|45,train
+GOPR3533_2024-07_013,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3533.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|47,train
+GOPR3115_2024-07_009,DC,used,DC,False,Coral-Garden/Shallow/2024-07/T1/GOPR3115.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|28,train
+GOPR5608_2024-08_014,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5608.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|22,train
+GOPR3594_2024-07_024,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-07/T1/GOPR3594.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|33,train
+GOPR3857_2024-07_011,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3857.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|42,train
+GOPR3711_2024-07_028,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3711.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|42,train
+GOPR5437_2024-08_015,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5437.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|27,train
+GOPR3209_2024-07_004,PB,used,PB,False,Coral-Garden/Shallow/2024-07/T3/GOPR3209.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|12,train
+GOPR4968_2024-08_005,LC,used,LC,False,Coral-Garden/Shallow/2024-08/T3/GOPR4968.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T3|11,train
+GOPR5431_2024-08_000,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T3/GOPR5431.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|21,val
+GOPR4509_2024-08_029,DCA,used,DCA,False,Giant-Clam/Shallow/2024-08/T3/GOPR4509.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|37,train
+GOPR3718_2024-07_043,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3718.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|49,val
+GOPR4573_2024-08_001,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-08/T1/GOPR4573.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T1|38,train
+GOPR4366_2024-08_001,PB,used,PB,False,Giant-Clam/Shallow/2024-08/T1/GOPR4366.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T1|1,train
+GOPR5622_2024-08_010,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5622.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|36,train
+GOPR3287_2024-07_004,DCA,used,DCA,False,Sapangan/Deep/2024-07/T2/GOPR3287.JPG,Sapangan,Deep,2024-07,Sapangan|T2|23,train
+GOPR3718_2024-07_007,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3718.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|49,val
+GOPR4815_2024-08_001,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T2/GOPR4815.JPG,Sapangan,Deep,2024-08,Sapangan|T2|50,val
+GOPR4733_2024-08_001,DC,used,DC,False,Sapangan/Deep/2024-08/T1/GOPR4733.JPG,Sapangan,Deep,2024-08,Sapangan|T1|27,train
+GOPR4498_2024-08_005,DCA,used,DCA,False,Giant-Clam/Shallow/2024-08/T3/GOPR4498.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|26,val
+GOPR3750_2024-07_011,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3750.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|11,train
+GOPR4509_2024-08_005,DCA,used,DCA,False,Giant-Clam/Shallow/2024-08/T3/GOPR4509.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|37,train
+GOPR3587_2024-07_030,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3587.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|26,val
+GOPR5335_2024-08_022,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T1/GOPR5335.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|45,train
+GOPR4725_2024-08_003,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T1/GOPR4725.JPG,Sapangan,Deep,2024-08,Sapangan|T1|19,train
+GOPR4506_2024-08_002,DCA,used,DCA,False,Giant-Clam/Shallow/2024-08/T3/GOPR4506.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|34,train
+GOPR5486_2024-08_015,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5486.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|15,train
+GOPR3001_2024-07_002,LC,used,LC,False,Coral-Garden/Deep/2024-07/T2/GOPR3001.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|32,train
+GOPR3380_2024-07_006,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-07/T1/GOPR3380.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|4,train
+GOPR4670_2024-08_007,LC,used,LC,False,Coral-Garden/Deep/2024-08/T3/GOPR4670.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T3|25,train
+GOPR3202_2024-07_017,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-07/T3/GOPR3202.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|5,val
+GOPR3754_2024-07_020,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3754.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|15,train
+GOPR3895_2024-07_049,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3895.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|4,train
+GOPR3231_2024-07_004,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T3/GOPR3231.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|34,train
+GOPR5484_2024-08_027,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5484.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|13,train
+GOPR3408_2024-07_014,PB,used,PB,False,Giant-Clam/Shallow/2024-07/T1/GOPR3408.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|32,train
+GOPR4573_2024-08_005,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-08/T1/GOPR4573.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T1|38,train
+GOPR4767_2024-08_000,LC,used,LC,False,Sapangan/Deep/2024-08/T2/GOPR4767.JPG,Sapangan,Deep,2024-08,Sapangan|T2|3,train
+GOPR2985_2024-07_005,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-07/T2/GOPR2985.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|16,train
+GOPR5388_2024-08_021,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5388.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|39,train
+GOPR3747_2024-07_030,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3747.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|8,val
+GOPR3765_2024-07_002,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3765.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|24,train
+GOPR3639_2024-07_032,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3639.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|24,val
+GOPR3408_2024-07_009,PB,used,PB,False,Giant-Clam/Shallow/2024-07/T1/GOPR3408.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|32,train
+GOPR5522_2024-08_019,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5522.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|49,val
+GOPR4564_2024-08_000,LC,used,LC,False,Coral-Garden/Deep/2024-08/T1/GOPR4564.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T1|29,train
+GOPR2993_2024-07_000,LC,used,LC,False,Coral-Garden/Deep/2024-07/T2/GOPR2993.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|24,train
+GOPR3670_2024-07_024,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-07/T3/GOPR3670.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|1,train
+GOPR3145_2024-07_017,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-07/T2/GOPR3145.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|2,train
+GOPR3887_2024-07_007,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3887.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|12,train
+GOPR4935_2024-08_014,LC,used,LC,False,Coral-Garden/Shallow/2024-08/T2/GOPR4935.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T2|41,train
+GOPR3296_2024-07_003,DCA,used,DCA,False,Sapangan/Deep/2024-07/T2/GOPR3296.JPG,Sapangan,Deep,2024-07,Sapangan|T2|32,train
+GOPR3116_2024-07_009,DC,used,DC,False,Coral-Garden/Shallow/2024-07/T1/GOPR3116.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|29,train
+GOPR3501_2024-07_009,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T3/GOPR3501.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|15,train
+GOPR4733_2024-08_005,DCA,used,DCA,False,Sapangan/Deep/2024-08/T1/GOPR4733.JPG,Sapangan,Deep,2024-08,Sapangan|T1|27,train
+GOPR3527_2024-07_010,PB,used,PB,False,Giant-Clam/Shallow/2024-07/T3/GOPR3527.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|41,train
+GOPR3330_2024-07_007,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T3/GOPR3330.JPG,Sapangan,Deep,2024-07,Sapangan|T3|12,train
+GOPR5486_2024-08_031,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5486.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|15,train
+GOPR5625_2024-08_002,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5625.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|39,val
+GOPR3864_2024-07_023,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3864.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|35,train
+GOPR3838_2024-07_007,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3838.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|43,train
+GOPR4681_2024-08_006,LC,used,LC,False,Coral-Garden/Deep/2024-08/T3/GOPR4681.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T3|36,val
+GOPR3665_2024-07_000,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3665.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|50,val
+GOPR3670_2024-07_006,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3670.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|1,train
+GOPR5437_2024-08_016,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T3/GOPR5437.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|27,train
+GOPR5425_2024-08_014,DC,used,DC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5425.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|15,val
+GOPR3287_2024-07_017,DCA,used,DCA,False,Sapangan/Deep/2024-07/T2/GOPR3287.JPG,Sapangan,Deep,2024-07,Sapangan|T2|23,train
+GOPR3447_2024-07_017,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3447.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|17,train
+GOPR5055_2024-08_004,PB,used,PB,False,Sapangan/Deep/2024-08/T3/GOPR5055.JPG,Sapangan,Deep,2024-08,Sapangan|T3|26,val
+GOPR5607_2024-08_002,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5607.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|21,train
+GOPR4709_2024-08_012,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T1/GOPR4709.JPG,Sapangan,Deep,2024-08,Sapangan|T1|4,train
+GOPR3296_2024-07_019,DC,used,DC,False,Sapangan/Deep/2024-07/T2/GOPR3296.JPG,Sapangan,Deep,2024-07,Sapangan|T2|32,train
+GOPR5291_2024-08_020,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5291.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|1,train
+GOPR2986_2024-07_009,DCA,used,DCA,False,Coral-Garden/Deep/2024-07/T2/GOPR2986.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|17,train
+GOPR4709_2024-08_015,LC,used,LC,False,Sapangan/Deep/2024-08/T1/GOPR4709.JPG,Sapangan,Deep,2024-08,Sapangan|T1|4,train
+GOPR3563_2024-07_041,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3563.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|2,train
+GOPR5350_2024-08_004,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5350.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|1,train
+GOPR3639_2024-07_021,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3639.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|24,val
+GOPR3893_2024-07_023,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3893.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|6,train
+GOPR3750_2024-07_028,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3750.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|11,train
+GOPR4783_2024-08_011,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T2/GOPR4783.JPG,Sapangan,Deep,2024-08,Sapangan|T2|19,train
+GOPR3750_2024-07_007,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3750.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|11,train
+GOPR3750_2024-07_021,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3750.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|11,train
+GOPR2971_2024-07_001,DC,used,DC,False,Coral-Garden/Deep/2024-07/T2/GOPR2971.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|2,train
+GOPR3022_2024-07_003,PB,used,PB,False,Coral-Garden/Deep/2024-07/T2/GOPR3022.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|50,val
+GOPR5475_2024-08_012,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5475.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|4,train
+GOPR3673_2024-07_007,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3673.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|4,train
+GOPR3507_2024-07_006,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3507.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|21,train
+GOPR5049_2024-08_009,DCA,used,DCA,False,Sapangan/Deep/2024-08/T3/GOPR5049.JPG,Sapangan,Deep,2024-08,Sapangan|T3|20,train
+GOPR4458_2024-08_008,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T2/GOPR4458.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|38,val
+GOPR5552_2024-08_016,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5552.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|22,train
+GOPR3651_2024-07_036,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3651.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|36,train
+GOPR3887_2024-07_030,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3887.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|12,train
+GOPR5388_2024-08_018,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5388.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|39,train
+GOPR3186_2024-07_012,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-07/T2/GOPR3186.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|43,train
+GOPR3447_2024-07_005,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3447.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|17,train
+GOPR3893_2024-07_027,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3893.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|6,train
+GOPR3604_2024-07_017,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3604.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|43,train
+GOPR4839_2024-08_011,DCA,used,DCA,False,Coral-Garden/Shallow/2024-08/T1/GOPR4839.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T1|16,val
+GOPR3524_2024-07_014,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-07/T3/GOPR3524.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|38,val
+GOPR5622_2024-08_036,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5622.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|36,train
+GOPR4530_2024-08_016,LC,used,LC,False,Coral-Garden/Deep/2024-08/T1/GOPR4530.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T1|4,train
+GOPR3041_2024-07_002,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-07/T3/GOPR3041.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T3|17,train
+GOPR5590_2024-08_001,DC,used,DC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5590.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|4,train
+GOPR3441_2024-07_000,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-07/T2/GOPR3441.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|11,val
+GOPR3864_2024-07_031,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3864.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|35,train
+GOPR5594_2024-08_017,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5594.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|8,train
+GOPR4521_2024-08_006,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-08/T3/GOPR4521.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|49,train
+GOPR3305_2024-07_007,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T2/GOPR3305.JPG,Sapangan,Deep,2024-07,Sapangan|T2|41,val
+GOPR3524_2024-07_022,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T3/GOPR3524.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|38,val
+GOPR4839_2024-08_003,LC,used,LC,False,Coral-Garden/Shallow/2024-08/T1/GOPR4839.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T1|16,val
+GOPR3893_2024-07_032,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3893.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|6,train
+GOPR5297_2024-08_027,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5297.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|7,train
+GOPR3583_2024-07_027,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3583.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|22,train
+GOPR3533_2024-07_011,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3533.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|47,train
+GOPR5002_2024-08_002,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-08/T3/GOPR5002.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T3|45,train
+GOPR3116_2024-07_007,PB,used,PB,False,Coral-Garden/Shallow/2024-07/T1/GOPR3116.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|29,train
+GOPR3130_2024-07_017,DCA,used,DCA,False,Coral-Garden/Shallow/2024-07/T1/GOPR3130.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|43,train
+GOPR4444_2024-08_003,PB,used,PB,False,Giant-Clam/Shallow/2024-08/T2/GOPR4444.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|24,train
+GOPR5296_2024-08_018,DC,used,DC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5296.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|6,val
+GOPR4509_2024-08_006,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T3/GOPR4509.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|37,train
+GOPR3409_2024-07_014,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T1/GOPR3409.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|33,train
+GOPR3893_2024-07_058,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3893.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|6,train
+GOPR5354_2024-08_011,DC,used,DC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5354.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|5,train
+GOPR3651_2024-07_031,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-07/T2/GOPR3651.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|36,train
+GOPR4883_2024-08_002,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-08/T1/GOPR4883.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T1|47,train
+GOPR3149_2024-07_025,PB,used,PB,False,Coral-Garden/Shallow/2024-07/T2/GOPR3149.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|6,val
+GOPR5297_2024-08_012,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5297.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|7,train
+GOPR5486_2024-08_024,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5486.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|15,train
+GOPR5055_2024-08_013,PB,used,PB,False,Sapangan/Deep/2024-08/T3/GOPR5055.JPG,Sapangan,Deep,2024-08,Sapangan|T3|26,val
+P7031642_2024-07_002,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T1/P7031642.JPG,Sapangan,Deep,2024-07,Sapangan|T1|11,train
+GOPR5358_2024-08_017,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5358.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|9,train
+GOPR5431_2024-08_018,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T3/GOPR5431.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|21,val
+GOPR5634_2024-08_020,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5634.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|48,val
+GOPR3830_2024-07_028,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3830.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|35,val
+GOPR3149_2024-07_001,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T2/GOPR3149.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|6,val
+GOPR3116_2024-07_008,DC,used,DC,False,Coral-Garden/Shallow/2024-07/T1/GOPR3116.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|29,train
+GOPR5291_2024-08_004,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5291.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|1,train
+GOPR2985_2024-07_016,DCA,used,DCA,False,Coral-Garden/Deep/2024-07/T2/GOPR2985.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|16,train
+GOPR4935_2024-08_006,DC,used,DC,False,Coral-Garden/Shallow/2024-08/T2/GOPR4935.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T2|41,train
+GOPR5293_2024-08_034,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5293.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|3,train
+GOPR3408_2024-07_006,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T1/GOPR3408.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|32,train
+GOPR3603_2024-07_040,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3603.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|42,val
+GOPR5358_2024-08_013,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5358.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|9,train
+GOPR3001_2024-07_000,PB,used,PB,False,Coral-Garden/Deep/2024-07/T2/GOPR3001.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|32,train
+GOPR3260_2024-07_000,DCA,used,DCA,False,Sapangan/Deep/2024-07/T1/GOPR3260.JPG,Sapangan,Deep,2024-07,Sapangan|T1|4,train
+GOPR3684_2024-07_018,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3684.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|15,val
+GOPR5335_2024-08_027,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T1/GOPR5335.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|45,train
+GOPR3148_2024-07_015,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T2/GOPR3148.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|5,train
+GOPR4619_2024-08_000,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-08/T2/GOPR4619.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T2|32,train
+GOPR4972_2024-08_002,LC,used,LC,False,Coral-Garden/Shallow/2024-08/T3/GOPR4972.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T3|15,train
+GOPR3799_2024-07_018,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3799.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|4,train
+GOPR3660_2024-07_025,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-07/T2/GOPR3660.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|45,train
+GOPR3636_2024-07_041,DCA,used,DCA,False,Harka-Piloto/Deep/2024-07/T2/GOPR3636.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|21,train
+GOPR3115_2024-07_003,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T1/GOPR3115.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|28,train
+GOPR4935_2024-08_007,LC,used,LC,False,Coral-Garden/Shallow/2024-08/T2/GOPR4935.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T2|41,train
+GOPR3149_2024-07_022,DCA,used,DCA,False,Coral-Garden/Shallow/2024-07/T2/GOPR3149.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|6,val
+GOPR3269_2024-07_008,PB,used,PB,False,Sapangan/Deep/2024-07/T2/GOPR3269.JPG,Sapangan,Deep,2024-07,Sapangan|T2|5,train
+GOPR4715_2024-08_000,LC,used,LC,False,Sapangan/Deep/2024-08/T1/GOPR4715.JPG,Sapangan,Deep,2024-08,Sapangan|T1|9,train
+GOPR3442_2024-07_005,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3442.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|12,train
+GOPR4429_2024-08_001,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T2/GOPR4429.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|9,train
+GOPR2993_2024-07_002,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-07/T2/GOPR2993.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|24,train
+GOPR3383_2024-07_012,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T1/GOPR3383.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|7,train
+GOPR3671_2024-07_022,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3671.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|2,train
+GOPR3684_2024-07_004,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3684.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|15,val
+GOPR3756_2024-07_029,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3756.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|17,train
+GOPR5053_2024-08_007,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T3/GOPR5053.JPG,Sapangan,Deep,2024-08,Sapangan|T3|24,val
+GOPR3864_2024-07_030,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3864.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|35,train
+GOPR4893_2024-08_007,LC,used,LC,False,Coral-Garden/Shallow/2024-08/T2/GOPR4893.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T2|1,train
+GOPR4409_2024-08_000,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-08/T1/GOPR4409.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T1|44,train
+GOPR3145_2024-07_001,DC,used,DC,False,Coral-Garden/Shallow/2024-07/T2/GOPR3145.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|2,train
+GOPR5366_2024-08_003,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T2/GOPR5366.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|17,train
+GOPR3287_2024-07_001,LC,used,LC,False,Sapangan/Deep/2024-07/T2/GOPR3287.JPG,Sapangan,Deep,2024-07,Sapangan|T2|23,train
+GOPR3210_2024-07_000,DC,used,DC,False,Coral-Garden/Shallow/2024-07/T3/GOPR3210.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|13,val
+GOPR5484_2024-08_019,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5484.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|13,train
+GOPR5440_2024-08_008,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5440.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|30,train
+GOPR5374_2024-08_033,DC,used,DC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5374.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|25,train
+GOPR3603_2024-07_015,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3603.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|42,val
+GOPR3743_2024-07_004,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3743.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|4,train
+GOPR3671_2024-07_010,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3671.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|2,train
+GOPR3121_2024-07_006,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T1/GOPR3121.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|34,train
+GOPR3743_2024-07_010,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3743.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|4,train
+GOPR3660_2024-07_018,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3660.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|45,train
+GOPR5293_2024-08_028,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T1/GOPR5293.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|3,train
+GOPR3651_2024-07_004,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3651.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|36,train
+GOPR3743_2024-07_039,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3743.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|4,train
+GOPR3750_2024-07_018,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3750.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|11,train
+GOPR3839_2024-07_004,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3839.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|44,train
+GOPR4783_2024-08_005,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T2/GOPR4783.JPG,Sapangan,Deep,2024-08,Sapangan|T2|19,train
+GOPR3061_2024-07_022,PB,used,PB,False,Coral-Garden/Deep/2024-07/T3/GOPR3061.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T3|37,train
+GOPR4521_2024-08_000,PB,used,PB,False,Giant-Clam/Shallow/2024-08/T3/GOPR4521.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|49,train
+GOPR3673_2024-07_004,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3673.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|4,train
+GOPR4733_2024-08_004,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T1/GOPR4733.JPG,Sapangan,Deep,2024-08,Sapangan|T1|27,train
+GOPR5351_2024-08_009,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T2/GOPR5351.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|2,train
+GOPR3864_2024-07_040,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3864.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|35,train
+GOPR5487_2024-08_033,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5487.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|16,val
+GOPR5053_2024-08_001,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T3/GOPR5053.JPG,Sapangan,Deep,2024-08,Sapangan|T3|24,val
+GOPR5559_2024-08_001,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5559.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|29,train
+GOPR3001_2024-07_004,PB,used,PB,False,Coral-Garden/Deep/2024-07/T2/GOPR3001.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|32,train
+GOPR5531_2024-08_047,DC,used,DC,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5531.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|5,val
+GOPR4441_2024-08_000,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T2/GOPR4441.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|21,val
+GOPR5084_2024-08_002,LC,used,LC,False,Sapangan/Deep/2024-08/T3/GOPR5084.JPG,Sapangan,Deep,2024-08,Sapangan|T3|49,val
+GOPR3748_2024-07_007,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3748.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|9,train
+GOPR5594_2024-08_004,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5594.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|8,train
+GOPR5354_2024-08_020,DCA,used,DCA,False,Harka-Piloto/Deep/2024-08/T2/GOPR5354.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|5,train
+GOPR3684_2024-07_021,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3684.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|15,val
+GOPR3769_2024-07_020,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3769.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|28,train
+GOPR4441_2024-08_005,DC,used,DC,False,Giant-Clam/Shallow/2024-08/T2/GOPR4441.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|21,val
+GOPR5358_2024-08_008,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T2/GOPR5358.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|9,train
+GOPR4461_2024-08_004,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T2/GOPR4461.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|41,train
+GOPR5440_2024-08_004,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T3/GOPR5440.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|30,train
+GOPR3587_2024-07_036,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3587.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|26,val
+GOPR3684_2024-07_002,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3684.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|15,val
+GOPR5634_2024-08_008,DCA,used,DCA,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5634.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|48,val
+GOPR5056_2024-08_007,PB,used,PB,False,Sapangan/Deep/2024-08/T3/GOPR5056.JPG,Sapangan,Deep,2024-08,Sapangan|T3|27,train
+GOPR3750_2024-07_012,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3750.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|11,train
+GOPR5590_2024-08_017,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5590.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|4,train
+GOPR4564_2024-08_002,DCA,used,DCA,False,Coral-Garden/Deep/2024-08/T1/GOPR4564.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T1|29,train
+GOPR3515_2024-07_022,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3515.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|29,train
+GOPR2935_2024-07_009,DCA,used,DCA,False,Coral-Garden/Deep/2024-07/T1/GOPR2935.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T1|20,train
+GOPR3897_2024-07_010,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3897.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|2,val
+GOPR3839_2024-07_017,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3839.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|44,train
+GOPR3671_2024-07_014,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3671.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|2,train
+GOPR3711_2024-07_035,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3711.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|42,train
+GOPR5383_2024-08_038,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T2/GOPR5383.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|34,train
+GOPR3522_2024-07_002,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3522.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|36,train
+GOPR5366_2024-08_002,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5366.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|17,train
+GOPR4506_2024-08_001,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T3/GOPR4506.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|34,train
+GOPR3515_2024-07_001,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3515.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|29,train
+GOPR4629_2024-08_003,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-08/T2/GOPR4629.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T2|42,train
+GOPR4530_2024-08_000,PB,used,PB,False,Coral-Garden/Deep/2024-08/T1/GOPR4530.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T1|4,train
+GOPR3296_2024-07_013,DC,used,DC,False,Sapangan/Deep/2024-07/T2/GOPR3296.JPG,Sapangan,Deep,2024-07,Sapangan|T2|32,train
+GOPR3743_2024-07_057,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3743.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|4,train
+GOPR3296_2024-07_023,LC,used,LC,False,Sapangan/Deep/2024-07/T2/GOPR3296.JPG,Sapangan,Deep,2024-07,Sapangan|T2|32,train
+GOPR5350_2024-08_022,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5350.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|1,train
+GOPR5533_2024-08_017,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5533.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|7,train
+GOPR5449_2024-08_005,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5449.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|39,train
+GOPR5625_2024-08_010,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5625.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|39,val
+GOPR4509_2024-08_002,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T3/GOPR4509.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|37,train
+GOPR5634_2024-08_014,DC,used,DC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5634.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|48,val
+GOPR3756_2024-07_021,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3756.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|17,train
+GOPR4893_2024-08_013,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-08/T2/GOPR4893.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T2|1,train
+GOPR4555_2024-08_001,LC,used,LC,False,Coral-Garden/Deep/2024-08/T1/GOPR4555.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T1|20,train
+GOPR5319_2024-08_019,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5319.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|29,train
+GOPR3296_2024-07_016,LC,used,LC,False,Sapangan/Deep/2024-07/T2/GOPR3296.JPG,Sapangan,Deep,2024-07,Sapangan|T2|32,train
+GOPR3895_2024-07_067,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3895.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|4,train
+GOPR5472_2024-08_009,DC,used,DC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5472.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|1,train
+GOPR3041_2024-07_006,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-07/T3/GOPR3041.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T3|17,train
+GOPR5622_2024-08_025,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5622.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|36,train
+GOPR3636_2024-07_049,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-07/T2/GOPR3636.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|21,train
+GOPR5531_2024-08_000,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5531.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|5,val
+GOPR3527_2024-07_011,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3527.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|41,train
+GOPR4506_2024-08_006,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T3/GOPR4506.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|34,train
+GOPR3670_2024-07_012,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-07/T3/GOPR3670.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|1,train
+GOPR3116_2024-07_013,DC,used,DC,False,Coral-Garden/Shallow/2024-07/T1/GOPR3116.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|29,train
+GOPR4458_2024-08_009,DCA,used,DCA,False,Giant-Clam/Shallow/2024-08/T2/GOPR4458.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|38,val
+GOPR3298_2024-07_008,DC,used,DC,False,Sapangan/Deep/2024-07/T2/GOPR3298.JPG,Sapangan,Deep,2024-07,Sapangan|T2|34,train
+GOPR3817_2024-07_008,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3817.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|22,train
+GOPR3512_2024-07_006,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3512.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|26,val
+GOPR3754_2024-07_035,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3754.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|15,train
+GOPR3639_2024-07_013,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3639.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|24,val
+GOPR3202_2024-07_008,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-07/T3/GOPR3202.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|5,val
+GOPR5559_2024-08_023,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5559.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|29,train
+GOPR3830_2024-07_017,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3830.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|35,val
+GOPR5552_2024-08_009,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5552.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|22,train
+GOPR3191_2024-07_003,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-07/T2/GOPR3191.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|48,train
+GOPR3165_2024-07_009,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-07/T2/GOPR3165.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|22,train
+GOPR5618_2024-08_020,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5618.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|32,train
+GOPR3149_2024-07_026,DCA,used,DCA,False,Coral-Garden/Shallow/2024-07/T2/GOPR3149.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|6,val
+GOPR3647_2024-07_008,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3647.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|32,train
+GOPR5383_2024-08_033,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T2/GOPR5383.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|34,train
+GOPR3449_2024-07_009,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3449.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|19,train
+GOPR4458_2024-08_007,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T2/GOPR4458.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|38,val
+GOPR3857_2024-07_048,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3857.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|42,train
+GOPR3260_2024-07_015,LC,used,LC,False,Sapangan/Deep/2024-07/T1/GOPR3260.JPG,Sapangan,Deep,2024-07,Sapangan|T1|4,train
+GOPR3294_2024-07_001,LC,used,LC,False,Sapangan/Deep/2024-07/T2/GOPR3294.JPG,Sapangan,Deep,2024-07,Sapangan|T2|30,train
+GOPR4681_2024-08_014,PB,used,PB,False,Coral-Garden/Deep/2024-08/T3/GOPR4681.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T3|36,val
+GOPR5358_2024-08_004,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5358.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|9,train
+GOPR2985_2024-07_018,DCA,used,DCA,False,Coral-Garden/Deep/2024-07/T2/GOPR2985.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|16,train
+GOPR3527_2024-07_007,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3527.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|41,train
+GOPR4809_2024-08_001,DCA,used,DCA,False,Sapangan/Deep/2024-08/T2/GOPR4809.JPG,Sapangan,Deep,2024-08,Sapangan|T2|44,train
+GOPR3179_2024-07_007,PB,used,PB,False,Coral-Garden/Shallow/2024-07/T2/GOPR3179.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|36,val
+GOPR4718_2024-08_006,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T1/GOPR4718.JPG,Sapangan,Deep,2024-08,Sapangan|T1|12,train
+GOPR3501_2024-07_011,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T3/GOPR3501.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|15,train
+GOPR4725_2024-08_005,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T1/GOPR4725.JPG,Sapangan,Deep,2024-08,Sapangan|T1|19,train
+GOPR3061_2024-07_012,DC,used,DC,False,Coral-Garden/Deep/2024-07/T3/GOPR3061.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T3|37,train
+GOPR3604_2024-07_013,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3604.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|43,train
+GOPR3636_2024-07_011,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3636.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|21,train
+GOPR4595_2024-08_001,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-08/T2/GOPR4595.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T2|8,train
+GOPR3524_2024-07_021,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3524.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|38,val
+GOPR5531_2024-08_049,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5531.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|5,val
+GOPR3440_2024-07_007,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-07/T2/GOPR3440.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|10,train
+GOPR5522_2024-08_021,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5522.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|49,val
+GOPR5431_2024-08_006,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T3/GOPR5431.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|21,val
+GOPR5608_2024-08_007,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5608.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|22,train
+GOPR5531_2024-08_045,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5531.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|5,val
+GOPR3124_2024-07_018,DCA,used,DCA,False,Coral-Garden/Shallow/2024-07/T1/GOPR3124.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|37,train
+GOPR3651_2024-07_010,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3651.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|36,train
+GOPR3275_2024-07_016,LC,used,LC,False,Sapangan/Deep/2024-07/T2/GOPR3275.JPG,Sapangan,Deep,2024-07,Sapangan|T2|11,val
+GOPR3785_2024-07_016,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3785.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|44,train
+GOPR4444_2024-08_021,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T2/GOPR4444.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|24,train
+GOPR5383_2024-08_003,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5383.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|34,train
+GOPR3756_2024-07_002,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3756.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|17,train
+GOPR3305_2024-07_013,DCA,used,DCA,False,Sapangan/Deep/2024-07/T2/GOPR3305.JPG,Sapangan,Deep,2024-07,Sapangan|T2|41,val
+GOPR3765_2024-07_005,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3765.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|24,train
+GOPR5449_2024-08_033,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5449.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|39,train
+GOPR3838_2024-07_011,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3838.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|43,train
+GOPR3287_2024-07_013,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T2/GOPR3287.JPG,Sapangan,Deep,2024-07,Sapangan|T2|23,train
+GOPR2986_2024-07_015,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-07/T2/GOPR2986.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|17,train
+GOPR5366_2024-08_014,DC,used,DC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5366.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|17,train
+GOPR4650_2024-08_003,DC,used,DC,False,Coral-Garden/Deep/2024-08/T3/GOPR4650.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T3|5,val
+GOPR3604_2024-07_002,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3604.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|43,train
+GOPR5618_2024-08_010,DC,used,DC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5618.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|32,train
+GOPR3671_2024-07_000,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3671.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|2,train
+GOPR3419_2024-07_007,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T1/GOPR3419.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|43,train
+GOPR3294_2024-07_007,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T2/GOPR3294.JPG,Sapangan,Deep,2024-07,Sapangan|T2|30,train
+GOPR5354_2024-08_006,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5354.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|5,train
+GOPR5618_2024-08_002,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5618.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|32,train
+GOPR3651_2024-07_018,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3651.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|36,train
+GOPR4718_2024-08_016,PB,used,PB,False,Sapangan/Deep/2024-08/T1/GOPR4718.JPG,Sapangan,Deep,2024-08,Sapangan|T1|12,train
+GOPR3857_2024-07_003,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3857.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|42,train
+GOPR3533_2024-07_009,PB,used,PB,False,Giant-Clam/Shallow/2024-07/T3/GOPR3533.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|47,train
+GOPR3440_2024-07_010,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-07/T2/GOPR3440.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|10,train
+GOPR5573_2024-08_023,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5573.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|43,val
+GOPR3651_2024-07_002,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3651.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|36,train
+GOPR3839_2024-07_016,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3839.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|44,train
+GOPR3116_2024-07_015,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T1/GOPR3116.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|29,train
+GOPR4783_2024-08_006,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T2/GOPR4783.JPG,Sapangan,Deep,2024-08,Sapangan|T2|19,train
+GOPR5625_2024-08_005,DC,used,DC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5625.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|39,val
+GOPR5431_2024-08_024,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T3/GOPR5431.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|21,val
+GOPR3675_2024-07_042,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3675.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|6,train
+GOPR4725_2024-08_004,DCA,used,DCA,False,Sapangan/Deep/2024-08/T1/GOPR4725.JPG,Sapangan,Deep,2024-08,Sapangan|T1|19,train
+GOPR3458_2024-07_004,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3458.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|28,train
+GOPR5350_2024-08_033,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T2/GOPR5350.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|1,train
+GOPR4498_2024-08_002,DCA,used,DCA,False,Giant-Clam/Shallow/2024-08/T3/GOPR4498.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|26,val
+GOPR5319_2024-08_032,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5319.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|29,train
+GOPR4458_2024-08_020,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-08/T2/GOPR4458.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|38,val
+GOPR4414_2024-08_004,DC,used,DC,False,Giant-Clam/Shallow/2024-08/T1/GOPR4414.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T1|49,train
+GOPR5065_2024-08_014,DC,used,DC,False,Sapangan/Deep/2024-08/T3/GOPR5065.JPG,Sapangan,Deep,2024-08,Sapangan|T3|36,train
+GOPR3594_2024-07_013,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3594.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|33,train
+GOPR3747_2024-07_034,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3747.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|8,val
+GOPR5366_2024-08_022,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5366.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|17,train
+GOPR4509_2024-08_015,PB,used,PB,False,Giant-Clam/Shallow/2024-08/T3/GOPR4509.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|37,train
+GOPR5319_2024-08_030,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T1/GOPR5319.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|29,train
+GOPR3515_2024-07_028,PB,used,PB,False,Giant-Clam/Shallow/2024-07/T3/GOPR3515.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|29,train
+GOPR3148_2024-07_018,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T2/GOPR3148.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|5,train
+GOPR3449_2024-07_007,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3449.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|19,train
+GOPR3718_2024-07_024,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T3/GOPR3718.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|49,val
+GOPR5531_2024-08_030,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5531.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|5,val
+GOPR5487_2024-08_019,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5487.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|16,val
+GOPR4555_2024-08_006,LC,used,LC,False,Coral-Garden/Deep/2024-08/T1/GOPR4555.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T1|20,train
+GOPR3130_2024-07_005,DCA,used,DCA,False,Coral-Garden/Shallow/2024-07/T1/GOPR3130.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|43,train
+GOPR5449_2024-08_012,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5449.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|39,train
+GOPR5425_2024-08_001,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T3/GOPR5425.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|15,val
+GOPR3660_2024-07_031,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3660.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|45,train
+GOPR4815_2024-08_005,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T2/GOPR4815.JPG,Sapangan,Deep,2024-08,Sapangan|T2|50,val
+GOPR3507_2024-07_013,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-07/T3/GOPR3507.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|21,train
+GOPR2986_2024-07_004,DCA,used,DCA,False,Coral-Garden/Deep/2024-07/T2/GOPR2986.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|17,train
+GOPR4972_2024-08_005,OTHERS,used,OTHERS,False,Coral-Garden/Shallow/2024-08/T3/GOPR4972.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T3|15,train
+GOPR4509_2024-08_019,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-08/T3/GOPR4509.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|37,train
+GOPR3897_2024-07_028,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3897.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|2,val
+GOPR5408_2024-08_007,DC,used,DC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5408.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|2,train
+GOPR3419_2024-07_001,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T1/GOPR3419.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|43,train
+GOPR5366_2024-08_032,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-08/T2/GOPR5366.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|17,train
+GOPR3583_2024-07_024,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3583.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|22,train
+GOPR4634_2024-08_016,LC,used,LC,False,Coral-Garden/Deep/2024-08/T2/GOPR4634.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T2|47,train
+GOPR5351_2024-08_021,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T2/GOPR5351.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|2,train
+GOPR4893_2024-08_002,LC,used,LC,False,Coral-Garden/Shallow/2024-08/T2/GOPR4893.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T2|1,train
+GOPR3275_2024-07_012,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T2/GOPR3275.JPG,Sapangan,Deep,2024-07,Sapangan|T2|11,val
+GOPR3449_2024-07_022,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-07/T2/GOPR3449.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|19,train
+GOPR3148_2024-07_013,LC,used,LC,False,Coral-Garden/Shallow/2024-07/T2/GOPR3148.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|5,train
+GOPR3665_2024-07_016,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3665.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|50,val
+GOPR3754_2024-07_010,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3754.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|15,train
+GOPR3799_2024-07_003,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3799.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|4,train
+GOPR5296_2024-08_015,PB,used,PB,False,Harka-Piloto/Deep/2024-08/T1/GOPR5296.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|6,val
+GOPR3817_2024-07_018,PB,used,PB,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3817.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|22,train
+GOPR3817_2024-07_011,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3817.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|22,train
+GOPR4815_2024-08_006,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-08/T2/GOPR4815.JPG,Sapangan,Deep,2024-08,Sapangan|T2|50,val
+GOPR3051_2024-07_004,OTHERS,used,OTHERS,False,Coral-Garden/Deep/2024-07/T3/GOPR3051.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T3|27,train
+GOPR3380_2024-07_005,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T1/GOPR3380.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|4,train
+GOPR3524_2024-07_011,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T3/GOPR3524.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|38,val
+GOPR3897_2024-07_004,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3897.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|2,val
+GOPR3442_2024-07_003,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3442.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|12,train
+GOPR5354_2024-08_003,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5354.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|5,train
+GOPR5449_2024-08_003,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5449.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|39,train
+GOPR3857_2024-07_036,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3857.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|42,train
+GOPR3582_2024-07_005,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3582.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|21,val
+GOPR4650_2024-08_001,DC,used,DC,False,Coral-Garden/Deep/2024-08/T3/GOPR4650.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T3|5,val
+GOPR4521_2024-08_010,OTHERS,used,OTHERS,False,Giant-Clam/Shallow/2024-08/T3/GOPR4521.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T3|49,train
+GOPR4709_2024-08_016,LC,used,LC,False,Sapangan/Deep/2024-08/T1/GOPR4709.JPG,Sapangan,Deep,2024-08,Sapangan|T1|4,train
+GOPR5350_2024-08_001,DC,used,DC,False,Harka-Piloto/Deep/2024-08/T2/GOPR5350.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T2|1,train
+GOPR2985_2024-07_004,DC,used,DC,False,Coral-Garden/Deep/2024-07/T2/GOPR2985.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T2|16,train
+GOPR3507_2024-07_033,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T3/GOPR3507.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T3|21,train
+GOPR3711_2024-07_027,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3711.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|42,train
+GOPR4426_2024-08_002,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T2/GOPR4426.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|6,train
+GOPR5408_2024-08_029,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5408.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|2,train
+GOPR3116_2024-07_005,PB,used,PB,False,Coral-Garden/Shallow/2024-07/T1/GOPR3116.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T1|29,train
+GOPR5319_2024-08_026,DC,used,DC,False,Harka-Piloto/Deep/2024-08/T1/GOPR5319.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T1|29,train
+GOPR4573_2024-08_000,PB,used,PB,False,Coral-Garden/Deep/2024-08/T1/GOPR4573.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T1|38,train
+GOPR3209_2024-07_006,DCA,used,DCA,False,Coral-Garden/Shallow/2024-07/T3/GOPR3209.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|12,train
+GOPR5486_2024-08_020,LC,used,LC,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5486.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|15,train
+GOPR3474_2024-07_009,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3474.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|44,val
+GOPR3377_2024-07_011,LC,used,LC,False,Giant-Clam/Shallow/2024-07/T1/GOPR3377.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T1|1,train
+GOPR4992_2024-08_004,LC,used,LC,False,Coral-Garden/Shallow/2024-08/T3/GOPR4992.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T3|35,train
+GOPR5408_2024-08_031,DCA,used,DCA,False,Harka-Piloto/Deep/2024-08/T3/GOPR5408.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|2,train
+GOPR3756_2024-07_011,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3756.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|17,train
+GOPR4992_2024-08_007,LC,used,LC,False,Coral-Garden/Shallow/2024-08/T3/GOPR4992.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T3|35,train
+GOPR5552_2024-08_007,DC,used,DC,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5552.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|22,train
+GOPR3675_2024-07_049,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3675.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|6,train
+GOPR3587_2024-07_045,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3587.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|26,val
+GOPR3675_2024-07_008,LC,used,LC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3675.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|6,train
+GOPR3670_2024-07_025,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-07/T3/GOPR3670.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|1,train
+GOPR3326_2024-07_005,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T3/GOPR3326.JPG,Sapangan,Deep,2024-07,Sapangan|T3|8,train
+GOPR3583_2024-07_032,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3583.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|22,train
+GOPR4968_2024-08_003,DC,used,DC,False,Coral-Garden/Shallow/2024-08/T3/GOPR4968.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T3|11,train
+GOPR4421_2024-08_003,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T2/GOPR4421.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|1,train
+GOPR5608_2024-08_000,DC,used,DC,False,Harka-Piloto/Shallow/2024-08/T3/GOPR5608.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T3|22,train
+GOPR3203_2024-07_002,DC,used,DC,False,Coral-Garden/Shallow/2024-07/T3/GOPR3203.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T3|6,train
+GOPR3647_2024-07_001,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T2/GOPR3647.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|32,train
+GOPR3639_2024-07_038,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T2/GOPR3639.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|24,val
+GOPR3743_2024-07_066,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3743.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|4,train
+GOPR3343_2024-07_002,LC,used,LC,False,Sapangan/Deep/2024-07/T3/GOPR3343.JPG,Sapangan,Deep,2024-07,Sapangan|T3|25,train
+GOPR3269_2024-07_015,PB,used,PB,False,Sapangan/Deep/2024-07/T2/GOPR3269.JPG,Sapangan,Deep,2024-07,Sapangan|T2|5,train
+GOPR3750_2024-07_001,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3750.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|11,train
+GOPR3670_2024-07_001,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T3/GOPR3670.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T3|1,train
+GOPR3895_2024-07_069,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3895.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|4,train
+GOPR3756_2024-07_010,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3756.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|17,train
+GOPR2957_2024-07_003,LC,used,LC,False,Coral-Garden/Deep/2024-07/T1/GOPR2957.JPG,Coral-Garden,Deep,2024-07,Coral Garden D|T1|41,train
+GOPR3447_2024-07_002,DC,used,DC,False,Giant-Clam/Shallow/2024-07/T2/GOPR3447.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|17,train
+GOPR3603_2024-07_007,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3603.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|42,val
+GOPR4579_2024-08_000,PB,used,PB,False,Coral-Garden/Deep/2024-08/T1/GOPR4579.JPG,Coral-Garden,Deep,2024-08,Coral Garden D|T1|44,train
+GOPR3294_2024-07_000,DC,used,DC,False,Sapangan/Deep/2024-07/T2/GOPR3294.JPG,Sapangan,Deep,2024-07,Sapangan|T2|30,train
+GOPR3897_2024-07_055,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3897.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|2,val
+GOPR4386_2024-08_003,PB,used,PB,False,Giant-Clam/Shallow/2024-08/T1/GOPR4386.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T1|21,train
+GOPR5084_2024-08_003,LC,used,LC,False,Sapangan/Deep/2024-08/T3/GOPR5084.JPG,Sapangan,Deep,2024-08,Sapangan|T3|49,val
+GOPR4386_2024-08_002,LC,used,LC,False,Giant-Clam/Shallow/2024-08/T1/GOPR4386.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T1|21,train
+GOPR3754_2024-07_033,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3754.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|15,train
+GOPR3186_2024-07_009,DCA,used,DCA,False,Coral-Garden/Shallow/2024-07/T2/GOPR3186.JPG,Coral-Garden,Shallow,2024-07,Coral Garden S|T2|43,train
+GOPR3449_2024-07_020,DCA,used,DCA,False,Giant-Clam/Shallow/2024-07/T2/GOPR3449.JPG,Giant-Clam,Shallow,2024-07,Giant Clam|T2|19,train
+GOPR3747_2024-07_048,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T2/GOPR3747.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T2|8,val
+GOPR4444_2024-08_012,PB,used,PB,False,Giant-Clam/Shallow/2024-08/T2/GOPR4444.JPG,Giant-Clam,Shallow,2024-08,Giant Clam|T2|24,train
+GOPR5408_2024-08_004,LC,used,LC,False,Harka-Piloto/Deep/2024-08/T3/GOPR5408.JPG,Harka-Piloto,Deep,2024-08,Harka Piloto D|T3|2,train
+GOPR3604_2024-07_000,PB,used,PB,False,Harka-Piloto/Deep/2024-07/T1/GOPR3604.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|43,train
+GOPR4718_2024-08_004,PB,used,PB,False,Sapangan/Deep/2024-08/T1/GOPR4718.JPG,Sapangan,Deep,2024-08,Sapangan|T1|12,train
+GOPR3895_2024-07_032,LC,used,LC,False,Harka-Piloto/Shallow/2024-07/T1/GOPR3895.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T1|4,train
+GOPR3296_2024-07_022,OTHERS,used,OTHERS,False,Sapangan/Deep/2024-07/T2/GOPR3296.JPG,Sapangan,Deep,2024-07,Sapangan|T2|32,train
+GOPR4839_2024-08_013,DCA,used,DCA,False,Coral-Garden/Shallow/2024-08/T1/GOPR4839.JPG,Coral-Garden,Shallow,2024-08,Coral Garden S|T1|16,val
+GOPR3636_2024-07_028,OTHERS,used,OTHERS,False,Harka-Piloto/Deep/2024-07/T2/GOPR3636.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T2|21,train
+GOPR5533_2024-08_007,PB,used,PB,False,Harka-Piloto/Shallow/2024-08/T2/GOPR5533.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T2|7,train
+GOPR5480_2024-08_017,OTHERS,used,OTHERS,False,Harka-Piloto/Shallow/2024-08/T1/GOPR5480.JPG,Harka-Piloto,Shallow,2024-08,Harka Piloto S|T1|9,val
+GOPR3594_2024-07_017,DC,used,DC,False,Harka-Piloto/Deep/2024-07/T1/GOPR3594.JPG,Harka-Piloto,Deep,2024-07,Harka Piloto D|T1|33,train
+P7031642_2024-07_001,LC,used,LC,False,Sapangan/Deep/2024-07/T1/P7031642.JPG,Sapangan,Deep,2024-07,Sapangan|T1|11,train
+GOPR3817_2024-07_027,DC,used,DC,False,Harka-Piloto/Shallow/2024-07/T3/GOPR3817.JPG,Harka-Piloto,Shallow,2024-07,Harka Piloto S|T3|22,train

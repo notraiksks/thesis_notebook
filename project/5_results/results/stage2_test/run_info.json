@@ -1,0 +1,22 @@
+{
+ "split": "Stage 2 test: Part A det_test (20 images) + Part B (A10)",
+ "started_at": "2026-10-26T03:59:24",
+ "resumed_at": [],
+ "cpu": "x86_64",
+ "rehearsal": false,
+ "config": "final_stage2.json",
+ "config_hash": "ec3a352fb8",
+ "views": "D8",
+ "classifier_device": "cuda:0",
+ "detector_device": "cpu",
+ "runner_sha256": "6c9a02047a2355d22ad87213bd10aab3720b1c160172bb26acf5c410832e9c7f",
+ "unit_b": 32,
+ "limit_images": null,
+ "torch": "2.11.0+cu130",
+ "device_name": "NVIDIA L4",
+ "answer_keys_sha256": [
+  "707248f86ba3fee63f4fb445dbbd03ee59e81b9eedb8f2c702ae75e94705cb54",
+  "6941bc7071d2e5711e9b28f75ee331b56028e33b84dff0e8032b03396a0deaad",
+  "74708b3bc0096f7f58eef4001d3c69c4b985473fea9fbcca66adf266ef5e8670"
+ ]
+}

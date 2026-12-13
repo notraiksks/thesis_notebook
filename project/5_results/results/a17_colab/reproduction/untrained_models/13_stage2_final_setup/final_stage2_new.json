@@ -1,0 +1,54 @@
+{
+ "_status": "Made by notebook 13 of untrained_models from the models trained again in its notebook 12 (amendment A16). Not the frozen Stage 2 setup (notebooks/records/configs/final_stage2.json); not adopted; never scored on a test.",
+ "crop": {
+  "pad": 0.1,
+  "jpeg_quality": 95,
+  "classifier_input": "letterbox 224 (train_stage2.transforms(train=False))"
+ },
+ "cascade": "p(OTHERS) >= filter threshold -> OTHERS, else the health model's argmax over LC/PB/DC/DCA",
+ "labels": {
+  "train": "data/stage2-crops/b18/labels_consensus.csv",
+  "labels_sha256": "4806ab42637bb85ad9b8ea576ee09f42b8fd0125b4cbf68e63fe2db219ffefb8",
+  "made_by": "ops/tools/make_stage2_b18.py (amendment A17)"
+ },
+ "seeds": [
+  {
+   "seed": 0,
+   "filter_run": "9c2953e9d1",
+   "filter_weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/9c2953e9d1/best.pt",
+   "filter_weights_sha256": "4b1c081e6fe70bdeaa1b03e97871fe2a8f980e1676c985930d48f55e779c65bf",
+   "filter_threshold_p_others": 0.922127,
+   "health_run": "4362365154",
+   "health_weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/4362365154/best.pt",
+   "health_weights_sha256": "8e7ff6caf42258510a15e273dca6d1e3042abd057c42f730fc6e1f050f1b6e48"
+  },
+  {
+   "seed": 1,
+   "filter_run": "b294629edf",
+   "filter_weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/b294629edf/best.pt",
+   "filter_weights_sha256": "f1a63b6d0df56ef3d44d00de8a389224bd370b753e5f24e62e073d0b53f467bb",
+   "filter_threshold_p_others": 0.847413,
+   "health_run": "5b55ca5642",
+   "health_weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/5b55ca5642/best.pt",
+   "health_weights_sha256": "2f38e97f0b260dc687c14119dc1d059498696910c6087fd9bda366851068ea4d"
+  },
+  {
+   "seed": 2,
+   "filter_run": "8611b794bb",
+   "filter_weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/8611b794bb/best.pt",
+   "filter_weights_sha256": "ff74ec1ef531a59da4b53e00c741d9b5e6482dec5909572e063d59182742dcd9",
+   "filter_threshold_p_others": 0.846939,
+   "health_run": "c01524d035",
+   "health_weights": "reproduction/untrained_models/12_stage2_training/runs/stage2/c01524d035/best.pt",
+   "health_weights_sha256": "33cc957dcff86eab9bf93f417b542a127d119c23aea0753bed23e847c5765d5a"
+  }
+ ],
+ "ensemble": {
+  "views": "D8",
+  "tta": "D8 = the 8 rotations/flips",
+  "combine": "mean of softmax over the 3 seeds x the 8 views, filter and health separately",
+  "filter_threshold_p_others": 0.810153
+ },
+ "val_macro_f1_optimistic": 0.7366,
+ "n_val": 1258
+}

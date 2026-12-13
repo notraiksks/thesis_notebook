@@ -1,0 +1,44 @@
+{
+ "median_by_source": {
+  "CoralNet": {
+   "a": -16.831,
+   "b": -4.67,
+   "cast": 24.216,
+   "contrast": 19.136,
+   "dark_channel": 0.139,
+   "saturation": 0.446
+  },
+  "Roboflow": {
+   "a": -0.007,
+   "b": -0.553,
+   "cast": 5.81,
+   "contrast": 16.054,
+   "dark_channel": 0.212,
+   "saturation": 0.174
+  }
+ },
+ "roboflow_hazier_than_coralnet_p90": {
+  "threshold": 0.304,
+  "n": 86,
+  "of": 279
+ },
+ "cast_strength_p10_p50_p90": {
+  "CoralNet": [
+   16.44,
+   24.22,
+   33.11
+  ],
+  "Roboflow": [
+   2.35,
+   5.81,
+   17.44
+  ]
+ },
+ "gap_coralnet_partial_vs_roboflow_raw": {
+  "0": 12.59,
+  "0.25": 9.51,
+  "0.5": 6.09,
+  "0.75": 2.53,
+  "1.0": 2.6
+ }
+}
